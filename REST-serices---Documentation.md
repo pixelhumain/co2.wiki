@@ -5,9 +5,9 @@
 ## Register a new user
 * url : xxxxx.communecter.org/communecter/person/register
 * params dans le post :
-** name : string
-** username : string. Unique on the plateforme
-** email : well formated email
+    * name : string
+    * username : string. Unique on the plateforme
+    * email : well formated email
 ** cp : existing postalCode
 ** geoPosLatitude : float
 ** geoPosLongitude : float
