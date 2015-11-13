@@ -1,6 +1,5 @@
 #REST Services 
-*Almost every actions could be exposed as a REST service.
-*
+* Almost every actions could be exposed as a REST service.
 
 #Documentation about REST Services
 ## Register a new user
