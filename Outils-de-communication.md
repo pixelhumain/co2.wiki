@@ -5,7 +5,6 @@
 * Github:[la page github du PH](https://github.com/pixelhumain)
 * Blog:[le blog du PH](http://blog.pixelhumain.com/)
 * Loomio:[la page loomio du PH](https://www.loomio.org/d/gUGIe7FK/interet-general-sans-accord-)
-
 * Newsletter en cours
 * Viadeo:à créer
 
