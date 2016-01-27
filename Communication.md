@@ -1,0 +1,3 @@
+## Bienvenu sur le wiki du Pixel Humain
+
+le Pixel Humain est une plateforme de démocratie participative qui permet aux citoyens de rester connecté à leur commune. Ainsi, ils peuvent être au courant de tout ce qui s'y passe et même donner leur avis. C'est un outil de communication très innovant que vous pouvez découvrir sur les différents réseaux sociaux: [les réseaux sociaux PH](https://github.com/pixelhumain/communecter/wiki/Outils-de-communication)
