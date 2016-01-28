@@ -11,6 +11,7 @@ Type de fichiers autorisés :
 Règles : 
 * Les doublons sont INTERDIT : Une organisation ne doit apparaître qu'une seule fois dans le fichier
 * Avant de mettre une organisme, vérifier qu'elle n'existe pas sur communecter.org
+* NE pas mettres formations/projets/ qui peuvent être regrouper dans une seule organisation.
 
 Informations obligatoire : 
 * Nom de l'organisme
