@@ -11,22 +11,22 @@ Type de fichiers autorisés :
 Règles : 
 * Les doublons sont INTERDIT : Une organisation ne doit apparaître qu'une seule fois dans le fichier
 * Avant de mettre une organisme, vérifier qu'elle n'existe pas sur communecter.org
-* NE pas mettres formations/projets/ qui peuvent être regrouper dans une seule organisation.
+* NE pas mettres formations/projets/ qui peuvent être regroupé dans une seule organisation.
 
-Informations obligatoire : 
+Informations obligatoires : 
 * Nom de l'organisme
 * Numéro et nom de la voie
 * Code Postal
 * Ville
 * Email
 
-Informations optionnels : 
-* Téléphones (Si plusieurs numéro, mettre un seul numéro par colonne)
+Informations optionnelles : 
+* Téléphones ( Si plusieurs numéros, mettre un seul numéro par colonne)
 * URL
 * Description
-* Tags (Si plusieurs tags, mettre un seul tags par colonne)
+* Tags ( Si plusieurs tags, mettre un seul tags par colonne)
 * Contact : 
          * Nom et Prénom du contact
          * Rôle du contact au sein de l'organisme
-         * Téléphone du contact (Si plusieurs numéro, mettre un seul numéro par colonne)
+         * Téléphone du contact ( Si plusieurs numéros, mettre un seul numéro par colonne)
          * Email du contact
