@@ -19,6 +19,7 @@ Informations obligatoires :
 * Code Postal
 * Ville
 * Email
+* Type : (Association, Groupe, Entreprise ou Groupe Gouvernemental)
 
 Informations optionnelles : 
 * Téléphones ( Si plusieurs numéros, mettre un seul numéro par colonne)
