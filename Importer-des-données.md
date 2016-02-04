@@ -22,7 +22,8 @@ Informations obligatoires :
 * Type : (Association, Groupe, Entreprise ou Groupe Gouvernemental)
 
 Informations optionnelles : 
-* Téléphones ( Si plusieurs numéros, mettre un seul numéro par colonne)
+* Téléphones (Format recommander : "+33 6 00 00 00 00")
+             ( Si plusieurs numéros, mettre un seul numéro par colonne)
 * URL
 * Description
 * Tags ( Si plusieurs tags, mettre un seul tags par colonne)
