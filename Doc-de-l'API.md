@@ -1,4 +1,4 @@
-# Document de l'API
+# Doc de l'API
 
 ## Get : Récupéré les informations d'une ou plusieurs entités.
 
