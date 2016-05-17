@@ -14,13 +14,12 @@ Vous pouvez récupérer les informations d'une entité seulement si elle a autor
 /ph/communecter/data/get/type/(projects || citoyens || organizations || events)
 
 Exemple : /ph/communecter/data/get/type/organizations/
-Résultat : 
+
 
 ### Récupéré une entité précise
 /ph/communecter/data/get/type/(projects || citoyens || organizations || events)/id/[id_entity]
 
-Exemple : /ph/communecter/data/get/type/organizations/id/57186ed894ef47210d7b242d
-Résultat : 
+Exemple : /ph/communecter/data/get/type/organizations/id/57186ed894ef47210d7b242d 
 
 Vous avez la possibilité de paramétrer la recherche des entités en fonctions des tags, du source
 Pour les tags , vous avez deux type de recherches : multiTags (true or false), si le multiTags est activé alors les entités retournés devront possédé l'ensemble des tags que vous aurez mis, sinon il suffit qu'il en possède seulement une pour l'afficher
@@ -38,7 +37,7 @@ Code Insee ou sourceKey
 
 
 
-Les attributs retournés sont : 
+## Les attributs retournés 
 
 meta : * limit : Nombre d'entité retournée
 * next : url retournant la suite des entités
