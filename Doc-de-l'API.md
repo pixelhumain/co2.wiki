@@ -39,7 +39,8 @@ Code Insee ou sourceKey
 
 ## Les attributs retournés 
 
-meta : * limit : Nombre d'entité retournée
+meta : 
+* limit : Nombre d'entité retournée
 * next : url retournant la suite des entités
 * previous : url retournant la liste précédente des entités
 
