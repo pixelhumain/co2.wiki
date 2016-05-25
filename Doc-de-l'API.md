@@ -1,49 +1,86 @@
-# Get : Récupéré les informations d'une ou plusieurs entités.
+# Get : Récupéré les informations.
 
-Communecter possède 4 entités : 
-* Citoyen
-* Organisation
-* Projet 
-* Evènement
+Depuis l'api vous avez la possibilité de récuperer différente information en provenance de Communecter: 
+* Citoyen [citoyens]
+* Organisation [organizations]
+* Projet [projects]
+* Evènement [events]
+* Besoin [needs]
 
-Vous pouvez récupérer les informations d'une entité seulement si elle a autorisé l'accès à ces données via l'api, sinon vous ne pouvez récupérer que le nom et l'id.
+## Récupéré toute les entités
 
-## Récupéré une entité précise
+/ph/communecter/data/get/type/[projects || citoyens || organizations || events || needs]
+
+Exemple : /ph/communecter/data/get/type/organizations/
+
+Pour voir la description du résultat aller dans la rubrique "Les attributs"
+
+## Paramétrer la recherche
+
+Vous avez la possibilité d'ajouter des paramètres pour peaufiné votre recherche : 
+* Identifiant [id]
+* Tags [tags]
+* Code Insee [insee]
+* Format [format]
+
+### Récupérer une entité via son identifiants
+
 /ph/communecter/data/get/type/(projects || citoyens || organizations || events)/id/[id_entity]
 
 Exemple : /ph/communecter/data/get/type/organizations/id/57186ed894ef47210d7b242d
 
-## Récupéré toute les entités
-/ph/communecter/data/get/type/(projects || citoyens || organizations || events)
+### Rechercher par tags
 
-Exemple : /ph/communecter/data/get/type/organizations/
-
-### Paramétrer la recherche
-
-Vous avez la possibilité de paramétrer la recherche des entités en fonctions des tags, du source
-Pour les tags , vous avez deux type de recherches : multiTags (true or false), si le multiTags est activé alors les entités retournés devront possédé l'ensemble des tags que vous aurez mis, sinon il suffit qu'il en possède seulement une pour l'afficher
+Vous avez la possibilité de paramétrer la recherche des entités en fonctions des tags.
+Vous pouvez ajouter plusieurs tags qui devront être séparé par une virgule.
+Par défaults, si vous avez mis plusieurs tags, il suffit pour l'entité d'avoir un de ces tags pour être affiché. Si vous souhaitez que l'entité possède tout les tags alors il faut mettre le parametre suivant : /multiTags/true
 
 Exemple : 
 * /ph/communecter/data/get/type/organizations/tags/NuitDebout
-* /ph/communecter/data/get/type/organizations/tags/NuitDebout,Nuit
-* /ph/communecter/data/get/type/organizations/tags/NuitDebout,Nuit/multiTags/true
+* /ph/communecter/data/get/type/organizations/tags/NuitDebout,Commun
+* /ph/communecter/data/get/type/organizations/tags/NuitDebout,Commun/multiTags/true
 
 
-Code Insee ou sourceKey
-
-* /ph/communecter/data/get/type/organizations/key/NuitDebout
-* /ph/communecter/data/get/type/organizations/insee/33402
+### Rechercher par insee
+ 
+Si vous connaissez le code insee de votre commune, vous pouvez faire une recherche via se code insee
+Exemple : /ph/communecter/data/get/type/organizations/insee/33402
 
 ## Formats
 
-L'api prend en compte différents pour le résultat. Vous avez le format que propose Communecter, vous pouvez  regarder les détails sur les attributs dans la partie suivant.
-Nous prennons en comptes les formats suivant : 
+L'api prend en compte différents formats pour le résultat. Par défaut, c'est le format que propose Communecter.
+Nous prenons aussi en comptes les formats suivant : 
 
 * SCHEMA :  /ph/communecter/data/get/type/organizations/format/schema
 * PLP :  /ph/communecter/data/get/type/citoyens/format/plp
 
-## Les attributs retournés 
+Attention certains formats ne retourne pas forcement toutes les entités, voici la liste pour chaque format.
 
+COMMUNECTER :
+* Citoyen [citoyens]
+* Organisation [organizations]
+* Projet [projects]
+* Evènement [events]
+* Besoin [needs]
+
+SCHEMA : 
+* Citoyen [citoyens]
+* Organisation [organizations]
+* Projet [projects]
+* Evènement [events]
+* Besoin [needs]
+* City
+
+PLP : 
+* Citoyen [citoyens]
+
+## Les attributs
+
+Ici, vous aurez la description de tout les attribues des différentes entités qui sont retourner via l'api.
+
+### Format Communecter
+
+Exemple : 
 meta : 
 * limit : Nombre d'entité retournée
 * next : url retournant la suite des entités
