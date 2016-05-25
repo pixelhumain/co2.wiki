@@ -1,6 +1,7 @@
 # Get : Récupéré les informations.
 
-Depuis l'api vous avez la possibilité de récuperer différente information en provenance de Communecter: 
+Depuis l'api vous avez la possibilité de récupérer différentes informations en provenance de Communecter:
+ 
 * Citoyen [citoyens]
 * Organisation [organizations]
 * Projet [projects]
@@ -87,7 +88,10 @@ meta :
 * previous : url retournant la liste précédente des entités
 
 entities : toutes les entités en leurs identifiants en clé
-* name : nom de l'entité
+* name : Nom de l'entité
+* image : Url de l'image de profil de l'entité
+* urlCommunecter : Url de la fiche de l'entité sur Communecter
+* urlApi : Url qui retourne les informations d'une entités via l'api
 * address :
     * streetAddress : Numéro et nom de la rue
     * postalCode : Code postal
@@ -96,9 +100,13 @@ entities : toutes les entités en leurs identifiants en clé
     * codeInsee : Code insee de la commune
 * geo 
     * latitude : 
-    * longitude
-
-* tags : Tous les tags associés à l'entités
-* description : Description de l'entité.
+    * longitude :
+* geoPosition : autre format pour la position géographique de l'entité
 * shortDescription : Courte description de l'entité
+* description : Description de l'entité.
+* description : Description de l'entité.
+* description : Description de l'entité.
+* tags : Tous les tags associés à l'entités
+
+
 * links : les différents que l'entité a avec les autres
