@@ -104,9 +104,16 @@ entities : toutes les entités en leurs identifiants en clé
 * geoPosition : autre format pour la position géographique de l'entité
 * shortDescription : Courte description de l'entité
 * description : Description de l'entité.
-* description : Description de l'entité.
-* description : Description de l'entité.
+* email : L'email de l'entité.
+* phone : l'ensemble des numéros de téléphones de l'entité ( fixe, mobile et fax)
+* socialNetwork : l'ensemble des liens vers les autres réseaux sociaux de l'entité
 * tags : Tous les tags associés à l'entités
+* links : les différents liens que l'entité a avec les autres : 
+    * memberOf : liste des organisations dont l'entité est membre
+    * projects : liste des projets dont l'entité participe
+    * events : liste des évèements dont l'entité est membre
+    * projects : liste des projets dont l'entité participe
+    * followers : liste des citoyens dont l'entité suit.
+    * members : liste des citoyens membres de l'entité.
+    * needs : liste des besoins de l'entité.
 
-
-* links : les différents que l'entité a avec les autres
