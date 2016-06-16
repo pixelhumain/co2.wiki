@@ -110,9 +110,8 @@ entities : toutes les entités en leurs identifiants en clé
 * tags : Tous les tags associés à l'entités
 * links : les différents liens que l'entité a avec les autres : 
     * memberOf : liste des organisations dont l'entité est membre
-    * projects : liste des projets dont l'entité participe
-    * events : liste des évèements dont l'entité est membre
-    * projects : liste des projets dont l'entité participe
+    * projects : liste des projets dont l'entité contribue
+    * events : liste des événements dont l'entité est invité ou participe
     * followers : liste des citoyens dont l'entité suit.
     * members : liste des citoyens membres de l'entité.
     * needs : liste des besoins de l'entité.
