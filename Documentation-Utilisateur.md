@@ -1,6 +1,6 @@
 # Communecter c'est quoi ?
 
-Un réseau sociétal libre, développé de manière coopérative, qui vise à renforce la capacité d'implication citoyenne dans sa commune
+Un réseau sociétal libre, développé de manière coopérative, qui vise à renforcer la capacité d'implication citoyenne dans sa commune
 
 # Communecter sans être enregistré
 
