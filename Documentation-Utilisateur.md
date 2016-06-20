@@ -11,3 +11,6 @@ Les données de Communecter peuvent être consulté sans que vous soyez enregist
 # Documenter son profil
 
 # Débuter la communection
+
+# Fil d'actualité
+![](https://www.communecter.org/upload/communecter/projects/55dafac4e41d75571d848360/album/fil-actu-co.png)
