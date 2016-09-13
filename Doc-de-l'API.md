@@ -8,7 +8,7 @@ Depuis l'api vous avez la possibilité de récupérer différentes informations 
 * Evènement [events]
 * Besoin [needs]
 
-## Récupérer toute les entités
+## Récupérer toutes les entités
 
 /ph/communecter/data/get/type/[projects || citoyens || organizations || events || needs]
 
