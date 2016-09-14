@@ -8,6 +8,9 @@ Pour les développeurs et développeuses qui sont à l'aise avec les méthodes p
 
 La documentation technique est un peu éparpillée mais va être centralisée sur ce wiki
 
+En 2013 le projet a commencé comme une API sans FrontEnd ... avec l'interface, l'architecture a évolué
+
+
 Versions 0.15 et future version 0.16 : https://raw.githubusercontent.com/pixelhumain/communecter/master/docs/roadmap.org
 
 La version 0.17 est en route pour le mois de Novembre _(avec quelles fonctionnalités ?)_
@@ -116,6 +119,10 @@ https://github.com/josephpconley/swagger2postman
 Nécessité d'expérimenter des méthodes de serveur non centralisées (mais capable de gérer une montée en charge)
 
 
+***
+
+
+
 
 
 
@@ -157,38 +164,8 @@ dossiers modèles
 explique la MVC 
 https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing
 
-Yii
-
-Pixel humain : framework
 
 CTK : tout est orienté API et Restful
-
-Communecter.org 
-
-
-
-
-
-
-
-API sans frontend (2013)
-Interface, architecture qui a évoqué
-
-CTK souplesse
-
-Beaucoup de logique 
-
-stacks professionels  / questions de librairies
-
-
-
-
-
-
-
-
-
-
 
 
 
