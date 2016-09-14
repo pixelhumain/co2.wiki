@@ -1,1 +1,1 @@
-![](https://www.communecter.org/communecter)
+![](https://www.communecter.org/assets/7b7b8362/images/affiches/1AFF_BDB.jpg)
