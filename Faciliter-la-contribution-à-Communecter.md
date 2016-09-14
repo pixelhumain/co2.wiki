@@ -14,30 +14,33 @@ Yii dans Pixel Humain -> http://www.yiiframework.com/
 
 Le Framework donne un cadre pour ceux qui n'ont jamais fait de web
 
-Communecter version web
+# Communecter version web
 
-Communecter version mobile
+http://www.communecter.org
+
+readme de l'installation sur le github
+
+
+docker : https://github.com/pixelhumain/docker
+(testé)
+ 
+# Communecter version mobile
 
 Application mobile CommunEvent sur un stack meteor/NodeJS
 
 https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain&ah=lVN3mXqHKQjIOg3qHn0YzhiUebc&hl=fr
 
-
 Cherche un dev :: meteor pour backuper Thomas
 
 
-readme de l'installation sur le github
 
-Communecter / Le projet
+
 
 
 
 1e étape : installation
 
-application web
 
-docker : https://github.com/pixelhumain/docker
-(testé)
 
 meteor  (javascript pur) : https://github.com/pixelhumain/communEvent
 avec mongodb pour mobile
