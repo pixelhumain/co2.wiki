@@ -33,6 +33,8 @@ L’outil “Communecter” est simple d’utilisation et accessible à tous. Il
 
 ### a. Des fonctionnalités innovantes via différents modules interconnectés :
 
+![](http://nouvelle-aquitaine-fr.eu/communecter/images/moduleinterco.png)
+
 La part innovante du projet se retrouve dans les fonctionnalités suivantes dont une partie a été incubée à la Technopole de la Réunion :
 Application collectivité
 Une interface bidirectionnelle et interactive citoyens/collectivités
@@ -46,7 +48,9 @@ Des applications complètes de gestion d’événements, d’actions terrains et
 
 ### b. Un système d’information filtrable et paramétrable : 
 
-l’utilisateur définit ses centres d’intérêts à l’aide d’une liste de thématiques, tiré de l’activité et des compétences locales
+L’utilisateur définit ses centres d’intérêts à l’aide d’une liste de thématiques, tiré de l’activité et des compétences locales
+
+![](http://nouvelle-aquitaine-fr.eu/communecter/images/listethem.png)
 
 - il navigue et filtre l’information à l’aide d’un zoom administratif au travers de 6 périmètres géographiques 
 
