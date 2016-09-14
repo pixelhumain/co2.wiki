@@ -33,7 +33,7 @@ L’outil “Communecter” est simple d’utilisation et accessible à tous. Il
 
 ### a. Des fonctionnalités innovantes via différents modules interconnectés :
 
-
+![](http://nouvelle-aquitaine-fr.eu/communecter/images/moduleinterco.png)
 
 La part innovante du projet se retrouve dans les fonctionnalités suivantes dont une partie a été incubée à la Technopole de la Réunion :
 Application collectivité
