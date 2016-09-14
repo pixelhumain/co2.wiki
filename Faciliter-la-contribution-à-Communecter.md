@@ -1,8 +1,36 @@
+# Philosophie du projet
+
+Le code est écrit d'une manière très accessible pour les débutant-es, afin de permettre la meilleure intégration des contributions diverses.
+
+Pour les développeurs et développeuses qui sont à l'aise avec les méthodes plus "standard" dans l'industrie, il est proposé de coder de leur côté et de communiquer via l'API
+
+# Pixel humain 
+
+la communauté de développeurs/contributeurs autour de Communecter
+
+Readme de pixelhumain :: https://github.com/pixelhumain/pixelhumain
+
+Yii dans Pixel Humain -> http://www.yiiframework.com/
+
+Le Framework donne un cadre pour ceux qui n'ont jamais fait de web
+
+Communecter version web
+
+Communecter version mobile
+
+Application mobile CommunEvent sur un stack meteor/NodeJS
+
+https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain&ah=lVN3mXqHKQjIOg3qHn0YzhiUebc&hl=fr
+
+
+Cherche un dev :: meteor pour backuper Thomas
+
+
 readme de l'installation sur le github
 
 Communecter / Le projet
 
-https://github.com/pixelhumain/pixelhumain
+
 
 1e étape : installation
 
@@ -81,7 +109,7 @@ Host ++ API
 Composer :: lissé
 Gestion des modules, compozer gère la dépendance aux modules
 
-Readme de pixelhumain :: https://github.com/pixelhumain/pixelhumain
+
 
 Composer update API
 
@@ -101,22 +129,17 @@ CTK : tout est orienté API et Restful
 Communecter.org 
 
 
-Framework + de boulot à maintenir
 
-Yii dans Pixel Humain -> http://www.yiiframework.com/
 
-(pas encore eu le temps de passer à Yii2)
+
+
+
 
 Pour ceux qui n'ont jamais fait de web, Yii va cadrer, vraie modélisation objet
 
 CodeIgniter 
 
-Application mobile CommunEvent sur un stack meteor/NodeJS
 
-https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain&ah=lVN3mXqHKQjIOg3qHn0YzhiUebc&hl=fr
-
-
-Cherche un dev :: meteor pour backuper Thomas
 
 dev symphony 
 
