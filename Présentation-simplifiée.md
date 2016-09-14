@@ -101,6 +101,7 @@ Développer et favoriser les circuits courts de distribution
 # IV. “Communecter” est un projet pour qui ?
 
 a. Acteurs du projet
+![](http://nouvelle-aquitaine-fr.eu/communecter/images/acteursprojet.png)
 b. Bénéficiaires
 
 ![](http://nouvelle-aquitaine-fr.eu/communecter/images/beneficiaires.png)
