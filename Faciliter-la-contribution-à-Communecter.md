@@ -8,7 +8,11 @@ Pour les développeurs et développeuses qui sont à l'aise avec les méthodes p
 
 La documentation technique est un peu éparpillée mais va être centralisée sur ce wiki
 
+Versions 0.15 et future version 0.16 : https://raw.githubusercontent.com/pixelhumain/communecter/master/docs/roadmap.org
+
 La version 0.17 est en route pour le mois de Novembre _(avec quelles fonctionnalités ?)_
+
+Dans les versions futures, se posera à un moment la question globale de la qualité du code
 
 
 # Pixel humain 
@@ -22,6 +26,10 @@ Yii dans Pixel Humain -> http://www.yiiframework.com/
 Pour ceux qui n'ont jamais fait de web, Yii va cadrer, avec une vraie modélisation objet: c'est le rôle d'un framework
 
 Pas encore eu le temps de passer à Yii2
+
+
+
+_Proposition rajouter dans la doc des contrôleurs un lien vers la doc de Yii_
 
 
 
@@ -94,6 +102,15 @@ exemple : Vincent bosse sur un agrégateur de news Diaspora / Communecter (deux 
 Host ++ API
 
 
+Compléter la doc de l'API REST
+
+swagger description de l'API
+API Json dans Postman
+
+https://www.getpostman.com/docs/importing_swagger
+
+https://github.com/josephpconley/swagger2postman
+
 # Contribuer à Communecter côté serveur
 
 Nécessité d'expérimenter des méthodes de serveur non centralisées (mais capable de gérer une montée en charge)
@@ -154,11 +171,6 @@ Communecter.org
 
 
 
-
-Améliorer la qualité du code
-
-Doc des contrôleurs :: lien vers la doc de Yii
-
 API sans frontend (2013)
 Interface, architecture qui a évoqué
 
@@ -168,14 +180,6 @@ Beaucoup de logique
 
 stacks professionels  / questions de librairies
 
-Compléter la doc de l'API REST
-
-swagger description de l'API
-API Json dans Postman
-
-https://www.getpostman.com/docs/importing_swagger
-
-https://github.com/josephpconley/swagger2postman
 
 
 
