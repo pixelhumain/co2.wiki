@@ -4,6 +4,14 @@ Le code est écrit d'une manière très accessible pour les débutant-es, afin d
 
 Pour les développeurs et développeuses qui sont à l'aise avec les méthodes plus "standard" dans l'industrie, il est proposé de coder de leur côté et de communiquer via l'API
 
+# Evolution
+
+La documentation technique est un peu éparpillée mais va être centralisée sur ce wiki
+
+La version 0.17 est en route pour le mois de Novembre
+
+
+
 # Pixel humain 
 
 la communauté de développeurs/contributeurs autour de Communecter
@@ -12,17 +20,25 @@ Readme de pixelhumain :: https://github.com/pixelhumain/pixelhumain
 
 Yii dans Pixel Humain -> http://www.yiiframework.com/
 
-Le Framework donne un cadre pour ceux qui n'ont jamais fait de web
+Pour ceux qui n'ont jamais fait de web, Yii va cadrer, avec une vraie modélisation objet: c'est le rôle d'un framework
+
+Pas encore eu le temps de passer à Yii2
+
+
 
 # Communecter version web
 
 http://www.communecter.org
 
+* php riche en javascript
+* mongodb 
+
 readme de l'installation sur le github
+https://github.com/pixelhumain/communecter
+
 
 
 docker : https://github.com/pixelhumain/docker
-(testé)
  
 # Communecter version mobile
 
@@ -35,6 +51,7 @@ https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain
 * meteor  (javascript pur)
 * mongodb pour mobile
 
+Readme :
 https://github.com/pixelhumain/communEvent
 
 
@@ -44,85 +61,70 @@ _Cherche un dev meteor pour backuper Thomas_
 
 ***
 
+A ce stade on essaie de définir différents Points d'Entrée dans le projet
+L'idée est de bien segmenter toutes les entrées possibles (et rappeler cette liste dans chaque repo)
+
 # Contribuer à Communecter sur la documentation
-
-# Contribuer à Communecter comme intégrateur Front End
-
-# Contribuer à Communecter sur le PHP
-
-# Contribuer à Communecter sur un module indépendant
-
-# Contribuer à Communecter côté serveur
-
-
-1e étape : installation
-
-
-
-
-
-https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain&ah=lVN3mXqHKQjIOg3qHn0YzhiUebc&hl=fr
-
-php + mongodb : https://github.com/pixelhumain/communecter
-riche en javascript
-
-
-3 cas
-
-- je n'y connais rien en code mais je viens pour injecter de la documentation 
-
-- 
-
 
 contribuer aux explications
 
 https://github.com/pixelhumain/communecter/blob/master/views/default/explainPanels.php
 
+Idée d'évolution : avoir des fichiers Markdown sur le wiki, qui seraient récupérés automatiquement
 
-github :: directement des fichiers markdown
+# Contribuer à Communecter comme intégrateur Front End web
 
-segmenter les contributeurs en fonction
-
-pour expliquer sur les contributeurs FrontEnd
-
-Contribution dev
-
-Centralisation de la documentation
-
-https://github.com/pixelhumain/communecter/wiki
-
-Readme très vieux
-
-POINTS D'ENTREE dans le projet
-
-Segmenter toutes les entrées (et rappeler la liste dans chaque repo)
-
-
-documentation
-PHP
 Front End (jquery)
 
-intégrateur FrontEnd
-
-contenus 
+Différents langages sur une même page : choix assumé d'avoir des fichiers facilement lisibles pour des développeurs débutants
 
 
-Gêne pour des développeurs // avantage et inconvénient
 
-PHP et d'objet 
+# Contribuer à Communecter sur le PHP
 
-stagiaires, quelqu'un qui apprend
+# Contribuer à Communecter sur le stack meteor
 
+_Cherche un dev meteor pour backuper Thomas_
+
+# Contribuer à Communecter sur un module indépendant
 
 API --> fait son module indépendant
 
-0.17 mois de Novembre
-
-agrégateur perso de news
-
-Diaspora / Communecter
+exemple : Vincent bosse sur un agrégateur de news Diaspora / Communecter (deux réseaux complémentaires)
 
 Host ++ API
+
+
+# Contribuer à Communecter côté serveur
+
+Nécessité d'expérimenter des méthodes de serveur non centralisées (mais capable de gérer une montée en charge)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Composer :: lissé
@@ -153,14 +155,6 @@ Communecter.org
 
 
 
-
-Pour ceux qui n'ont jamais fait de web, Yii va cadrer, vraie modélisation objet
-
-CodeIgniter 
-
-
-
-dev symphony 
 
 Améliorer la qualité du code
 
