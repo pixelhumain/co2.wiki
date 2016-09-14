@@ -8,8 +8,7 @@ Pour les développeurs et développeuses qui sont à l'aise avec les méthodes p
 
 La documentation technique est un peu éparpillée mais va être centralisée sur ce wiki
 
-La version 0.17 est en route pour le mois de Novembre
-
+La version 0.17 est en route pour le mois de Novembre _(avec quelles fonctionnalités ?)_
 
 
 # Pixel humain 
