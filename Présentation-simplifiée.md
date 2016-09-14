@@ -31,7 +31,7 @@ La finalité du collectif Pixel Humain est d’apporter aux Collectivités, Asso
 
 L’outil “Communecter” est simple d’utilisation et accessible à tous. Il suffit de se « communecter » (en fournissant simplement un code postal et une adresse mail) pour accéder à une plateforme de concertation et d’interaction où l’utilisateur va pouvoir utiliser :
 
-a. Des fonctionnalités innovantes via différents modules interconnectés :
+### a. Des fonctionnalités innovantes via différents modules interconnectés :
 
 La part innovante du projet se retrouve dans les fonctionnalités suivantes dont une partie a été incubée à la Technopole de la Réunion :
 Application collectivité
@@ -44,7 +44,7 @@ Une modération des débats.
 Les idées, projets, actions seront agrégés et proposés au vote des utilisateurs.
 Des applications complètes de gestion d’événements, d’actions terrains et de projets qui permettent de bien refléter et capitaliser les résultats atteints. 
 
-b. Un système d’information filtrable et paramétrable : 
+### b. Un système d’information filtrable et paramétrable : 
 
 l’utilisateur définit ses centres d’intérêts à l’aide d’une liste de thématiques, tiré de l’activité et des compétences locales
 
@@ -68,16 +68,16 @@ Agriculture : mise en évidence des producteurs locaux, potager à la maison, cr
 Alimentation : liens étroits avec les associations locales (permaculture…), créations de projets de fermes pédagogiques
 
 # III. Pourquoi souhaitons nous réaliser “Communecter” ?
-a. Contexte
+### a. Contexte
 
 Nous sommes dans une époque charnière où le moment est venu de proposer au citoyen une alternative pour s'investir et participer  plus activement dans la vie locale. Une évolution qui passe par une adoption plus massive des avantages que propose la technologie actuelle. 
 La participation des habitants dans l'élaboration et la mise en place des projets de territoire sont des facteurs déterminants dans l'efficacité des politiques publiques.
 
-b. Besoins
+### b. Besoins
 
 Il apparaît important et urgent de redéfinir la place du citoyen dans la société, des besoins qui sont remontés au travers de l’étude de marché réalisée pour le projet. Ces besoins expriment un désir de coopération des citoyens pour améliorer leur qualité de vie, leur bien-être, la société au sein de laquelle ils vivent. En parallèle ils expriment un manque d’interaction avec les différentes parties prenantes de la vie publique. Les citoyens souhaitent désormais que chaque acteur puisse faire partie d’une concertation globale afin de permettre plus d’efficience dans les démarches entreprises pour améliorer leur environnement quotidien.
  
-c. Pertinence
+### c. Pertinence
 
 Ce type de projet est pertinent car
 la nécessité d’une cohésion sociale et d’un changement de paradigme est un sujet d’actualité : http://www.lemonde.fr/idees/article/2013/06/03/inventons-une-cyberdemocratie-pour-accompagner-la-civilisation-du-numerique_3423259_3232.html
@@ -85,12 +85,12 @@ l’évolution et l’innovation sont en marche : http://www.internetactu.net/20
 le projet répond  aux enjeux et aux besoins  exprimés par les citoyens
 le projet est en cohérence avec les politiques publiques actuelles :  http://www.ville.gouv.fr/IMG/pdf/dp-la-participation-des-citoyens-au-coeur-de-la-politique-de-la-ville.pdf) 
  
-d. Dans le cadre de projets d'intérêt général, il est plus vertueux de collaborer que de se concurrencer
+### d. Dans le cadre de projets d'intérêt général, il est plus vertueux de collaborer que de se concurrencer
 
 Il existe certes de nombreuses initiatives positives, tous domaines confondus, menées par des passionnés, des associations, des entreprises, et des administrations. Ces actions positives contribuent chacune à leur échelle à améliorer  la société mais restent cloisonnées et ne répondent que partiellement à la problématique. Il est temps de s’organiser et de se regrouper pour trouver de nouvelles orientations et solutions. A l’heure d’internet, tout est réuni pour fédérer les différentes initiatives positives mais isolées. 
-Le collectif Pixel Humain apporte un changement de paradigme accompagné d'innovation technologique; le projet “Communecter”l répond à la problématique  de façon systémique en s'adressant à tous les acteurs du territoire,  puis en leur offrant des avantages et bénéfices à une participation, le projet fédère ces acteurs pour devenir un véritable catalyseur d'initiatives. De plus le collectif Pixel Humain a initié une démarche collaborative avec d’autres projets citoyens  (W3C Social Working Group, Linkdata Platform, Assemblée Virtuelle, Unisson, GGouv, ChezNous, Démocratie Ouverte, OpenState, Sensorica ... ) pour créer une boite à outils commune (Toolkit Citoyen), inter opérable et développer une synergie n'ayant pas d'équivalent.
+Le collectif Pixel Humain apporte un changement de paradigme accompagné d'innovation technologique; le projet “Communecter” répond à la problématique  de façon systémique en s'adressant à tous les acteurs du territoire,  puis en leur offrant des avantages et bénéfices à une participation, le projet fédère ces acteurs pour devenir un véritable catalyseur d'initiatives. De plus le collectif Pixel Humain a initié une démarche collaborative avec d’autres projets citoyens  (W3C Social Working Group, Linkdata Platform, Assemblée Virtuelle, Unisson, GGouv, ChezNous, Démocratie Ouverte, OpenState, Sensorica ... ) pour créer une boite à outils commune (Toolkit Citoyen), inter opérable et développer une synergie n'ayant pas d'équivalent.
 
-e. Objectifs globaux  du projet
+### e. Objectifs globaux du projet
  
 Développement durable du territoire
 Fédérer les citoyens et rendre les habitants acteurs de la vie de leur quartier, territoire
