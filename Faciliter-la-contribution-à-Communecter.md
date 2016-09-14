@@ -28,22 +28,38 @@ docker : https://github.com/pixelhumain/docker
 
 Application mobile CommunEvent sur un stack meteor/NodeJS
 
+
 https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain&ah=lVN3mXqHKQjIOg3qHn0YzhiUebc&hl=fr
 
-Cherche un dev :: meteor pour backuper Thomas
+
+* meteor  (javascript pur)
+* mongodb pour mobile
+
+https://github.com/pixelhumain/communEvent
+
+
+_Cherche un dev meteor pour backuper Thomas_
 
 
 
+***
 
+# Contribuer à Communecter sur la documentation
 
+# Contribuer à Communecter comme intégrateur Front End
+
+# Contribuer à Communecter sur le PHP
+
+# Contribuer à Communecter sur un module indépendant
+
+# Contribuer à Communecter côté serveur
 
 
 1e étape : installation
 
 
 
-meteor  (javascript pur) : https://github.com/pixelhumain/communEvent
-avec mongodb pour mobile
+
 
 https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain&ah=lVN3mXqHKQjIOg3qHn0YzhiUebc&hl=fr
 
@@ -180,3 +196,5 @@ https://github.com/josephpconley/swagger2postman
 
 
 
+
+***
