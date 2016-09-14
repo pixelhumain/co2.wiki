@@ -50,6 +50,7 @@ l’utilisateur définit ses centres d’intérêts à l’aide d’une liste de
 
 - il navigue et filtre l’information à l’aide d’un zoom administratif au travers de 6 périmètres géographiques 
 
+![](http://nouvelle-aquitaine-fr.eu/communecter/images/zoomgeo.png)
 
 Quelques exemples d’actions concrètes réalisables à l’aide de la plateforme “Communecter” : 
 Périscolaire : outils d’informations pour découvrir et utiliser les activités périscolaires locales
