@@ -38,6 +38,8 @@ _Proposition rajouter dans la doc des contrôleurs un lien vers la doc de Yii_
 
 # Communecter version web
 
+
+
 http://www.communecter.org
 
 * php riche en javascript
@@ -46,9 +48,11 @@ http://www.communecter.org
 readme de l'installation sur le github
 https://github.com/pixelhumain/communecter
 
+Basé sur Citizen Tool Kit (CTK : tout est orienté API et Restful)
 
+Voir le MVC : https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing
 
-docker : https://github.com/pixelhumain/docker
+Pour l'installation docker : https://github.com/pixelhumain/docker
  
 # Communecter version mobile
 
@@ -92,6 +96,8 @@ Différents langages sur une même page : choix assumé d'avoir des fichiers fac
 
 # Contribuer à Communecter sur le PHP
 
+https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing
+
 # Contribuer à Communecter sur le stack meteor
 
 _Cherche un dev meteor pour backuper Thomas_
@@ -118,57 +124,3 @@ https://github.com/josephpconley/swagger2postman
 
 Nécessité d'expérimenter des méthodes de serveur non centralisées (mais capable de gérer une montée en charge)
 
-
-***
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Composer :: lissé
-Gestion des modules, compozer gère la dépendance aux modules
-
-
-
-Composer update API
-
-moteur de template ??
-
-dossiers modèles 
-
-explique la MVC 
-https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing
-
-
-CTK : tout est orienté API et Restful
-
-
-
-
-
-***
