@@ -1,7 +1,7 @@
-![](https://www.communecter.org/assets/7b7b8362/images/affiches/1AFF_BDB.jpg)
-Se communecter, 
+![Se communecter, 
 c’est se connecter à sa commune 
 Un e-mail,  un code postal et c’est parti…
+](https://www.communecter.org/assets/7b7b8362/images/affiches/1AFF_BDB.jpg)
 
 
 # Sommaire
@@ -100,7 +100,7 @@ Développer et favoriser les circuits courts de distribution
 
 # IV. “Communecter” est un projet pour qui ?
 
-a. Acteurs du projet
+a. Acteurs du projet`<br/>`
 ![](http://nouvelle-aquitaine-fr.eu/communecter/images/acteursprojet.png)
 b. Bénéficiaires
 
