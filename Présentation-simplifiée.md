@@ -27,7 +27,7 @@ promoteurs de leur activité propre, associative, entreprenariale...
 
 La finalité du collectif Pixel Humain est d’apporter aux Collectivités, Associations et Entreprises les réflexions individuelles et de donner aux individus l’intelligence collective.
 
-II. L’outil “Communecter” - description
+# II. L’outil “Communecter” - description
 
 L’outil “Communecter” est simple d’utilisation et accessible à tous. Il suffit de se « communecter » (en fournissant simplement un code postal et une adresse mail) pour accéder à une plateforme de concertation et d’interaction où l’utilisateur va pouvoir utiliser :
 
@@ -66,7 +66,8 @@ Logement : service d'annonces interactives, recueil des besoins des administrés
 Énergie : sensibilisation à la dépense énergétique, consommation produits HQE, partage d'information, débats sur la consommation plus durable / biens énergivores et non durables…
 Agriculture : mise en évidence des producteurs locaux, potager à la maison, création de projets de maraîchages collectifs / jardin participatif, de production alimentaire pour réduire le gachis...
 Alimentation : liens étroits avec les associations locales (permaculture…), créations de projets de fermes pédagogiques
-III. Pourquoi souhaitons nous réaliser “Communecter” ?
+
+# III. Pourquoi souhaitons nous réaliser “Communecter” ?
 a. Contexte
 
 Nous sommes dans une époque charnière où le moment est venu de proposer au citoyen une alternative pour s'investir et participer  plus activement dans la vie locale. Une évolution qui passe par une adoption plus massive des avantages que propose la technologie actuelle. 
@@ -97,7 +98,7 @@ Favoriser l'interaction entre les différentes acteurs du territoire
 Développer et favoriser les circuits courts de distribution 
  
 
-IV. “Communecter” est un projet pour qui ?
+# IV. “Communecter” est un projet pour qui ?
 
 a. Acteurs du projet
 b. Bénéficiaires
@@ -111,7 +112,7 @@ Le pro­jet aura des retombées économiques avec des dizaines d’emplois crée
 D’un point de vue qualitatif, La population dans son ensemble sera bénéficiaire direct du projet, les résultats du projet visent à améliorer la cohésion sociale, la qualité de vie, le bien-être, la santé en proposant un développement durable du territoire. La protection de l’environnement sera  aussi indirectement bénéficiaire du projet.
 
 
-V. Moyens mis en œuvre et engagements
+# V. Moyens mis en œuvre et engagements
 
 Pour correspondre aux valeurs et à l’éthique du projet, le projet “Communecter” est porté par une société coopérative d’intérêt collectif “Pixel Humain”,  l’outil est gratuit pour les utilisateurs, évolutif et open source.
   
@@ -130,26 +131,15 @@ Inscription libre des citoyens, associations et entreprises
 Propagation virale : dès qu’un seuil plancher d’utilisateurs sur une commune est atteint, nous démarchons la collectivité avec une stratégie adaptée.
 Garantie de relation gagnant/gagnant en utilisant et recommandant  “Communecter”
 Un plan marketing et une communication adaptés : motion, site vitrine, plaquettes, diffusion originale, actions terrain...
- 
 
+# VI. Partenaires
 
-
-
-VI. Partenaires
-VII. Résultats  : voir doc Evaluation et indicateurs Pixel Humain.pdf
+# VII. Résultats  : voir doc Evaluation et indicateurs Pixel Humain.pdf
 
 Le projet “Communecter” est un projet autant efficace qu’efficient. Le support choisi pour le projet est celui d’un site internet et d’applications mobiles. Sachant que la majorité de la population est titulaire d’un abonnement internet,  il est un outil précieux pour fédérer les gens,  se rencontrer,  simplifier la communication et partager de l’information. Les applications mobiles permettront des actions simples en temps réél, 24h/24 et de n’importe où. Les fonctionnalités offertes grâce à la technologie actuelle permettront la mise en réseau des utilisateurs, la valorisation du territoire, la mise en relation avec des services de proximité, la concertation et l’interaction. Le côté virtuel du projet (le Pixel) favorisera ainsi les actions, les événements et les projets qui seront entrepris sur le terrain (l’Humain).
  L’innovation technique du projet permettra un investissement faible comparé aux actions qui seront entreprises au sein du projet et aux résultats obtenus pour les participants et la population.
 
-
-
-
-
-
-
-
-
-VIII. Viabilité du projet
+# VIII. Viabilité du projet
 
 Pour garantir la pérennité du projet, l’équipe à l’origine du projet souhaite s’investir durablement dans le pro­jet et en assurer la gouvernance, garantir son éthique, son évaluation ainsi que sa montée en charge.
 Pour garantir la partie financière du projet, le chiffre d’affaire, détaillé dans un Business Plan Social, sera assuré par cinq sources de revenus diversifiées :
