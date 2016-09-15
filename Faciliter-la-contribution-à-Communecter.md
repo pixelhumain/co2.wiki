@@ -106,7 +106,7 @@ _Cherche un dev meteor pour backuper Thomas_
 
 API --> fait son module indépendant
 
-exemple : Vincent bosse sur un agrégateur de news Diaspora / Communecter (deux réseaux complémentaires)
+exemple : Vincent a un projet d'agrégateur de news/feeds intégrant Diaspora et Communecter (deux réseaux complémentaires)
 
 Host ++ API
 
