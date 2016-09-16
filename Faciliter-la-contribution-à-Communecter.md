@@ -26,7 +26,7 @@ Readme de pixelhumain :: https://github.com/pixelhumain/pixelhumain
 
 Yii dans Pixel Humain -> http://www.yiiframework.com/
 
-Pour ceux qui n'ont jamais fait de web, Yii va cadrer, avec une vraie modélisation objet: c'est le rôle d'un framework
+Pour ceux qui n'ont jamais fait de web, Yii va cadrer, avec une vraie modélisation MVC (modele/vue/controller): c'est le rôle d'un framework
 
 Pas encore eu le temps de passer à Yii2
 
