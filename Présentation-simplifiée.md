@@ -33,7 +33,7 @@ L’outil “Communecter” est simple d’utilisation et accessible à tous. Il
 
 ### a. Des fonctionnalités innovantes via différents modules interconnectés :
 
-![](http://nouvelle-aquitaine-fr.eu/communecter/images/moduleinterco0001.png)
+![](http://misc.nouvelle-aquitaine-fr.eu/communecter/images/moduleinterco0001.png)
 
 La part innovante du projet se retrouve dans les fonctionnalités suivantes dont une partie a été incubée à la Technopole de la Réunion :
 Application collectivité
@@ -50,11 +50,11 @@ Des applications complètes de gestion d’événements, d’actions terrains et
 
 L’utilisateur définit ses centres d’intérêts à l’aide d’une liste de thématiques, tiré de l’activité et des compétences locales
 
-![](http://nouvelle-aquitaine-fr.eu/communecter/images/listethem.png)
+![](http://misc.nouvelle-aquitaine-fr.eu/communecter/images/listethem.png)
 
 - il navigue et filtre l’information à l’aide d’un zoom administratif au travers de 6 périmètres géographiques 
 
-![](http://nouvelle-aquitaine-fr.eu/communecter/images/zoomgeo.png)
+![](http://misc.nouvelle-aquitaine-fr.eu/communecter/images/zoomgeo.png)
 
 Quelques exemples d’actions concrètes réalisables à l’aide de la plateforme “Communecter” : 
 Périscolaire : outils d’informations pour découvrir et utiliser les activités périscolaires locales
@@ -107,11 +107,11 @@ Développer et favoriser les circuits courts de distribution
 
 ### a. Acteurs du projet
 
-![](http://nouvelle-aquitaine-fr.eu/communecter/images/acteursprojet0001.png)
+![](http://misc.nouvelle-aquitaine-fr.eu/communecter/images/acteursprojet0001.png)
 
 ### b. Bénéficiaires
 
-![](http://nouvelle-aquitaine-fr.eu/communecter/images/beneficiaires0001.png)
+![](http://misc.nouvelle-aquitaine-fr.eu/communecter/images/beneficiaires0001.png)
 
 Le projet est ouvert à tous, sans distinction. Les bénéficiaires directs seront les acteurs du projet ; les jeunes, les adultes travaillant dans les domaines d’intérêt général, ceux au chômage, la population enclavée, les associations, les entreprises ainsi que les collectivités locales.
 Sur le territoire de la Réunion, nous avons ciblé, sur 5 ans, une fourchette basse et haute de participants: entre 17 000 et 30  000 citoyens sur une population de 350 000 actifs dont environ 7000 chômeurs et 8000 personnes vivant dans les hauts de l’île. Une estimation de 500 associations sur plus de 2000 actives sur le territoire, une projection de 900 entreprises sur 34 000 présentes, devraient rejoindre la dynamique proposée par le collectif Pixel Humain. Le projet vise l’adhésion de 60% des collectivités progressivement à savoir 16 sur 24 communes, le Conseil Général et le Conseil Régional.
