@@ -78,7 +78,7 @@ _Cherche un dev meteor pour backuper Thomas_
 A ce stade on essaie de définir différents Points d'Entrée dans le projet
 L'idée est de bien segmenter toutes les entrées possibles (et rappeler cette liste dans chaque repo)
 
-# Contribuer à Communecter sur la documentation
+#  Point d'Entrée à Communecter sur la documentation
 
 contribuer aux explications
 
@@ -86,7 +86,7 @@ https://github.com/pixelhumain/communecter/blob/master/views/default/explainPane
 
 Idée d'évolution : avoir des fichiers Markdown sur le wiki, qui seraient récupérés automatiquement
 
-# Contribuer à Communecter comme intégrateur Front End web
+# Point d'Entrée à Communecter comme intégrateur Front End web
 
 Front End (jquery)
 
@@ -94,15 +94,17 @@ Différents langages sur une même page : choix assumé d'avoir des fichiers fac
 
 
 
-# Contribuer à Communecter sur le PHP
+# Point d'Entrée à Communecter sur le PHP
 
 https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing
 
-# Contribuer à Communecter sur le stack meteor
+# Point d'Entrée à Communecter sur le stack meteor
 
 _Cherche un dev meteor pour backuper Thomas_
 
-# Contribuer à Communecter sur un module indépendant
+# Point d'Entrée à Communecter sur un module indépendant
+
+voir : https://github.com/pixelhumain/api
 
 API --> fait son module indépendant
 
@@ -120,7 +122,7 @@ https://www.getpostman.com/docs/importing_swagger
 
 https://github.com/josephpconley/swagger2postman
 
-# Contribuer à Communecter côté serveur
+# Point d'Entrée à Communecter côté serveur
 
 Nécessité d'expérimenter des méthodes de serveur non centralisées (mais capable de gérer une montée en charge)
 
