@@ -144,6 +144,8 @@ Un plan marketing et une communication adaptés : motion, site vitrine, plaquett
 
 # VI. Partenaires
 
+![](http://misc.nouvelle-aquitaine-fr.eu/communecter/images/partenaires0001.png)
+
 # VII. Résultats  : voir doc Evaluation et indicateurs Pixel Humain.pdf
 
 Le projet “Communecter” est un projet autant efficace qu’efficient. Le support choisi pour le projet est celui d’un site internet et d’applications mobiles. Sachant que la majorité de la population est titulaire d’un abonnement internet,  il est un outil précieux pour fédérer les gens,  se rencontrer,  simplifier la communication et partager de l’information. Les applications mobiles permettront des actions simples en temps réél, 24h/24 et de n’importe où. Les fonctionnalités offertes grâce à la technologie actuelle permettront la mise en réseau des utilisateurs, la valorisation du territoire, la mise en relation avec des services de proximité, la concertation et l’interaction. Le côté virtuel du projet (le Pixel) favorisera ainsi les actions, les événements et les projets qui seront entrepris sur le terrain (l’Humain).
