@@ -11,9 +11,10 @@ La documentation technique est un peu éparpillée mais va être centralisée su
 En 2013 le projet a commencé comme une API sans FrontEnd ... avec l'interface, l'architecture a évolué
 
 
-Versions 0.15 et future version 0.16 : https://raw.githubusercontent.com/pixelhumain/communecter/master/docs/roadmap.org
+Roadmap (nouvelles fonctionnalités en cours d'intégration) : https://raw.githubusercontent.com/pixelhumain/communecter/master/docs/roadmap.org
 
-La version 0.17 est en route pour le mois de Novembre _(avec quelles fonctionnalités ?)_
+Wishlist (possibilités d'évolution futures)
+
 
 Dans les versions futures, se posera à un moment la question globale de la qualité du code
 
