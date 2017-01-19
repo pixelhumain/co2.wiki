@@ -12,6 +12,8 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 * [Fonctionnement PHP](https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing)
 
 
+***
+
 
 
 > # Évolution
