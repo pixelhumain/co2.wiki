@@ -1,1 +1,13 @@
 Bienvenue sur le wiki de Communecter
+
+Glossaire
+
+Communecter : réseau social citoyen qui est le coeur du projet
+
+Commun'Event : applicaton web (pour Android) qui permet d'accéder aux événements de Communecter sur smartphone
+
+Network : des cartes thématiques
+
+Open Atlas : c'est l'association (basée à la réunion) qui porte juridiquement le projet
+
+Pixel Humain : c'est le collectif de développeurs qui code les outils autour
