@@ -1,6 +1,6 @@
 # Get : Récupérer des informations
 
-Depuis l'API vous avez la possibilité de récupérer différentes informations en provenance de Communecter:
+Depuis l'API vous avez la possibilité de récupérer différentes informations en provenance de Communecter :
  
 * Citoyen : `[citoyens]`
 * Organisation : `[organizations]`
@@ -19,10 +19,10 @@ Pour voir la description du résultat aller dans la rubrique "Les attributs"
 ## Paramétrer la recherche
 
 Vous avez la possibilité d'ajouter des paramètres pour peaufiner votre recherche : 
-* Identifiant [id]
-* Tags [tags]
-* Code Insee [insee]
-* Format [format]
+* Identifiant : `[id]`
+* Tags : `[tags]`
+* Code Insee : `[insee]`
+* Format : `[format]`
 
 ### Récupérer une entité via son identifiant
 
