@@ -1,1 +1,1 @@
-Welcome to the communecter wiki!
+Bienvenue sur le wiki de Communecter
