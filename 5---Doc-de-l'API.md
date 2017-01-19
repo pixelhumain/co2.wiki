@@ -14,7 +14,7 @@ Depuis l'API vous avez la possibilité de récupérer différentes informations 
 
 Exemple : `/ph/communecter/data/get/type/organizations/`
 
-Pour voir la description du résultat aller dans la rubrique "Les attributs"
+Pour voir la description du résultat aller dans la rubrique [["Les attributs"|https://github.com/pixelhumain/communecter/wiki/5---Doc-de-l'API#les-attributs]]
 
 ## Paramétrer la recherche
 
@@ -73,7 +73,7 @@ SCHEMA
 * City
 
 PLP
-* Citoyen `[citoyens]`
+* `[citoyens]` Citoyen
 
 ## Les attributs
 
@@ -143,6 +143,6 @@ meta :
     * L'utilisateur est créé en base de données.
     * Il n'est pas encore validé et ne pourra pas se logguer
     * Un mail lui est envoyé avec un lien de validation pour activer son compte
-    * En version bêta, il y a un flag betaTester qui est positionné pour filtrer les utilisateurs bêta testeur. Par défaut, il est à false.
+    * En version bêta, il y a un flag `betaTester` qui est positionné pour filtrer les utilisateurs bêta testeur. Par défaut, il est à `false`.
 
 Le code utilisé est ici : [citizenToolKit/controllers/person/RegisterAction.php](citizenToolKit/controllers/person/RegisterAction.php) (lien mort)
