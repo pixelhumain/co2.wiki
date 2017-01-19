@@ -2,11 +2,11 @@
 
 Depuis l'API vous avez la possibilité de récupérer différentes informations en provenance de Communecter:
  
-* Citoyen `[citoyens]`
-* Organisation `[organizations]`
-* Projet `[projects]`
-* Evènement `[events]`
-* Besoin `[needs]`
+* Citoyen : `[citoyens]`
+* Organisation : `[organizations]`
+* Projet : `[projects]`
+* Evènement : `[events]`
+* Besoin : `[needs]`
 
 ## Récupérer toutes les entités
 
@@ -145,4 +145,4 @@ meta :
     * Un mail lui est envoyé avec un lien de validation pour activer son compte
     * En version bêta, il y a un flag betaTester qui est positionné pour filtrer les utilisateurs bêta testeur. Par défaut, il est à false.
 
-Le code utilisé est ici : citizenToolKit/controllers/person/RegisterAction.php
+Le code utilisé est ici : [citizenToolKit/controllers/person/RegisterAction.php](citizenToolKit/controllers/person/RegisterAction.php) (lien mort)
