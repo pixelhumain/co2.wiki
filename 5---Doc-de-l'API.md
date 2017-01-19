@@ -1,4 +1,4 @@
-# Get : Récupérer les informations.
+# Get : Récupérer des informations
 
 Depuis l'API vous avez la possibilité de récupérer différentes informations en provenance de Communecter:
  
