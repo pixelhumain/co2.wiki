@@ -1,5 +1,5 @@
 # Association Pixel Humain
-* [le site](http://www.pixelhumain.com/)
+* [Site internet](http://www.pixelhumain.com/)
 * [Blog](http://blog.pixelhumain.com/)
 * [Groupe facebook](https://www.facebook.com/pixel.humain.7?ref=ts&fref=ts)
 * [Twitter](https://twitter.com/search?src=typd&q=pixel%20humain&lang=fr)
