@@ -1,7 +1,8 @@
-![Se communecter, 
+[![Se communecter, 
 c’est se connecter à sa commune 
 Un e-mail,  un code postal et c’est parti…
-](https://www.communecter.org/assets/cdafddf8/images/docs/schemas/schema-global-12.png)
+](https://www.communecter.org/assets/cdafddf8/images/docs/schemas/schema-global-12.png)](https://vimeo.com/161594058)
+
 
 
 # Sommaire
