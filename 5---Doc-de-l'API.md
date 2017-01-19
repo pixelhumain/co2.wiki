@@ -2,11 +2,11 @@
 
 Depuis l'API vous avez la possibilité de récupérer différentes informations en provenance de Communecter :
  
-* Citoyen : `[citoyens]`
-* Organisation : `[organizations]`
-* Projet : `[projects]`
-* Evènement : `[events]`
-* Besoin : `[needs]`
+* `[citoyens]` Citoyen
+* `[organizations]` Organisation
+* `[projects]` Projet
+* `[events]` Événement
+* `[needs]` Besoin
 
 ## Récupérer toutes les entités
 
@@ -19,10 +19,10 @@ Pour voir la description du résultat aller dans la rubrique "Les attributs"
 ## Paramétrer la recherche
 
 Vous avez la possibilité d'ajouter des paramètres pour peaufiner votre recherche : 
-* Identifiant : `[id]`
-* Tags : `[tags]`
-* Code Insee : `[insee]`
-* Format : `[format]`
+* `[id]` Identifiant
+* `[tags]` Tags
+* `[insee]` Code Insee
+* `[format]` Format
 
 ### Récupérer une entité via son identifiant
 
@@ -52,27 +52,27 @@ Exemple : `/ph/communecter/data/get/type/organizations/insee/33402`
 L'API prend en compte différents formats pour le résultat. Par défaut, c'est le format que propose Communecter.
 Nous prenons aussi en comptes les formats suivant : 
 
-* SCHEMA :  `/ph/communecter/data/get/type/organizations/format/schema`
-* PLP :  `/ph/communecter/data/get/type/citoyens/format/plp`
+* SCHEMA  `/ph/communecter/data/get/type/organizations/format/schema`
+* PLP  `/ph/communecter/data/get/type/citoyens/format/plp`
 
 Attention certains formats ne retourne pas forcement toutes les entités, voici la liste pour chaque format.
 
-COMMUNECTER :
-* Citoyen `[citoyens]`
-* Organisation `[organizations]`
-* Projet `[projects]`
-* Evènement `[events]`
-* Besoin `[needs]`
+COMMUNECTER
+* `[citoyens]` Citoyen
+* `[organizations]` Organisation
+* `[projects]` Projet
+* `[events]` Événement
+* `[needs]` Besoin
 
-SCHEMA : 
-* Citoyen `[citoyens]`
-* Organisation `[organizations]`
-* Projet `[projects]`
-* Evènement `[events]`
-* Besoin `[needs]`
+SCHEMA
+* `[citoyens]` Citoyen
+* `[organizations]` Organisation
+* `[projects]` Projet
+* `[events]` Événement
+* `[needs]` Besoin
 * City
 
-PLP : 
+PLP
 * Citoyen `[citoyens]`
 
 ## Les attributs
@@ -83,38 +83,38 @@ Ici, vous aurez la description de tout les attribues des différentes entités q
 
 Exemple : 
 meta : 
-* `limit` : Nombre d'entités retournée
-* `next` : url retournant la suite des entités
-* `previous` : url retournant la liste précédente des entités
+* `limit` Nombre d'entités retournée
+* `next` url retournant la suite des entités
+* `previous` url retournant la liste précédente des entités
 
-`entities` : toutes les entités en leurs identifiants en clé
-* `name` : Nom de l'entité
-* `image` : Url de l'image de profil de l'entité
-* `urlCommunecter` : Url de la fiche de l'entité sur Communecter
-* `urlApi` : Url qui retourne les informations d'une entité via l'API
-* `address` :
-    * `streetAddress` : Numéro et nom de la rue
-    * `postalCode` : Code postal
-    * `addressLocality` : Nom de la commune
-    * `addressCountry` : Nom du Pays
-    * `codeInsee` : Code Insee de la commune
+`entities` toutes les entités en leurs identifiants en clé
+* `name` Nom de l'entité
+* `image` Url de l'image de profil de l'entité
+* `urlCommunecter` Url de la fiche de l'entité sur Communecter
+* `urlApi` Url qui retourne les informations d'une entité via l'API
+* `address`
+    * `streetAddress` Numéro et nom de la rue
+    * `postalCode` Code postal
+    * `addressLocality` Nom de la commune
+    * `addressCountry` Nom du Pays
+    * `codeInsee` Code Insee de la commune
 * `geo` 
     * `latitude`
     * `longitude`
-* `geoPosition` : autre format pour la position géographique de l'entité
-* `shortDescription` : Courte description de l'entité
-* `description` : Description de l'entité.
-* `email` : L'email de l'entité.
-* `phone` : l'ensemble des numéros de téléphones de l'entité ( fixe, mobile et fax)
-* `socialNetwork` : l'ensemble des liens vers les autres réseaux sociaux de l'entité
-* `tags` : Tous les tags associés à l'entité
-* `links` : les différents liens que l'entité a avec les autres : 
-    * `memberOf` : liste des organisations dont l'entité est membre
-    * `projects` : liste des projets dont l'entité contribue
-    * `events` : liste des événements dont l'entité est invitée ou participe
-    * `followers` : liste des citoyens dont l'entité suit.
-    * `members` : liste des citoyens membres de l'entité.
-    * `needs` : liste des besoins de l'entité.
+* `geoPosition` Autre format pour la position géographique de l'entité
+* `shortDescription` Courte description de l'entité
+* `description` Description de l'entité.
+* `email` L'email de l'entité.
+* `phone` L'ensemble des numéros de téléphones de l'entité ( fixe, mobile et fax)
+* `socialNetwork` L'ensemble des liens vers les autres réseaux sociaux de l'entité
+* `tags` Tous les tags associés à l'entité
+* `links` Les différents liens que l'entité a avec les autres : 
+    * `memberOf` Liste des organisations dont l'entité est membre
+    * `projects` Liste des projets dont l'entité contribue
+    * `events` Liste des événements dont l'entité est invitée ou participe
+    * `followers` Liste des citoyens dont l'entité suit.
+    * `members` Liste des citoyens membres de l'entité.
+    * `needs` Liste des besoins de l'entité.
 
 
 #REST Services 
@@ -124,20 +124,20 @@ meta :
 ## Register a new user
 * url : xxxxx.communecter.org/communecter/person/register
 * params dans le post :
-    * `name` : string
-    * `username` : string. Unique on the plateforme
-    * `email` : well formated email
-    * `cp` : existing postalCode
-    * `geoPosLatitude` : float
-    * `geoPosLongitude` : float
+    * `name` string
+    * `username` string. Unique on the plateforme
+    * `email` well formated email
+    * `cp` existing postalCode
+    * `geoPosLatitude` float
+    * `geoPosLongitude` float
     * `pwd :` non encrypted password
-    * `city` : String Insee code
-    * `pendingUserId` : String. Si l'utilisateur est déjà en base de données (il a été invité et son profil est temporaire), son identifiant est passé en paramètre. Dans ce cas l'utilisateur n'est pas créé, mais il est mis à jour.
+    * `city` String Insee code
+    * `pendingUserId` String. Si l'utilisateur est déjà en base de données (il a été invité et son profil est temporaire), son identifiant est passé en paramètre. Dans ce cas l'utilisateur n'est pas créé, mais il est mis à jour.
 
 * Retour (json) : 
-    * `result` : boolean
-    * `msg` : String : message d'erreur
-    * `id` : identifiant de l'utilisateur nouvellement créé.
+    * `result` boolean
+    * `msg` String : message d'erreur
+    * `id` identifiant de l'utilisateur nouvellement créé.
 
 * Fonctionnement :
     * L'utilisateur est créé en base de données.
