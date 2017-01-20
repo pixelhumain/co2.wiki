@@ -5,7 +5,7 @@ Nous nous efforçons à rendre la contribution le plus simple possible. Pour nou
 # Contribuer au code
 N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissiez y contribuer facilement.
 Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il est possible de coder de votre côté et de communiquer via l'API.
-## Ressources
+### Ressources
 * [Feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/communecter/master/docs/roadmap.org)
 * [Application mobile](https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain&ah=lVN3mXqHKQjIOg3qHn0YzhiUebc&hl=fr)
 * [API](https://github.com/pixelhumain/api)
@@ -13,15 +13,15 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 
 
 # Contribuer au wiki
-Il manque une page sur ce wiki : créez-en une.
-
+Il manque une page sur ce wiki : créez-en une. 
 Vous avez identifier une faute de français : modifiez la page :).
 ...
 
 ### Astuces
-Si vous créer une page n'oubliez pas de l'intégrer au menu du wiki.
+* Si vous créer une page n'oubliez pas de l'intégrer au menu du wiki.
+* Si vous modifiez le nom d'une page, pensez à modifier le lien du menu pointant vers cette page.
 
-Si vous modifiez le nom d'une page, pensez à modifier le lien du menu pointant vers cette page.
+
 ***
 
 
