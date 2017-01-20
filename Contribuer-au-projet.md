@@ -19,9 +19,9 @@ Vous avez identifier une faute de français : modifiez la page :).
 ...
 
 ### Astuces
-Si vous créer une page n'oubliez pas l'intégrer au menu du wiki.
+Si vous créer une page n'oubliez pas de l'intégrer au menu du wiki.
 
-Si vous modifiez le nom d'une page, pensez à modifier le lien pointant vers cette page dans le menu.
+Si vous modifiez le nom d'une page, pensez à modifier le lien du menu pointant vers cette page.
 ***
 
 
