@@ -6,8 +6,8 @@ Un e-mail,  un code postal et c’est parti…
 
 # Sommaire
 
-* [I. Le projet “Communecter” - c’est quoi ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#i-le-projet-communecter---cest-quoi-)
-* [II. L’outil “Communecter” - description](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/_edit#ii-loutil-communecter---description)
+* [I. Le projet “Communecter” : c’est quoi ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#i-le-projet-communecter---cest-quoi-)
+* [II. L’outil “Communecter” : description](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#ii-loutil-communecter---description)
 * [III. Pourquoi souhaitons-nous réaliser “Communecter” ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/_edit#iii-pourquoi-souhaitons-nous-r%C3%A9aliser-communecter-)
 * [IV. “Communecter” est un projet pour qui ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/_edit#iv-communecter-est-un-projet-pour-qui-)
 * [V. Moyens mis en œuvre et engagements](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/_edit#v-moyens-mis-en-%C5%93uvre-et-engagements)
