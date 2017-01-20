@@ -1,7 +1,3 @@
-# Importer des données
-
-## Format 
-
 ### Organisations
 
 Type de fichiers autorisés : 
