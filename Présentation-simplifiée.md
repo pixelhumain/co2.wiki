@@ -8,12 +8,12 @@ Un e-mail,  un code postal et c’est parti…
 
 * [I. Le projet “Communecter” : c’est quoi ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#i-le-projet-communecter---cest-quoi-)
 * [II. L’outil “Communecter” : description](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#ii-loutil-communecter---description)
-* [III. Pourquoi souhaitons-nous réaliser “Communecter” ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/iii-pourquoi-souhaitons-nous-r%C3%A9aliser-communecter-)
-* [IV. “Communecter” est un projet pour qui ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/iv-communecter-est-un-projet-pour-qui-)
-* [V. Moyens mis en œuvre et engagements](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/_edit#v-moyens-mis-en-%C5%93uvre-et-engagements)
-* [VI. Partenaires](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/_edit#vi-partenaires)
-* [VII. Résultats](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/_edit#vii-r%C3%A9sultats---voir-doc-evaluation-et-indicateurs-pixel-humainpdf)
-* [VIII. Viabilité du projet](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e/_edit#viii-viabilit%C3%A9-du-projet)
+* [III. Pourquoi souhaitons-nous réaliser “Communecter” ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#iii-pourquoi-souhaitons-nous-r%C3%A9aliser-communecter-)
+* [IV. “Communecter” est un projet pour qui ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#iv-communecter-est-un-projet-pour-qui-)
+* [V. Moyens mis en œuvre et engagements](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#v-moyens-mis-en-%C5%93uvre-et-engagements)
+* [VI. Partenaires](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#vi-partenaires)
+* [VII. Résultats](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#vii-r%C3%A9sultats---voir-doc-evaluation-et-indicateurs-pixel-humainpdf)
+* [VIII. Viabilité du projet](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#viii-viabilit%C3%A9-du-projet)
 
 # I. Le projet “Communecter” - c’est quoi ?
 “Communecter” est un outil innovant et open source de développement de territoire avec une approche locale (quartier, commune, département, région...) disponible sur des applications mobiles et internet. 
