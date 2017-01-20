@@ -13,12 +13,14 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 
 
 # Contribuer au wiki
-Il manque une page sur ce wiki : créez-en une
-Vous avez identifier une faute de français : modifiez la page
+Il manque une page sur ce wiki : créez-en une.
+
+Vous avez identifier une faute de français : modifiez la page :).
 ...
 
 ### Astuces
-Si vous créer une page n'oubliez pas l'intégrer au menu du wiki
+Si vous créer une page n'oubliez pas l'intégrer au menu du wiki.
+
 Si vous modifiez le nom d'une page, pensez à modifier le lien pointant vers cette page dans le menu.
 ***
 
