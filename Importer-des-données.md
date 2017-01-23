@@ -11,10 +11,8 @@ Règles :
 
 Informations obligatoires : 
 * Nom de l'organisme
-* Numéro et nom de la voie
 * Code Postal
 * Ville
-* Email
 * Type : (Association, Groupe, Entreprise ou Groupe Gouvernemental)
 
 Informations optionnelles : 
@@ -22,6 +20,8 @@ Informations optionnelles :
              ( Si plusieurs numéros, mettre un seul numéro par colonne)
 * URL
 * Description
+* Numéro et nom de la voie
+* Email
 * Tags ( Si plusieurs tags, mettre un seul tags par colonne)
 * Contact : 
          * Nom et Prénom du contact
