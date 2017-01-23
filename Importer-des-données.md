@@ -16,14 +16,19 @@ Informations obligatoires :
 * Type : (Association, Groupe, Entreprise ou Groupe Gouvernemental)
 
 Informations optionnelles : 
-* Téléphones (Format recommandé : "+33 6 00 00 00 00")
-             ( Si plusieurs numéros, mettre un seul numéro par colonne)
+* Téléphones
+         * Format recommandé : "+33 6 00 00 00 00")
+         * Si plusieurs numéros, mettre un seul numéro par colonne)
+         * On peut en ajouter autant qu'on le souhaite
+         * Différents types de téléphone : Mobile, Fixe et Fax
 * URL
 * Description
 * Numéro et nom de la voie
 * Email
 * Tags ( Si plusieurs tags, mettre un seul tags par colonne)
-* Contact : 
+* Site Web
+* Latitude / Longitude
+* Contact ? : 
          * Nom et Prénom du contact
          * Rôle du contact au sein de l'organisme
          * Téléphone du contact ( Si plusieurs numéros, mettre un seul numéro par colonne)
