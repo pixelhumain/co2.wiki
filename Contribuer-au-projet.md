@@ -1,5 +1,5 @@
 # Philosophie du projet
-Nous nous efforçons à rendre la contribution le plus simple possible. Pour nous aider dans cette démarche ça se passe [ici](https://chat.initiative.place/channel/co_holoptisme).
+Nous nous efforçons à rendre la contribution la plus simple possible. Pour nous aider dans cette démarche ça se passe [ici](https://chat.initiative.place/channel/co_holoptisme).
 **Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur le chat du projet. [Le channel "Accueil"]( https://chat.initiative.place/channel/accueil) est là pour ça.**
 
 # Contribuer au code
