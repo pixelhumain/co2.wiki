@@ -37,119 +37,109 @@ Informations optionnelles :
 
 
 # Code
-`{`
-    `"_id" : ObjectId("STRING"),`
-    `"name" : "STRING",`
-    `"email" : "STRING",`
-    `"type" : "STRING",`
-    `"address" : {`
-
-            `"@type": "PostalAddress",`
-
-            `"postalCode" : "STRING",`
-
-            `"addressLocality" : "STRING",`
-
-            `"codeInsee" : "STRING",`
-
-            `"streetAddress" : "STRING",`
-
-        `"addressCountry" : "STRING",`
-
-    `"regionName": "Nord-Pas-de-Calais-Picardie",`
-
-    `"depName": "NORD"`
-
-    `},`
-    `addresses : [`
-        `"address"`
-        `],`
-    `"geo" : {`
-        `"latitude" : "FLOAT",`
-        `"longitude" : "FLOAT",`
-        `"@type": "GeoCoordinates",`
-    `},`
-    `geoPosition": {`
-        `"type": "Point",`
-        `"coordinates": [ `
-           `"latitude -> FLOAT",`
-           `"longitude -> FLOAT"`
-            `]`
-`},`
-    `"description" : "STRING",`
-    `"shortDescription" : "STRING",`
-    `"url" : "STRING",`
-    `"image" : "STRING",`
-    `"urlFacebook" : "STRING",`
-    `"urlTwitter" : "STRING",`
-    `"source" : {`
-        `"id" : "STRING",`
-        `"url" : "STRING",`
-        `"key" : "STRING",`
-        `keys": [ `
-            `"STRING"`
-
-    `],`
-
-    `"insertOrign": "STRING",`
-
-        `"update" : "DATETIME"`
-    `},`
-    `"tags" : [ `
-        `"STRING"`
-    `],`
-    `"telephone" : {`
-        `"fixe" : [ `
-            `"STRING"`
-        `],`
-        `"mobile" : [ `
-            `"STRING"`
-        `],`
-        `"fax" : [ `
-            `"STRING"`
-        `]`
-    `},`
-    `"contacts" : [ `
-        `{`
-            `"name" : "STRING",`
-            `"role" : "STRING",`
-            `"telephone" : [ `
-                `"STRING"`
-            `],`
-            `"email" : "STRING"`
-        `}`
-    `],`
-     `"preferences" : {`
-        `"isOpenData" : "BOOLEAN",`
-        `"isOpenEdition" : "BOOLEAN",`
-    `},`
-    `"state" : "STRING",`
-    `"profilImageUrl" : "STRING",`
-    `"profilThumbImageUrl" : "STRING",`
-    `"profilMarkerImageUrl" : "STRING",`
-    `"profilMediumImageUrl" : "STRING",`
-    `"modified" : "ISODate",`
-    `"updated" :"INT",`
-    `"links" : {`
-        `"members" : {`
-            `},`
-        `"events" : {`
-            `},`
-        `"projects" : {`
-            `},`
-         `"memberOf" : {`
-            `},`
-            `"needs" : {`
-            `}, `
-            `"follows" : {`
-            `},`
-    `},`
-    `"modifiedByBatch" : [ `
-        `{`
-            `"NameBatch" : "ISODate"`
-        `}`
-    `]`
-    `"creator" : "STRING",`
-    `"created" : "INT"`
+```
+{
+    "\_id" : ObjectId("STRING"),
+    "name" : "STRING",
+    "email" : "STRING",
+    "type" : "STRING",
+    "address" : {
+        "@type": "PostalAddress",
+        "postalCode" : "STRING",
+        "addressLocality" : "STRING",
+        "codeInsee" : "STRING",
+        "streetAddress" : "STRING",
+        "addressCountry" : "STRING",
+    "regionName": "Nord-Pas-de-Calais-Picardie",
+    "depName": "NORD"
+    },
+    addresses : [
+        "address"
+        ],
+    "geo" : {
+        "latitude" : "FLOAT",
+        "longitude" : "FLOAT",
+        "@type": "GeoCoordinates",
+    },
+    geoPosition": {
+        "type": "Point",
+        "coordinates": [ 
+           "latitude -> FLOAT",
+           "longitude -> FLOAT"
+            ]
+},
+    "description" : "STRING",
+    "shortDescription" : "STRING",
+    "url" : "STRING",
+    "image" : "STRING",
+    "urlFacebook" : "STRING",
+    "urlTwitter" : "STRING",
+    "source" : {
+        "id" : "STRING",
+        "url" : "STRING",
+        "key" : "STRING",
+        keys": [ 
+            "STRING"
+    ],
+"insertOrign": "STRING",
+        "update" : "DATETIME"
+    },
+    "tags" : [ 
+        "STRING"
+    ],
+    "telephone" : {
+        "fixe" : [ 
+            "STRING"
+        ],
+        "mobile" : [ 
+            "STRING"
+        ],
+        "fax" : [ 
+            "STRING"
+        ]
+    },
+    "contacts" : [ 
+        {
+            "name" : "STRING",
+            "role" : "STRING",
+            "telephone" : [ 
+                "STRING"
+            ],
+            "email" : "STRING"
+        }
+    ],
+     "preferences" : {
+        "isOpenData" : "BOOLEAN",
+        "isOpenEdition" : "BOOLEAN",
+    },
+    "state" : "STRING",
+    "profilImageUrl" : "STRING",
+    "profilThumbImageUrl" : "STRING",
+    "profilMarkerImageUrl" : "STRING",
+    "profilMediumImageUrl" : "STRING",
+    "modified" : "ISODate",
+    "updated" :"INT",
+    "links" : {
+        "members" : {
+            },
+        "events" : {
+            },
+        "projects" : {
+            },
+         "memberOf" : {
+            },
+            "needs" : {
+            }, 
+            "follows" : {
+            },
+    },
+    "modifiedByBatch" : [ 
+        {
+            "NameBatch" : "ISODate"
+        }
+    ]
+    "creator" : "STRING",
+    "created" : "INT"
     
-`}`
+}
+```
