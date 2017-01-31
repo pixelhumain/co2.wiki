@@ -13,6 +13,7 @@ Informations obligatoires :
 * Nom de l'organisme
 * Code Postal
 * Ville
+* Code Pays (exemple : FR)
 * Type : (Association, Groupe, Entreprise ou Groupe Gouvernemental)
 
 Informations optionnelles : 
