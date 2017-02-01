@@ -1,5 +1,5 @@
 # Philosophie du projet
-Nous nous efforçons à rendre la contribution la plus simple possible. Pour nous aider dans cette démarche ça se passe [ici](https://chat.lescommuns.org/channel/co_holoptisme).
+Nous nous efforçons de rendre la contribution la plus simple possible. Pour nous aider dans cette démarche ça se passe [ici](https://chat.lescommuns.org/channel/co_holoptisme).
 **Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur le chat du projet. [Le channel "Accueil"](https://chat.lescommuns.org/channel/accueil) est là pour ça.**
 
 # Contribuer au code
@@ -14,11 +14,11 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 
 # Contribuer au wiki
 Il manque une page sur ce wiki : créez-en une. 
-Vous avez identifier une faute de français : modifiez la page :).
+Vous avez identifié une faute de français : modifiez la page :).
 ...
 
 ### Astuces
-* Si vous créer une page n'oubliez pas de l'intégrer au menu du wiki.
+* Si vous créez une page n'oubliez pas de l'intégrer au menu du wiki.
 * Si vous modifiez le nom d'une page, pensez à modifier le lien du menu pointant vers cette page.
 
 
