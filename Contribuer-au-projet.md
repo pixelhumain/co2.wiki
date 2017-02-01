@@ -29,15 +29,15 @@ Communecter, en tant que bien commun, se revendique être une communauté ouvert
 ## Liste et caractéristiques des projets transversaux :
 
 ###Projet Tutoriels :
-- Brève description : Ecrire des scripts et tourner des videos de 3 minutes à disséminer dans Communecter pour faciliter son utilisation
-- Equipe : Julien Lecaille, Rémi Bocquet
-- Référent : Julien Lecaille
-- Liens de diffusions d’informations : 
-*[chat de discussion](https://chat.lescommuns.org/channel/co_tuto)
-*[scripts des tutos](https://docs.google.com/document/d/1PpS3M3qC1nQhqRP71ccgD9F7LubNDNjiI1kzbo0T_pA/edit)
-- Historique / avancement du projet : début
-- Prochaine étape du projet : NC
-- Prochaine rencontre / fréquence : NC
+Brève description : Ecrire des scripts et tourner des videos de 3 minutes à disséminer dans Communecter pour faciliter son utilisation
+Equipe : Julien Lecaille, Rémi Bocquet
+Référent : Julien Lecaille
+Liens de diffusions d’informations : 
+* [chat de discussion](https://chat.lescommuns.org/channel/co_tuto)
+* [scripts des tutos](https://docs.google.com/document/d/1PpS3M3qC1nQhqRP71ccgD9F7LubNDNjiI1kzbo0T_pA/edit)
+Historique / avancement du projet : début
+Prochaine étape du projet : NC
+Prochaine rencontre / fréquence : NC
 
 
 ***
