@@ -48,9 +48,11 @@ Prochaine rencontre / fréquence : NC
 
 ###Projet Traduction :
 Brève description : Traduire la version française actuelle dans un maximum de langue pour exporter Communecter.
-Equipe : Julien Lecaille, Rémi Bocquet
+
+Equipe : NC
 
 Référent : NC
+
 Liens de diffusions d’informations : NC
 
 Historique / avancement du projet : début
