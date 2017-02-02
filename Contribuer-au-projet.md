@@ -38,6 +38,7 @@ Référent : Julien Lecaille
 Liens de diffusions d’informations : 
 * [chat de discussion](https://chat.lescommuns.org/channel/co_tuto)
 * [scripts des tutos](https://docs.google.com/document/d/1PpS3M3qC1nQhqRP71ccgD9F7LubNDNjiI1kzbo0T_pA/edit)
+* [Page Communecter du projet](https://www.communecter.org/#element.detail.type.projects.id.5861e50840bb4e2d75947c28)
 
 Historique / avancement du projet : début
 
