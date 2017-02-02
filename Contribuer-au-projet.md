@@ -46,7 +46,8 @@ Prochaine étape du projet : NC
 Prochaine rencontre / fréquence : NC
 
 
-###Projet Traduction :
+
+###Projet Traduction
 Brève description : Traduire la version française actuelle dans un maximum de langue pour exporter Communecter.
 
 Equipe : NC
