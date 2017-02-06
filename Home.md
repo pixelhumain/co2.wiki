@@ -2,7 +2,7 @@ Bienvenue sur le wiki de Communecter
 
 Les pages suivantes sont maintenues par l'équipe Documentation de Communecter
 
-Nous joindre par [tchat](https://chat.lescommuns.org/channel/accueil)
+Nous joindre par [tchat](https://chat.lescommuns.org/channel/co_accueil)
 
 # Glossaire
 
