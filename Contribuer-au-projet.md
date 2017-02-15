@@ -12,6 +12,12 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 * [Fonctionnement PHP](https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing)
 * [Chat de tous les développeurs](https://chat.lescommuns.org/channel/co_dev_open)
 
+# Contribuer à l'amélioration de la plateforme
+Nous essayons d'améliorer l'holoptisme du commun (le fait d'avoir accès à tout ce qu'il se passe en rapport à la création de communecter) dans le but de permettre à tout le monde de s'impliquer dans ce dernier et d'en faire réellement sa plateforme.
+Voici quelques liens qui vous permettront de nous aider sur ce sujet : 
+* La page wiki sur la structure du commun
+* La page wiki des idées
+* 
 
 # Contribuer au wiki
 Il manque une page sur ce wiki : créez-en une. 
