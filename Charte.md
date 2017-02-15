@@ -1,7 +1,7 @@
 # Valeurs
 
 - **créativité et partage** : légalement protégé pour le partage de connaissance et à la créativité
-- **apolitique** : la neutralité de la monnaie ne doit pas être entâchée d'autres idéologies politiques que celle des échanges monétaires
+- **apartisant** : la neutralité de la plateforme ne doit pas être entâchée d'autres idéologies politiques que celle de la collaboration !
 - **transparence et accessibilité** : faciliter tout type de contribution
 - **droit à l'erreur** : ne pas bloquer l'initiative par de la décision collective et savoir revenir en arrière si besoin
 
@@ -52,7 +52,7 @@ Il met en avant la **créativité**. L'open-source en informatique se base sur c
 
 ### Légitimité de l'action par l'usage
 
-Dans ce modèle non-décisionnel, *plus une action est réutilisée et plus elle est légitimite*. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), plutôt que demander l'autorisation d'agir, il faut se sentir légitime d'agir, en s'inspirant/réutilisant de ce qui existe, puis montrer l'action pour voir si elle intéresse, et peaufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
+Dans ce modèle non-décisionnel, *plus une action est réutilisée et plus elle est légitime*. Sa réussite ne dépend pas uniquement de l'avis d'un décideur quelconque. Alors comme les [makers](https://fr.wikipedia.org/wiki/Culture_maker) et les [DIY](https://fr.wikipedia.org/wiki/Do_it_yourself), plutôt que demander l'autorisation d'agir, il faut se sentir légitime d'agir, en s'inspirant/réutilisant de ce qui existe, puis montrer l'action pour voir si elle intéresse, et peaufiner s'il y a de l'intérêt extérieur. Et accepter de passer à autre chose si l'action n'est pas utilisée.
 
 ### Droit à l'erreur
 
