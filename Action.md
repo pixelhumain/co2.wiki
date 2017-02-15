@@ -19,7 +19,7 @@ L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener
 
 **Chercher une action à faire en 30 secondes et la rendre compréhensible en 1 minute !**
 
-## Trello
+## WeKan
 
 ### Chercher/créer une action
 
