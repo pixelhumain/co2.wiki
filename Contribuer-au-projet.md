@@ -1,6 +1,6 @@
 # Philosophie du projet
 Nous nous efforçons de rendre la contribution la plus simple possible. Pour nous aider dans cette démarche ça se passe [ici](https://chat.lescommuns.org/channel/co_holoptisme).
-**Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur le chat du projet. [Le channel "Accueil"](https://chat.lescommuns.org/channel/accueil) est là pour ça.**
+**Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur le chat du projet. [Le channel "Accueil"](https://chat.lescommuns.org/channel/co_accueil) est là pour ça.**
 
 # Contribuer au code
 N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissiez y contribuer facilement.
@@ -15,9 +15,8 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 # Contribuer à l'amélioration de la plateforme
 Nous essayons d'améliorer l'holoptisme du commun (le fait d'avoir accès à tout ce qu'il se passe en rapport à la création de communecter) dans le but de permettre à tout le monde de s'impliquer dans ce dernier et d'en faire réellement sa plateforme.
 Voici quelques liens qui vous permettront de nous aider sur ce sujet : 
-* La page wiki sur la structure du commun
-* La page wiki des idées
-* 
+* [La page wiki sur l'organisation interne du commun](https://github.com/pixelhumain/communecter/wiki/Organisation-interne)
+* [La page wiki des idées](https://github.com/pixelhumain/communecter/wiki/Id%C3%A9es)
 
 # Contribuer au wiki
 Il manque une page sur ce wiki : créez-en une. 
