@@ -1,9 +1,11 @@
 Organisation interne du commun Communecter
 
-Pages disponibles :
+Voici les pages disponibles qui apporteront chacune un contenu bien spécifique pour consolider l'organisation interne du projet :
 - [[Charte]]
 - [[Action]]
 - [[Discussion]]
 - [[Contenu]]
 - [[Outils]]
 - [[Development]]
+
+Ceci est une ébauche de schéma pour comprendre rapidement comment est structuré le commun : https://app.mindmup.com/map/_free/0033c9d0f3ab11e6906b390795ff6858
