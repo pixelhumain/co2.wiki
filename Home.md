@@ -10,8 +10,8 @@ Nous joindre par [tchat](https://chat.lescommuns.org/channel/co_accueil)
 
 * **Commun'Event** : applicaton web (pour Android) qui permet d'accéder aux événements de Communecter sur smartphone
 
-* **Network** : une carte thématique basée sur une sélection de données dans Communecter
+* **Network** : carte thématique basée sur une sélection de données dans Communecter
 
-* **Open Atlas** : c'est l'association (basée à la réunion) qui porte juridiquement le projet
+* **Open Atlas** : association (basée à la réunion) qui porte juridiquement le projet
 
-* **Pixel Humain** : c'est le collectif de développeurs qui code les outils autour
+* **Pixel Humain** : collectif de développeurs qui code les outils autour
