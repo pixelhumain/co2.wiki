@@ -1,4 +1,5 @@
-Organisation interne du commun Communecter
+Organisation interne du commun Communecter.
+[Source] Ceci est inspiré de [l'oganisation](https://github.com/MonnaieLibreLille/organisation/wiki) interne du groupe de la monnaie libre sur Lille.
 
 Voici les pages disponibles qui apporteront chacune un contenu bien spécifique pour consolider l'organisation interne du projet :
 - [[Action]]
