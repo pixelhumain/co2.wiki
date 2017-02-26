@@ -9,4 +9,4 @@ Liste des fonctionnalités à ajouter dans le DDA :
 * Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu.
 
 # Liste d'idées à ajouter dans communecter
-*[[Le type LIEU]]
+* [[Le type LIEU]]
