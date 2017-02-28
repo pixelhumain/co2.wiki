@@ -1,12 +1,16 @@
 #Network
 
 ### Pour filtrer par Région : 
+
 `"searchLocalityREGION" : ["POLYNESIE"],`
+
+La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre pour que cela fonctionne. 
 
 ### Pour filtrer par département : 
 
 ### Pour ajouter son logo : 
-Mettre l'URL de son logo dans "logo". Par exemple : 
+Mettre l'URL de son logo dans "logo". Par exemple:
+
 `"logo" : "http://monsite.ext/mel.png",`
 
 ## Listes 
