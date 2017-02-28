@@ -3,6 +3,13 @@ Exemple d'utilisation du module network:
 
 https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/layouts/params
 
+On édite le fichier json sous gist : http://gist.github.com/
+
+On peut ensuite passer la paramètres en complétant https://www.communecter.org/?network=
+
+* soit en utilisant rawgit
+* soit en utilisant directement la fonction "raw" de gist (utile pour le déboggage)
+
 ##COMPOSITION DU JSON NETWORK
 
 ### Header
