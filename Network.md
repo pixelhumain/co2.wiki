@@ -6,14 +6,25 @@ Mettre l'URL de son logo dans "logo". Par exemple:
 ### Assigner plusieurs tags pour un filtre:
 `"Nord" : ["Nord","MEL"],`
 
-### Filtrer les resultats qui remontent lors de l'ouverture de la carte:
+### Requete transmise à Communecter pour afficher des resultats lors de l'ouverture de la carte
+
+'"request" : {'
+//Clé fournit par Communecter pour accéder aux données (MANDATORY)
+        '"sourcekey" : "BretagneTelecom",'
+
+//Nombre de points remonté par requête
+        '"pagination" : 1000,'
+//Type de recherche dans la DB communecter (MANDATORY)
+        '"searchType" : ["organizations", "projects", "events"],'
+
+//Filtrer par tags :
 `"searchTag" : ["Nord","MEL"],`
 
-### Pour filtrer par Région :
+//Filtrer par Région :
 `"searchLocalityREGION" : ["POLYNESIE"],`
 La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre pour que cela fonctionne. 
 
-### Pour filtrer par département : 
+//Filtrer par département : 
 `"searchLocalityDEPARTEMENT" : ["ISERE"],`
 La liste des Département à utiliser est ci dessous.
 
