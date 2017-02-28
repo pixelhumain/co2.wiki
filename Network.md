@@ -1,10 +1,15 @@
 #Network
+Exemple d'utilisation du module network:
+
+https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/layouts/params
 
 ### Header
 //Nom de la carte afficher dans la banniere du haut
 
    '"name" : "BretagneTelecomIlletVilaine",'
+
     '"mode" : "server",'
+
 // Pour ajouter son logo : 
 
 `"logo" : "http://monsite.ext/mel.png",`
