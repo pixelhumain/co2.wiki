@@ -3,6 +3,8 @@ Exemple d'utilisation du module network:
 
 https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/layouts/params
 
+##COMPOSITION DU JSON NETWORK
+
 ### Header
 //Nom de la carte afficher dans la banniere du haut
 
