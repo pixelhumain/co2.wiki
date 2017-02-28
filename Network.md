@@ -18,7 +18,7 @@ https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/l
 
 //Parametres pour afficher des fonctionnalités sur la carte. 
 
-'    "skin" : {
+'"skin" : {
         "logo" : false,
         "title" : false,
         "displayScope" : false,
@@ -35,6 +35,7 @@ https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/l
 
 
 ### Filtrage dans la carte
+
 '"filter" : {'
 
 //Filtrer par type (organizations, events, )
@@ -42,6 +43,7 @@ https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/l
         '"types" : false,'
 
 //Filtrer par tag
+
         '"tags" : true,'
 
 //Liste des section de filtre
@@ -60,13 +62,13 @@ https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/l
                 '"tags" : {'
 
 //Filtre checkbox nom_du_filtre_visible : nom_du_tag_dans_communecter
-                    "Amap" : "Amap",
-                    "magasin de producteurs" : "MagasinDeProducteurs",
-                    "Groupement d'achat" : "GroupementDAchat",
-                }
-},'
 
-### Assigner plusieurs tags pour un filtre:
+                    '"Amap" : "Amap",
+                    "magasin de producteurs" : "MagasinDeProducteurs",
+                    "Groupement d'achat" : "GroupementDAchat",'
+
+### Assigner plusieurs tags pour un filtre
+
 `"Nord" : ["Nord","MEL"],`
 
 ### Requete transmise à Communecter pour afficher des resultats lors de l'ouverture de la carte
@@ -85,19 +87,23 @@ https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/l
 
         '"searchType" : ["organizations", "projects", "events"],'
 
-//Filtrer par tags :
+//Filtrer par tags
 
 `"searchTag" : ["Nord","MEL"],`
 
-//Filtrer par Région :
+//Filtrer par Région
 
 `"searchLocalityREGION" : ["POLYNESIE"],`
+
 La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre pour que cela fonctionne. 
 
 //Filtrer par département : 
 
 `"searchLocalityDEPARTEMENT" : ["ISERE"],`
+
 La liste des Département à utiliser est ci dessous.
+
+## LISTES
 
 ### Liste Régions 
 - "Île-de-France"
