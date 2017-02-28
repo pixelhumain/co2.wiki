@@ -1,7 +1,63 @@
 #Network
-### Pour ajouter son logo : 
-Mettre l'URL de son logo dans "logo". Par exemple:
+
+### Header
+//Nom de la carte afficher dans la banniere du haut
+
+   '"name" : "BretagneTelecomIlletVilaine",'
+    '"mode" : "server",'
+// Pour ajouter son logo : 
+
 `"logo" : "http://monsite.ext/mel.png",`
+
+//Parametres pour afficher des fonctionnalités sur la carte. 
+
+'    "skin" : {
+        "logo" : false,
+        "title" : false,
+        "displayScope" : false,
+        "displayCommunexion" : false,
+        "profilBar" : false,
+        "displayButtonGridList" : false,
+        "class" : {
+            "mainContainer" : false
+        },
+        "iconeAdd" : false,
+        "iconeSearchPlus" : false,
+        "loginTitle":""
+},'
+
+
+### Filtrage dans la carte
+'"filter" : {'
+
+//Filtrer par type (organizations, events, )
+
+        '"types" : false,'
+
+//Filtrer par tag
+        '"tags" : true,'
+
+//Liste des section de filtre
+
+        '"linksTag" : {'
+
+//Nom de la section
+
+            '"Se nourrir" : {'
+                "tagParent" : "Alimentation",
+                "background-color" : "#f5f5f5",
+
+//Lien vers le logo de la section                
+'"image" : "Alimentation.png",'
+
+                '"tags" : {'
+
+//Filtre checkbox nom_du_filtre_visible : nom_du_tag_dans_communecter
+                    "Amap" : "Amap",
+                    "magasin de producteurs" : "MagasinDeProducteurs",
+                    "Groupement d'achat" : "GroupementDAchat",
+                }
+},'
 
 ### Assigner plusieurs tags pour un filtre:
 `"Nord" : ["Nord","MEL"],`
@@ -9,22 +65,30 @@ Mettre l'URL de son logo dans "logo". Par exemple:
 ### Requete transmise à Communecter pour afficher des resultats lors de l'ouverture de la carte
 
 '"request" : {'
+
 //Clé fournit par Communecter pour accéder aux données (MANDATORY)
+
         '"sourcekey" : "BretagneTelecom",'
 
 //Nombre de points remonté par requête
+
         '"pagination" : 1000,'
+
 //Type de recherche dans la DB communecter (MANDATORY)
+
         '"searchType" : ["organizations", "projects", "events"],'
 
 //Filtrer par tags :
+
 `"searchTag" : ["Nord","MEL"],`
 
 //Filtrer par Région :
+
 `"searchLocalityREGION" : ["POLYNESIE"],`
 La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre pour que cela fonctionne. 
 
 //Filtrer par département : 
+
 `"searchLocalityDEPARTEMENT" : ["ISERE"],`
 La liste des Département à utiliser est ci dessous.
 
