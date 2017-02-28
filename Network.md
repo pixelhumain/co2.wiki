@@ -8,17 +8,24 @@ https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/l
 ### Header
 //Nom de la carte afficher dans la banniere du haut
 
-   '"name" : "BretagneTelecomIlletVilaine",'
+   ```
+"name" : "BretagneTelecomIlletVilaine",
+```
 
-    '"mode" : "server",'
+```
+"mode" : "server",
+```
 
 // Pour ajouter son logo : 
 
-`"logo" : "http://monsite.ext/mel.png",`
+```
+"logo" : "http://monsite.ext/mel.png",
+```
 
 //Parametres pour afficher des fonctionnalités sur la carte. 
 
-'"skin" : {
+```
+"skin" : {
         "logo" : false,
         "title" : false,
         "displayScope" : false,
@@ -31,75 +38,74 @@ https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/l
         "iconeAdd" : false,
         "iconeSearchPlus" : false,
         "loginTitle":""
-},'
+},
+```
 
 
 ### Filtrage dans la carte
 
-'"filter" : {'
-
+```
+"filter" : {
 //Filtrer par type (organizations, events, )
-
-        '"types" : false,'
-
+        "types" : false,
 //Filtrer par tag
-
-        '"tags" : true,'
-
+        "tags" : true,
 //Liste des section de filtre
-
-        '"linksTag" : {'
-
+        "linksTag" : {
 //Nom de la section
-
-            '"Se nourrir" : {'
+          "Se nourrir" : {
                 "tagParent" : "Alimentation",
                 "background-color" : "#f5f5f5",
-
 //Lien vers le logo de la section                
-'"image" : "Alimentation.png",'
-
-                '"tags" : {'
-
+"image" : "Alimentation.png",
+"tags" : {
 //Filtre checkbox nom_du_filtre_visible : nom_du_tag_dans_communecter
-
-                    '"Amap" : "Amap",
+                    "Amap" : "Amap",
                     "magasin de producteurs" : "MagasinDeProducteurs",
-                    "Groupement d'achat" : "GroupementDAchat",'
-
+                    "Groupement d'achat" : "GroupementDAchat",
+```
 ### Assigner plusieurs tags pour un filtre
-
-`"Nord" : ["Nord","MEL"],`
-
+```
+"Nord" : ["Nord","MEL"],
+```
 ### Requete transmise à Communecter pour afficher des resultats lors de l'ouverture de la carte
 
-'"request" : {'
+```
+"request" : {
+```
 
 //Clé fournit par Communecter pour accéder aux données (MANDATORY)
 
-        '"sourcekey" : "BretagneTelecom",'
+```
+"sourcekey" : "BretagneTelecom",
+```
 
 //Nombre de points remonté par requête
-
-        '"pagination" : 1000,'
+```
+"pagination" : 1000,
+```
 
 //Type de recherche dans la DB communecter (MANDATORY)
-
-        '"searchType" : ["organizations", "projects", "events"],'
+```
+"searchType" : ["organizations", "projects", "events"],
+```
 
 //Filtrer par tags
-
-`"searchTag" : ["Nord","MEL"],`
+```
+"searchTag" : ["Nord","MEL"],
+```
 
 //Filtrer par Région
-
-`"searchLocalityREGION" : ["POLYNESIE"],`
+```
+"searchLocalityREGION" : ["POLYNESIE"],
+```
 
 La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre pour que cela fonctionne. 
 
 //Filtrer par département : 
-
-`"searchLocalityDEPARTEMENT" : ["ISERE"],`
+```
+"searchLocalityDEPARTEMENT" : ["ISERE"],
+```
 
 La liste des Département à utiliser est ci dessous.
 
