@@ -1,4 +1,10 @@
 #Network
+### Pour ajouter son logo : 
+Mettre l'URL de son logo dans "logo". Par exemple:
+
+`"logo" : "http://monsite.ext/mel.png",`
+### Assigner plusieurs tags pour un filtre:
+`"Nord" : ["Nord","MEL"],
 
 ### Pour filtrer par Région : 
 
@@ -6,12 +12,12 @@
 
 La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre pour que cela fonctionne. 
 
+### Filtrer les resultats qui remontent lors de l'ouverture de la carte:
+`"searchTag" : ["Nord","MEL"],
+
 ### Pour filtrer par département : 
 
-### Pour ajouter son logo : 
-Mettre l'URL de son logo dans "logo". Par exemple:
 
-`"logo" : "http://monsite.ext/mel.png",`
 
 ## Listes 
 
