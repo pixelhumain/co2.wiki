@@ -1,27 +1,23 @@
 #Network
 ### Pour ajouter son logo : 
 Mettre l'URL de son logo dans "logo". Par exemple:
-
 `"logo" : "http://monsite.ext/mel.png",`
+
 ### Assigner plusieurs tags pour un filtre:
-`"Nord" : ["Nord","MEL"],
-
-### Pour filtrer par Région : 
-
-`"searchLocalityREGION" : ["POLYNESIE"],`
-
-La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre pour que cela fonctionne. 
+`"Nord" : ["Nord","MEL"],`
 
 ### Filtrer les resultats qui remontent lors de l'ouverture de la carte:
-`"searchTag" : ["Nord","MEL"],
+`"searchTag" : ["Nord","MEL"],`
+
+### Pour filtrer par Région :
+`"searchLocalityREGION" : ["POLYNESIE"],`
+La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre pour que cela fonctionne. 
 
 ### Pour filtrer par département : 
+`"searchLocalityDEPARTEMENT" : ["ISERE"],`
+La liste des Département à utiliser est ci dessous.
 
-
-
-## Listes 
-
-### Régions 
+### Liste Régions 
 - "Île-de-France"
 - "NOUVELLE-CALEDONIE"
 - "POLYNESIE"
@@ -43,7 +39,7 @@ La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre p
 - "Guyane"
 - "La Réunion"
 
-### Départements 
+### Liste Départements 
 - "ESSONNE"
 - "YONNE"
 - "TERRITOIRE DE BELFORT"
