@@ -1,4 +1,12 @@
-#Network
+#Tutoriels vidéo de prise en main
+
+*Découverte de l’interface de navigation de la carte Communecter (sans compte): https://youtu.be/XcuYgWg5zj0
+*Créer un compte Communecter via module network: https://youtu.be/hK5JaYYj0KA
+*Ajout d'une organisation: https://youtu.be/DTuzy7bWo-0
+*Modifier une fiche: https://youtu.be/fqt_fkV0Mfo
+
+#Création d'un module Network personnalisé
+
 Exemple d'utilisation du module network:
 
 https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/layouts/params
