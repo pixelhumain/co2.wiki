@@ -8,6 +8,6 @@
 * [Doc de l'API](https://github.com/pixelhumain/communecter/wiki/Doc-de-l'API)
 * [Interopérabilité](https://github.com/pixelhumain/communecter/wiki/Interoperabilité)
 
-### [Rédaction collaborative d'articles]
+### [Rédaction collaborative d'articles](https://github.com/pixelhumain/communecter/wiki/Comment-participez-vous-au-renouveau-d%C3%A9mocratique-%3F)
 
 [Archives](https://github.com/pixelhumain/communecter/wiki/Archives)
