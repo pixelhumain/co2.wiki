@@ -70,15 +70,11 @@ On peut ensuite passer la paramètres en complétant https://www.communecter.org
         "tags" : true,
 //Parametre de filtrage
 paramsFiltre : { conditionBlock : "and" | "or" , conditionTagsInBlock : "and" | "or" },
-
-Par defaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
-
-- les tags dans un même block agissent comme des "OU"
-- entre les blocks comme des "ET"
-
-l'option "conditionBlock" permet de définir comment agissent les tags entre les blocks
-
-l'option "conditionTagsInBlock" permet de définir comment agissent les tags dans un block 
+//Par defaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
+//- les tags dans un même block agissent comme des "OU"
+//- entre les blocks comme des "ET"
+//l'option "conditionBlock" permet de définir comment agissent les tags entre les blocks
+//l'option "conditionTagsInBlock" permet de définir comment agissent les tags dans un block 
 
 
 //Liste des section de filtre
