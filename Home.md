@@ -11,6 +11,7 @@ Nous joindre par [tchat](https://chat.lescommuns.org/channel/co_accueil)
 * **Commun'Event** : applicaton web (pour Android) qui permet d'accéder aux événements de Communecter sur smartphone
 
 * **Network** : carte thématique basée sur une sélection de données dans Communecter
+[Doc](https://github.com/pixelhumain/communecter/wiki/Network)
 
 * **Open Atlas** : association (basée à la réunion) qui porte juridiquement le projet
 
