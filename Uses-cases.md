@@ -1,0 +1,13 @@
+**Cette page wiki vise à recenser les différentes customisations faites de communecter que ce soit avec le module network ou en marque blanche.** 
+
+N'hésitez à en recenser d'autres et à rajouter celles qui sont faites au fur et mesure.
+
+### Mini-cartos avec le module network
+
+- https://www.communecter.org/?network=BretagneTelecom
+- https://www.communecter.org/?network=tierslieuxlille
+
+### Marques blanches
+
+- http://www.granddir.re/granddir/organization/dashboardMember/id/54eed95ea1aa143e020041c8
+- https://www.azotlive.com/
