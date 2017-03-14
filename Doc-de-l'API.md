@@ -7,10 +7,11 @@ Depuis l'API vous avez la possibilité de récupérer différentes informations 
 * `[projects]` Projet
 * `[events]` Événement
 * `[needs]` Besoin
+* `[news]` News
 
 ## Récupérer toutes les entités
 
-`/ph/communecter/data/get/type/[projects || citoyens || organizations || events || needs]`
+`/ph/communecter/data/get/type/[projects || citoyens || organizations || events || needs || news]`
 
 Exemple : `/ph/communecter/data/get/type/organizations/`
 
@@ -26,7 +27,7 @@ Vous avez la possibilité d'ajouter des paramètres pour peaufiner votre recherc
 
 ### Récupérer une entité via son identifiant
 
-`/ph/communecter/data/get/type/(projects || citoyens || organizations || events)/id/[id_entity]`
+`/ph/communecter/data/get/type/(projects || citoyens || organizations || events || news)/id/[id_entity]`
 
 Exemple : `/ph/communecter/data/get/type/organizations/id/57186ed894ef47210d7b242d`
 
@@ -54,6 +55,9 @@ Nous prenons aussi en comptes les formats suivant :
 
 * SCHEMA  `/ph/communecter/data/get/type/organizations/format/schema`
 * PLP  `/ph/communecter/data/get/type/citoyens/format/plp`
+* RSS `/ph/communecter/data/get/type/news/format/rss`
+* KML `/ph/api/news/get/format/rss`
+* GEOJSON `/ph/communecter/data/get/type/organizations/format/geojson`
 
 Attention certains formats ne retourne pas forcement toutes les entités, voici la liste pour chaque format.
 
@@ -63,6 +67,7 @@ COMMUNECTER
 * `[projects]` Projet
 * `[events]` Événement
 * `[needs]` Besoin
+* `[news]` News
 
 SCHEMA
 * `[citoyens]` Citoyen
@@ -71,9 +76,28 @@ SCHEMA
 * `[events]` Événement
 * `[needs]` Besoin
 * City
+* `[news]` News
 
 PLP
 * `[citoyens]` Citoyen
+
+KML
+* `[citoyens]` Citoyen
+* `[organizations]` Organisation
+* `[projects]` Projet
+* `[events]` Événement
+* `[needs]` Besoin
+* City
+* `[news]` News
+
+GEOJSON
+* `[citoyens]` Citoyen
+* `[organizations]` Organisation
+* `[projects]` Projet
+* `[events]` Événement
+* `[needs]` Besoin
+* City
+* `[news]` News
 
 ## Les attributs
 
