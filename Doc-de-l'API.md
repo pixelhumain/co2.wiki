@@ -55,9 +55,9 @@ Nous prenons aussi en comptes les formats suivant :
 
 * SCHEMA  `/ph/communecter/data/get/type/organizations/format/schema`
 * PLP  `/ph/communecter/data/get/type/citoyens/format/plp`
-* RSS `/ph/communecter/data/get/type/news/format/rss`
-* KML `/ph/api/news/get/format/rss`
-* GEOJSON `/ph/communecter/data/get/type/organizations/format/geojson`
+* RSS `/ph/api/news/get/format/rss`
+* KML `/ph/api/event/get/format/kml`
+* GEOJSON `/ph/api/person/get/format/geojson`
 
 Attention certains formats ne retourne pas forcement toutes les entités, voici la liste pour chaque format.
 
