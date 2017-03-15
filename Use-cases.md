@@ -7,6 +7,10 @@ N'hésitez à en recenser d'autres et à rajouter celles qui sont faites au fur 
 - https://www.communecter.org/?network=BretagneTelecom
 - https://www.communecter.org/?network=tierslieuxlille
 
+Avec JSON externe:
+- http://paris.zerowastefrance.org/la-carte
+- https://sites.google.com/site/colibrisdeversailles/dechets#TOC-Carte-Z-ro-D-chets-Versailles
+
 ### Marques blanches
 
 - http://www.granddir.re/granddir/organization/dashboardMember/id/54eed95ea1aa143e020041c8
