@@ -11,3 +11,8 @@ N'hésitez à en recenser d'autres et à rajouter celles qui sont faites au fur 
 
 - http://www.granddir.re/granddir/organization/dashboardMember/id/54eed95ea1aa143e020041c8
 - https://www.azotlive.com/
+
+### Usages temporaires
+
+- Utilisé jusqu'au 1er Mars 2017 : Apéros citoyens pour une coalitions de la gauche
+frama.link/1maispas3
