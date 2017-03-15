@@ -15,4 +15,4 @@ N'hésitez à en recenser d'autres et à rajouter celles qui sont faites au fur 
 ### Usages temporaires
 
 - Utilisé jusqu'au 1er Mars 2017 : Apéros citoyens pour une coalitions de la gauche
-frama.link/1maispas3
+http://frama.link/1maispas3
