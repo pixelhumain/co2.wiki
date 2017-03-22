@@ -54,4 +54,5 @@ Il pourrait y avoir différents archétypes pour un type LIEU pour facilement se
 * Fablab
 * Espace de coworking
 * Restaurant
-
+Le but étant d'avoir des choix prédéfinis en fonction de l'archétype du LIEU
+Par exemple si nous sommes dans un FabLab, des ressources prédéfinies seraient déjà présentes, il n'y aurait alors plus qu'à les cocher si elles sont bel et bien dans le lieu.
