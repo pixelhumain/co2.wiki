@@ -1,0 +1,1 @@
+* [Module lieux](https://github.com/pixelhumain/communecter/wiki/Le-type-LIEU)
