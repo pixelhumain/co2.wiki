@@ -16,3 +16,5 @@ Nous joindre par [tchat](https://chat.lescommuns.org/channel/co_accueil)
 * **Open Atlas** : association (basée à la réunion) qui porte juridiquement le projet
 
 * **Pixel Humain** : collectif de développeurs qui code les outils autour
+
+* **CoPi** : Communecter sur Raspery Pi : Autonome, en locale, intéroperable [En savoir plus](https://github.com/pixelhumain/communecter/wiki/CoPi)
