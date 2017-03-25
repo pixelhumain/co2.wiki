@@ -2,6 +2,7 @@
 * [Présentation simplifiée](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e)
 * [Documentation utilisateur](https://github.com/pixelhumain/communecter/wiki/Documentation-Utilisateur)
 * [Outils de communication](https://github.com/pixelhumain/communecter/wiki/Outils-de-communication)
+* [Specs](https://github.com/pixelhumain/communecter/wiki/specs)
 
 ### [Contribuer au projet](https://github.com/pixelhumain/communecter/wiki/Contribuer-au-projet)
 * [Importer des données](https://github.com/pixelhumain/communecter/wiki/Importer-des-donn%C3%A9es)
