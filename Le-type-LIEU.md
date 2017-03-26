@@ -51,7 +51,8 @@ Un type lieu c'est un ensemble d'éléments qu'il peut contenir :
 
 # Les différents archétypes du type LIEU
 Il pourrait y avoir différents archétypes pour un type LIEU pour facilement se représenter quel LIEU 
-## Section 
+## LIEU (place)
+### Section 
 * Commun > icon : fa-circle-o
 * Public > icon : fa-users
 * Privé > icon : fa-lock
@@ -60,18 +61,31 @@ Il pourrait y avoir différents archétypes pour un type LIEU pour facilement se
 * Virtuel > icon : fa-keyboard-o
 ....
 
-## Type 
+### Type 
 Tiers Lieux > icon : fa-home
 * coworking > icon : fa-
 * Fablab > icon : fa-cogs
 * Maker Space > icon : fa- 
 * Jardin Partagé > icon : fa-
 
-Service
+### Service
 * Restaurant
 * Creche
 * Ludotheque
 * BiblioThèque 
+
+##RESSOURCE
+### Section 
+* Commun > icon : fa-circle-o
+
+....
+
+### Type 
+Tiers Lieux > icon : fa-home
+* coworking > icon : fa-
+
+### Service
+* Restaurant
 
 http://fontawesome.io/cheatsheet/
 
