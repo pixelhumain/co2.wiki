@@ -51,9 +51,30 @@ Un type lieu c'est un ensemble d'éléments qu'il peut contenir :
 
 # Les différents archétypes du type LIEU
 Il pourrait y avoir différents archétypes pour un type LIEU pour facilement se représenter quel LIEU 
-* Fablab
-* Espace de coworking
+## Section 
+* Commun > icon : fa-circle-o
+* Public > icon : fa-users
+* Privé > icon : fa-lock
+* Rural > icon : fa-tree
+* Urbain > icon : fa-building-o
+* Virtuel > icon : fa-keyboard-o
+....
+
+## Type 
+Tiers Lieux > icon : fa-home
+* coworking > icon : fa-
+* Fablab > icon : fa-cogs
+* Maker Space > icon : fa- 
+* Jardin Partagé > icon : fa-
+
+Service
 * Restaurant
+* Creche
+* Ludotheque
+* BiblioThèque 
+
+http://fontawesome.io/cheatsheet/
+
 Le but étant d'avoir des choix prédéfinis en fonction de l'archétype du LIEU
 
 Par exemple si nous sommes dans un FabLab, des ressources prédéfinies seraient déjà présentes, il n'y aurait alors plus qu'à les cocher si elles sont bel et bien dans le lieu.
