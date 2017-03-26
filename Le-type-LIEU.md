@@ -74,7 +74,7 @@ Tiers Lieux > icon : fa-home
 * Ludotheque
 * BiblioThèque 
 
-##RESSOURCE
+## RESSOURCE
 ### Section 
 * Commun > icon : fa-circle-o
 
