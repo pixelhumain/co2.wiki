@@ -1,4 +1,3 @@
-# CoPi
 > une instance de communecter installer sur un Raspery Pi
 
 ### Features
