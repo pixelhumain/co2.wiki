@@ -13,8 +13,8 @@
 - Mode COnnecté
 - ConnecTIC : (Domino , 3G ,LAN, Partage de connection )
 
-##CoPiMix
+## CoPiMix
 > Aggregateur de source copi 
 
-##CoPiBank ou CoPi Back Up
+## CoPiBank ou CoPi Back Up
 > sauvegarde d'instance CoPi
