@@ -1,8 +1,6 @@
 # CoPi
-> communecter installer sur un Raspery Pi 
-
-## CoPi 
 > une instance de communecter installer sur un Raspery Pi
+
 ### Features
 - installation de CO sur une debian (apache, mongoDb)
 - un COPI peut se connecter à un autre CoPi
