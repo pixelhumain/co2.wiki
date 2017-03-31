@@ -13,7 +13,10 @@
 - ConnecTIC : (Domino , 3G ,LAN, Partage de connection )
 
 ## CoPiMix
-> Aggregateur de source copi 
+> Aggregateur de source CoPi
 
-## CoPiBank ou CoPi Back Up
+## CoPi Copy
 > sauvegarde d'instance CoPi
+
+## CoPi Bank
+> système de monétisation interne à une organisation 
