@@ -78,6 +78,8 @@ Tiers Lieux > icon : fa-home
 * BiblioThèque 
 
 ## RESSOURCE
+pour contribuer directement dans le json correspondant  c'est ici 
+https://github.com/pixelhumain/co2/blob/lieu/config/CO2/ressource.json
 ### Section 
 * Commun > icon : fa-circle-o
 
