@@ -52,6 +52,9 @@ Un type lieu c'est un ensemble d'éléments qu'il peut contenir :
 # Les différents archétypes du type LIEU
 Il pourrait y avoir différents archétypes pour un type LIEU pour facilement se représenter quel LIEU 
 ## LIEU (place)
+pour contribuer directement dans le json correspondant  c'est ici 
+https://github.com/pixelhumain/co2/blob/lieu/config/CO2/place.json
+
 ### Section 
 * Commun > icon : fa-circle-o
 * Public > icon : fa-users
