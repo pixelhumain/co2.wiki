@@ -112,11 +112,9 @@ Le modules d'import permet la convertion de données en onthologie PH décrit ci
 
 ## Etape 1 : Choix des données à convertir 
 
-### Organisation 
+Selections obligatoires:
 
-Selections obligatoire:
-
-Element disponibles : 
+Elements disponibles : 
 * Organisation
 * Citoyens
 * Evenement 
@@ -129,7 +127,7 @@ Types de source disponibles :
 Selection optionnelle : 
 * Le lien ( le mapping )
 
-Types de fichier disponibles pour une url 
+Type de fichier disponible pour une url 
 * JSON
 
 Types de fichier disponibles pour un fichier
@@ -138,7 +136,7 @@ Types de fichier disponibles pour un fichier
 
 Remplir le champ "Path to Elements" qui indique où se trouve la données pertinentes 
 
-Exemple 
+Exemple : 
 
 Pour un fichier JSON suivant, la donnée pertinente se trouve dans le tableau "features" : 
 
@@ -159,10 +157,11 @@ Pour un fichier JSON suivant, la donnée pertinente se trouve dans le tableau "f
 	}]
 }
 ```
+Dans ce cas de figure, il faut donc mettre "features" dans le champ "Path to Element"
 
 ## Etape 2 : Création du mapping
 
-Dans cette étape, nous allons réaliser ce qu'on apelle un mapping. C'est à dire renseigné à quel champ de l'onthologie PH correspond tel ou tel champ des données du fichier source.
+Dans cette étape, on va réaliser ce qu'on apelle un mapping. C'est à dire renseigné à quel champ de l'onthologie PH correspond tel ou tel champ des données du fichier source.
 
 Dans la colonne de gauche : "Source", on peut selectionner toutes les branches du fichier source.
 Dans la colonne de droite : "Communecter", on peut selectionner le champ de l'onthologie PH auquel on veut associer la branche du fichier source de la colonne de gauche.  
@@ -170,7 +169,7 @@ Dans la colonne de droite : "Communecter", on peut selectionner le champ de l'on
 On ajoute une ligne simplement en cliquant sur la bouton "Ajouter" dans la troisième colonne.
 On supprime une ligne en cliquant sur la croix rouge qui apparait dans la troisième colonne lors d'un ajout de ligne.
 
-Lors d'un nouveau mapping, on peut à tout moment Sauvegarder le mapping actuel simplement en cliquant sur le bouton "Save Mapping". ( Si lors de l'étape 1, on avait selectionné un mapping enregistré, les bouttons "Update Mapping" et "Delete Mapping" appraissent. Boutton qui permettent respectivement de modifier ou de supprimer un mapping existant ).
+Lors d'un nouveau mapping, on peut à tout moment sauvegarder le mapping actuel en cliquant sur le bouton "Save Mapping". ( Si lors de l'étape 1, on avait selectionné un mapping enregistré, les bouttons "Update Mapping" et "Delete Mapping" appraissent. Boutton qui permettent respectivement de modifier ou de supprimer un mapping existant ).
 
 Remarque : si on clique sur le boutton étape précédente, le mapping reste enregistré jusqu'au nouveau rafraîchissement de la page.
 
@@ -178,19 +177,19 @@ Avant de pouvoir passer à l'étape suivante, il est impératif de :
 * faire au moins une assignation dans le mapping 
 * avoir renseigné la "key" dans le champ adéquat
 
-Champ obligatoire pour la convertion d'organisations : 
+Champ du mapping obligatoire pour la convertion d'organisations : 
 * name
 * type
 
-Champ obligatoire pour la convertion de citoyens : 
+Champ du mapping obligatoire pour la convertion de citoyens : 
 * name 
 * username 
 * birthdate
 
-Champ obligatoire pour la convertion d'évènements : 
+Champ du mapping obligatoire pour la convertion d'évènements : 
 * name
 
-Champ obligatoire pour la convertion de projets : 
+Champ du mapping obligatoire pour la convertion de projets : 
 * name 
 
 La checkbox "Test" permet de tester la convertion et donc de visualiter les données qui sont bien converties ainsi que les données qui sont rejetée avec le message d'erreur qui décrit le pourquoi du rejet.
@@ -203,7 +202,7 @@ On peut également enregistré les données qui ont été rejetés au format JSO
 
 # Injecter des données 
 
-### Organisations
+Le module d'import permet d'injecter par la suite ses données (préalablement convertie au format PH grâce aux convertisseur de données du module d'import) dans communecter.
 
 Type de fichiers autorisés : 
 * CSV 
@@ -240,13 +239,6 @@ Informations optionnelles :
          * Téléphone du contact ( Si plusieurs numéros, mettre un seul numéro par colonne)
          * Email du contact
 
-
-
-### Citoyens
-
-### Events
-
-### Projets
 
 
 
