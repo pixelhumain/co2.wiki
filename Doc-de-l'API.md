@@ -58,7 +58,7 @@ Nous prenons aussi en comptes les formats suivant :
 * RSS `/ph/api/news/get/format/rss`
 * KML `/ph/api/event/get/format/kml`
 * GEOJSON `/ph/api/person/get/format/geojson`
-* CSV `/ph/api/person/get/format/geojson`
+* CSV `/ph/api/person/get/format/csv`
 
 Attention certains formats ne retourne pas forcement toutes les entités, voici la liste pour chaque format.
 
