@@ -140,7 +140,33 @@ meta :
     * `members` Liste des citoyens membres de l'entité.
     * `needs` Liste des besoins de l'entité.
 
+# Convert : Récupérer des données en onthologie PH
+Depuis l'API, vous avez la possibilité de convertir les données en GeoJson que vous posédez directement en onthologie PH.
 
+* `[geojson]` GeoJson
+
+## Obtenir l'ontologie ph pour un type d'élément donnée via une url
+
+`/ph/communecter/api/convert/geojson/type/[organizations || citoyens || events || projects]?url="http://votreurl"` 
+
+Exemple : `/ph/communecter/api/convert/type/organizations?url=http://umap.openstreetmap.fr/en/datalayer/276610/
+
+### Cas particuliers : les Umap
+
+L'API permet de convertir les données geojson d'une umap donné via la paramètre "url"
+
+Exemple : `/ph/communecter/api/convert/type/organizations?url=http://umap.openstreetmap.fr/fr/map/carte-pour-faire-des-tests_62176#13/44.7825/-0.3700`
+
+On peut aussi mettre en paramètre l'url courte d'une umap (visible en appuyant sur le bouton partager à gauche de la umap): 
+
+Exemple : `/ph/communecter/api/convert/type/organizations?url=http://u.osmfr.org/m/62176/`
+
+Attention pour le moment, il faut que l'url soit en "http" et non pas en "https", retirez le "s" si tel est le cas.
+
+## Obtenir l'ontologie ph pour un type d'élément donnée via un fichier
+
+Il faut envoyer à l'API le paramètre "file" via méthode POST. (en utilisant curl ou RESTED par exemple)
+ 
 #REST Services 
 * Almost every actions could be exposed as a REST service.
 
