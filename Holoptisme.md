@@ -28,8 +28,8 @@ Adaptation de Communecter pour un usage spécifique
 Animation de communautés sur le territoire
 https://chat.lescommuns.org/channel/co_ambassadeurs
 
-* Rémi
-* Florent
+* Rémi (Lille)
+* Florent (Lille)
 
 # Halo
-* Amaury Van Espen
+* Amaury Van Espen (Lille)
