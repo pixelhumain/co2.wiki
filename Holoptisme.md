@@ -9,6 +9,7 @@ Le principe est d'identifier des rôles correspondant à des actions réelles pl
 * Clément
 
 # Documentation
+* Tom
 * Julien
 
 # Représentation
@@ -17,6 +18,10 @@ Le principe est d'identifier des rôles correspondant à des actions réelles pl
 # Marque Blanche
 * Simon
 * Christian
+
+# Animation de communauté
+* Rémi
+* Florent
 
 # Halo
 * Amaury Van Espen
