@@ -19,7 +19,11 @@ Le principe est d'identifier des rôles correspondant à des actions réelles pl
 * Simon
 * Christian
 
-# Animation de communauté
+# Ambassadeurs
+
+Animation de communautés sur le territoire
+https://chat.lescommuns.org/channel/co_ambassadeurs
+
 * Rémi
 * Florent
 
