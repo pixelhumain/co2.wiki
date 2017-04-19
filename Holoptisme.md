@@ -32,4 +32,8 @@ https://chat.lescommuns.org/channel/co_ambassadeurs
 * Florent (Lille)
 
 # Halo
+
+Contributions ponctuelles de tous types
+https://chat.lescommuns.org/channel/co_accueil
+
 * Amaury Van Espen (Lille)
