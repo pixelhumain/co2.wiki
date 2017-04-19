@@ -19,6 +19,8 @@ Le principe est d'identifier des rôles correspondant à des actions réelles pl
 
 Adaptation de Communecter pour un usage spécifique 
 
+https://chat.lescommuns.org/channel/marqueblanche
+
 * Simon (Lille)
 * Christian (Lille)
 * Virgile (Paris)
@@ -26,6 +28,7 @@ Adaptation de Communecter pour un usage spécifique
 # Ambassadeurs
 
 Animation de communautés sur le territoire
+
 https://chat.lescommuns.org/channel/co_ambassadeurs
 
 * Rémi (Lille)
