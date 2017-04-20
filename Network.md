@@ -270,5 +270,6 @@ La liste des Département à utiliser est ci dessous.
 - "REUNION"
 
 
-# Liste des Network existant 
+# Liste des Networks existants 
+- Communs dans la région Hauts de France : https://www.communecter.org/?network=https://gist.githubusercontent.com/SimonSarazin/1077a5eab3f422372f8af7815ccad56e/raw/ee1bee2dc026e362d977149560d73c40ba5f3aa7/communslille 
 
