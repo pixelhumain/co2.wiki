@@ -23,7 +23,7 @@ On peut ensuite passer la paramètres en complétant https://www.communecter.org
 ## Exemples
 https://www.communecter.org/?network=https://gist.githubusercontent.com/SimonSarazin/1077a5eab3f422372f8af7815ccad56e/raw/ee1bee2dc026e362d977149560d73c40ba5f3aa7/communslille
 
-##COMPOSITION DU JSON NETWORK
+## COMPOSITION DU JSON NETWORK
 
 ### Header
 //Nom de la carte afficher dans la banniere du haut
