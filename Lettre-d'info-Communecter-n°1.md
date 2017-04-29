@@ -16,7 +16,11 @@ CO2, la nouvelle version de Communecter version 0.2
 
 *Modifier une fiche: https://youtu.be/fqt_fkV0Mfo
 
-Communecter, des dates
+# Communecter, des dates
+
+11 Mai : Atelier d'initiation à Communecter à Loos en Gohelle
+
+12&13 Mai : Synergie numérique des alternatives 
 
 # Cas d'usage
 
