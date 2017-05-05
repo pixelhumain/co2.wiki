@@ -1,12 +1,14 @@
 #Tutoriels vidéo de prise en main
 
-*Découverte de l’interface de navigation de la carte Communecter (sans compte): https://youtu.be/XcuYgWg5zj0
+1. Découverte de l’interface de navigation de la carte Communecter (sans compte): https://youtu.be/XcuYgWg5zj0
 
-*Créer un compte Communecter via module network: https://youtu.be/hK5JaYYj0KA
+2. Créer un compte Communecter via module network: https://youtu.be/hK5JaYYj0KA
 
-*Ajout d'une organisation: https://youtu.be/DTuzy7bWo-0
+3. Ajout d'une organisation: https://youtu.be/DTuzy7bWo-0
 
-*Modifier une fiche: https://youtu.be/fqt_fkV0Mfo
+4. Modifier une fiche: https://youtu.be/fqt_fkV0Mfo
+
+5. Créer une carte personnalisée: https://youtu.be/OOnEnxjhr-I
 
 #Création d'un module Network personnalisé
 
