@@ -139,10 +139,12 @@ La liste des régions à utiliser est ci dessous. C'est à suivre à la lettre p
 ```
 "searchLocalityDEPARTEMENT" : ["ISERE"],
 ```
+
 //Filtrer par Ville : 
 ...
 "searchLocalityNAME" : ["LYON"],
 ```
+
 La liste des Département à utiliser est ci dessous.
 
 ## LISTES
