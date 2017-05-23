@@ -1,22 +1,22 @@
-> une instance de communecter installer sur un Raspery Pi
+> Une instance de Communecter installée sur une Raspberry Pi
 
 ### Features
-- installation de CO sur une debian (apache, mongoDb)
-- un COPI peut se connecter à un autre CoPi
+- Installation de CO sur une debian (apache, mongoDb)
+- Un COPI peut se connecter à un autre CoPi
 
-### Materiel disponiqle 
+### Matériel disponible 
 - CO Light
-- Raspery Pi
+- Raspberry Pi
 - Micro
 - Camera 
-- Mode COnnecté
-- ConnecTIC : (Domino , 3G ,LAN, Partage de connection )
+- Mode Connecté
+- ConnecTIC : (Domino, 3G, LAN, Partage de connections)
 
 ## CoPiMix
-> Aggregateur de source CoPi
+> Agrégateur de source CoPi
 
 ## CoPi Copy
-> sauvegarde d'instance CoPi
+> Sauvegarde d'instance CoPi
 
 ## CoPi Bank
-> système de monétisation interne à une organisation 
+> Système de monétisation interne à une organisation 
