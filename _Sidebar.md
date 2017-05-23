@@ -5,6 +5,7 @@
 * [Specs](https://github.com/pixelhumain/communecter/wiki/specs)
 
 ### [Contribuer au projet](https://github.com/pixelhumain/communecter/wiki/Contribuer-au-projet)
+* [Participer aux discussions](https://github.com/pixelhumain/communecter/wiki/Discussion)
 * [Importer des données](https://github.com/pixelhumain/communecter/wiki/Importer-des-donn%C3%A9es)
 * [Doc de l'API](https://github.com/pixelhumain/communecter/wiki/Doc-de-l'API)
 * [Interopérabilité](https://github.com/pixelhumain/communecter/wiki/Interoperabilité)
