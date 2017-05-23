@@ -35,12 +35,12 @@ Rester simple, stupide (*"Keep It Simple, Stupid"*, créé en 1960 par la marine
 
 ### Étapes :
 
-— On se met d'accord sur l'**objectif global et principal** (ici, l'expérimentation de la monnaie libre) en _laissant les détails de côté_
-— on **cherche un projet** qui nous intéresse et **on le copie** (fork)
-— on **agit sur sa propre copie** du projet
-— on **propose** les **modifications** aux intéressés (contribution)
-— on **regroupe** les **actions** ou on **mène** des **actions séparées**
-— on fait en sorte que l'action laisse des **traces** pour qu'elle soit **réutilisable** par d'autres ou pour revenir en arrière dans le cas d'une erreur (retour en phase 1)
+1. On se met d'accord sur l'**objectif global et principal** (ici, l'expérimentation de la monnaie libre) en _laissant les détails de côté_
+2. On **cherche un projet** qui nous intéresse et **on le copie** (fork)
+3. On **agit sur sa propre copie** du projet
+4. On **propose** les **modifications** aux intéressés (contribution)
+5. On **regroupe** les **actions** ou on **mène** des **actions séparées**
+6. On fait en sorte que l'action laisse des **traces** pour qu'elle soit **réutilisable** par d'autres ou pour revenir en arrière dans le cas d'une erreur (retour en phase 1)
 
 ### Organisation : action et trace pour la créativité
 
