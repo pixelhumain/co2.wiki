@@ -47,9 +47,9 @@ Une réunion permet de fédérer l'énergie et les objectifs de chacun vis à vi
 Une réunion doit successivement présenter les sujets suivant dans l'ordre proposé
 
 1. l'organisation : le projet n'avancera pas sans cadre et sans objectif global commun
-- les outils : se mettre d'accord sur les moyens techniques pour avancer ensemble en dehors de la réunion
-- les actions : il est important de profiter de la réunion pour mettre à jour les avancements des actions (mettre à la poubelle les actions qui n'avancent plus, pousser à terminer les actions presque terminées, etc.)
-- les sujets de la réunion
+2. les outils : se mettre d'accord sur les moyens techniques pour avancer ensemble en dehors de la réunion
+3. les actions : il est important de profiter de la réunion pour mettre à jour les avancements des actions (mettre à la poubelle les actions qui n'avancent plus, pousser à terminer les actions presque terminées, etc.)
+4. les sujets de la réunion
 
 Et utiliser un scribe pour retranscrire la réunion (traces, traces, traces) !
 
