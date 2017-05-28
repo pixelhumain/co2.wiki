@@ -37,6 +37,6 @@ https://chat.lescommuns.org/channel/co_ambassadeurs
 # Halo
 
 Contributions ponctuelles de tous types
-https://chat.lescommuns.org/channel/co_accueil
+https://chat.lescommuns.org/channel/communecter_accueil
 
 * Amaury Van Espen (Lille)
