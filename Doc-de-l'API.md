@@ -299,7 +299,7 @@ Pour la ville de Bordeaux, l'exemple serait :
 
 * Membres des universités de France : 
 
-`/ph/api/convert/educmembre?url=https://data.enseignementsup-recherche.gouv.fr/api/records/1.0/search/?dataset=fr-esr-iuf-les-membres&rows=30&start=0&geofilter.polygon=[geofilter]
+`/ph/api/convert/educmembre?url=https://data.enseignementsup-recherche.gouv.fr/api/records/1.0/search/?dataset=fr-esr-iuf-les-membres&rows=30&start=0&geofilter.polygon=[geofilter]`
 
 Pour la ville de Bordeaux, l'exemple serait : 
 
