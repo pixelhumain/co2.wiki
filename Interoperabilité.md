@@ -1,6 +1,6 @@
 Sur le schéma suivant, on peut voir une vue d'enssemble de tout le chantier sur l'intéropérabilité de Communecter avec divers sources.
 
-![Schéma explicatif de l'intéropérabilité de Communecter avec diverses sources](https://github.com/GrondinDam/co2/blob/copedia/schema_base_interop.png)
+![Schéma explicatif de l'intéropérabilité de Communecter avec diverses sources](https://github.com/GrondinDam/co2/blob/copedia/docs/interop_schema.png)
 
 A gauche on à la liste des sources extérieurs sur lesquelles on récupère les données : 
 * Wikidata
@@ -18,4 +18,4 @@ A droite, l'affichage des données converties sur le site de Communecter ainsi q
 
 Le schéma suivant décrit en détail la convertion des données sémantiques.
 
-![Détail dela convertion Sémantique](https://github.com/GrondinDam/co2/blob/copedia/convertion_semantique.png)
+![Détail dela convertion Sémantique](https://github.com/GrondinDam/co2/blob/copedia/docs/conversion_semantique.png)
