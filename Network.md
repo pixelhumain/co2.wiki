@@ -2,6 +2,8 @@ Un network est une carte exploitant la base de donnée de Communecter. Il permet
 
 Voici quelques exemples de network : [Tiers-Lieux des Hauts de France](http://hauts.tiers-lieux.org/mel/), [Assemblée des Communs de Lille](http://lille.lescommuns.org/cartographier-les-communs/), [Restaurants vegan de la Réunion](https://restovegan.re/), [Zéro Déchet Île de France](paris.zerowastefrance.org/la-carte), [Bretagne Telecom](https://www.communecter.org/?network=BretagneTelecom).
 
+Voir la page [Utilisation-des-cartes](https://github.com/pixelhumain/communecter/wiki/Utilisation-des-cartes) pour des tutoriels utilisateurs.
+
 ### Introduction
 > Ce tuto existe aussi en vidéo : https://youtu.be/OOnEnxjhr-I
 
