@@ -170,16 +170,14 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 }
 ```
 
-
 ***
 
-
-#### Header
+### Header
 `"name" : "BretagneTelecomIlletVilaine",` : Nom de la carte afficher dans la bannière du haut
 `"mode" : "server",` : ?
 `"logo" : "http://monsite.ext/mel.png",`  : Pour ajouter son logo
 
-####Paramètres pour afficher des fonctionnalités sur la carte. 
+### Paramètres pour afficher des fonctionnalités sur la carte. 
 ```
 "skin" : {
         "logo" : false,
@@ -197,7 +195,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 },
 ```
 
-Filtrage dans la carte
+### Filtrage dans la carte
 ```
 "filter" : {
 //Filtrer par type (organizations, events, )
@@ -242,19 +240,14 @@ paramsFiltre : { conditionBlock : "and" | "or" , conditionTagsInBlock : "and" | 
 
 `"searchTag" : ["Nord","MEL"],` : Filtrer par tags
 
-`"searchLocalityREGION" : ["POLYNESIE"],` : Filtrer par Région
-
-
-#### La liste des régions à utiliser est ci dessous.
-C'est à suivre à la lettre pour que cela fonctionne.
-
 `"searchLocalityDEPARTEMENT" : ["ISERE"],` : Filtrer par département
+
+`"searchLocalityREGION" : ["POLYNESIE"],` : Filtrer par Région
 
 `searchLocalityNAME" : ["LYON"],` : Filtrer par Ville
 
 
-#### La liste des Département à utiliser est ci dessous.
-**Liste Régions** 
+### Liste des régions à utiliser
 - "Île-de-France"
 - "NOUVELLE-CALEDONIE"
 - "POLYNESIE"
@@ -276,7 +269,7 @@ C'est à suivre à la lettre pour que cela fonctionne.
 - "Guyane"
 - "La Réunion"
 
-**Liste Départements** 
+### Liste des Département à utiliser
 - "ESSONNE"
 - "YONNE"
 - "TERRITOIRE DE BELFORT"
