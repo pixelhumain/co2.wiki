@@ -24,7 +24,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 
 ### Exemple de code
 
-```
+```json
 {
     "name" : "Communs",
     "mode" : "server",
@@ -178,7 +178,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 `"logo" : "http://monsite.ext/mel.png",`  : Pour ajouter son logo
 
 ### Paramètres pour afficher des fonctionnalités sur la carte. 
-```
+```json
 "skin" : {
         "logo" : false,
         "title" : false,
@@ -196,7 +196,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 ```
 
 ### Filtrage dans la carte
-```
+```json
 "filter" : {
 //Filtrer par type (organizations, events, )
         "types" : false,
