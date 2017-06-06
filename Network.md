@@ -196,7 +196,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 ```
 
 ### Filtrage dans la carte
-```json
+```
 "filter" : {
 //Filtrer par type (organizations, events, )
         "types" : false,
