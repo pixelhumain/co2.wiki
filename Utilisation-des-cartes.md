@@ -1,3 +1,5 @@
+Pour la création de carte, [voir wiki Network](https://github.com/pixelhumain/communecter/wiki/Network)
+
 ### Découverte de l’interface de navigation
 *En vidéo : https://youtu.be/XcuYgWg5zj0*
 
@@ -19,5 +21,3 @@ Si vous souhaitez compléter la fiche créée, il faudra passer par le site comm
 
 Connectez-vous avec votre compte communecter.org. Choisissez un point d'intérêt, puis cliquez sur "en savoir +".  Modifiez la fiche et n'oubliez pas de sauvegarder.
 L'onglet "historique" vous permet de connaître la date, l'auteur et la teneur exacte de chaque modification.
-
-Créer sa carte: [Voir wiki Network](https://github.com/pixelhumain/communecter/wiki/Network)
