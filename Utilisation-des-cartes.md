@@ -8,7 +8,6 @@ Vous pouvez accéder à une carte Communecter via le site communecter.org, un si
 
 Comme pour wikipédia, un compte est indispensable pour modifier la fiche d’une organisation présente sur la carte. Nous pouvons s’inscrire sur Communecter en cliquant sur le bandeau en haut de la carte, puis “S’inscrire”. Entrer les informations puis cliquez sur je m’inscris.
 
-Créer sa carte: [Voir wiki Network](https://github.com/pixelhumain/communecter/wiki/Network)
 ### Ajouter une organisation
 *En vidéo : https://youtu.be/DTuzy7bWo-0*
 
@@ -20,3 +19,5 @@ Si vous souhaitez compléter la fiche créée, il faudra passer par le site comm
 
 Connectez-vous avec votre compte communecter.org. Choisissez un point d'intérêt, puis cliquez sur "en savoir +".  Modifiez la fiche et n'oubliez pas de sauvegarder.
 L'onglet "historique" vous permet de connaître la date, l'auteur et la teneur exacte de chaque modification.
+
+Créer sa carte: [Voir wiki Network](https://github.com/pixelhumain/communecter/wiki/Network)
