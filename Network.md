@@ -181,7 +181,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 
 `"logo" : "http://monsite.ext/mel.png",`  : logo affiché dans la bannière
 
-### Paramètres pour afficher des fonctionnalités sur la carte. 
+### Paramètres pour afficher des fonctionnalités sur la carte
 ```json
 "skin" : {
         "logo" : false,
@@ -230,25 +230,25 @@ paramsFiltre : { conditionBlock : "and" | "or" , conditionTagsInBlock : "and" | 
                     "Groupement d'achat" : "GroupementDAchat",
 ```
 
-`"Nord" : ["Nord","MEL"],` : Assigner plusieurs tags pour un filtre
+`"Nord" : ["Nord","MEL"],` : assigner plusieurs tags pour un filtre
 
-`"request" : {` : Requête transmise à Communecter pour afficher des résultats lors de l'ouverture de la carte 
+`"request" : {` : requête transmise à Communecter pour afficher des résultats lors de l'ouverture de la carte 
 
-`"sourcekey" : "BretagneTelecom",` : Clé fournit par Communecter pour accéder aux données (MANDATORY)
+`"sourcekey" : "BretagneTelecom",` : clé fournit par Communecter pour accéder aux données (MANDATORY)
 
-`"pagination" : 1000,` : Nombre de points remonté par requête
+`"pagination" : 1000,` : nombre de points remonté par requête
 
-`"searchType" : ["organizations", "projects", "events"],` : Type de recherche dans la DB communecter (MANDATORY)
+`"searchType" : ["organizations", "projects", "events"],` : type de recherche dans la DB communecter (MANDATORY)
 
-`"mainTag" : ["TiersLieux" ]` : Le tag principal des points remontés ou créés via la carte auront le tag mentionné
+`"mainTag" : ["TiersLieux" ]` : tag principal des points remontés ou créés via la carte auront le tag mentionné
 
-`"searchTag" : ["Nord","MEL"],` : Filtrer par tags
+`"searchTag" : ["Nord","MEL"],` : filtrer par tags
 
-`"searchLocalityDEPARTEMENT" : ["ISERE"],` : Filtrer par département
+`"searchLocalityDEPARTEMENT" : ["ISERE"],` : filtrer par département
 
-`"searchLocalityREGION" : ["POLYNESIE"],` : Filtrer par Région
+`"searchLocalityREGION" : ["POLYNESIE"],` : filtrer par région
 
-`searchLocalityNAME" : ["LYON"],` : Filtrer par Ville
+`searchLocalityNAME" : ["LYON"],` : filtrer par Ville
 
 
 ### Liste des régions à utiliser
