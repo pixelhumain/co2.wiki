@@ -25,7 +25,7 @@ Voici la liste des données que nous souhaitons récolter et les questions que n
 * Peux-t-on **réserver** ?
 * Quels sont vos coordonnées (**téléphone**, **adresse**) ?
 
-### Prochaine cartopartie (15 juin).
+### Prochaine cartopartie (15 juin)
 #### Déroulement
 Avant de partir il faudra tester l'ajout d'une organisation sur Communecter via une tablette et un téléphone.
 Vu la thématique (restaurateurs) nous avons choisit les horaires suivantes : 10h30 - 12h / Pause + Mini bilan / 13h30 - 14h30.
