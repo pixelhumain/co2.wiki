@@ -1,7 +1,7 @@
 ### Ressources pour la doc
-* [La Ville à Vélo (Lyon) - Référencement des parkings vélo](http://www.cc37.org/wp-content/uploads/2015/01/cartovelocite.pdf)
+* [La Ville à Vélo (Lyon)](http://www.cc37.org/wp-content/uploads/2015/01/cartovelocite.pdf) - Référencement des parkings vélo
 * [Article de Zoomacom](http://www.zoomacom.org/2015/06/04/cartoparties-numerique-et-developpement-culturel-des-territoires/)
-* [Organiser une cartopartie (par le collectif des garrigues)](http://www.wikigarrigue.info/wiki13/wakka.php?wiki=OrgaCartoPartie)
+* [Organiser une cartopartie](http://www.wikigarrigue.info/wiki13/wakka.php?wiki=OrgaCartoPartie) (par le collectif des garrigues)
 
 ### Notes de la réunion du 7 juin
 Définir une THÉMATIQUE -> reprendre les documents SmarTerre
