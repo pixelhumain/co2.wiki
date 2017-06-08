@@ -7,6 +7,7 @@
 * [Organiser une cartopartie](http://tiriad.org/ressources/wakka.php?wiki=Organisationcartopartie) (par Tiriad)
 
 ### Notes de la réunion du 7 juin
+
 Définir une THÉMATIQUE -> reprendre les documents SmarTerre
 Définir des critères / des questions 
 Attribuer des étoiles (TROLOLOLO) 
