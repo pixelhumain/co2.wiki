@@ -4,6 +4,7 @@
 * [Organiser une cartopartie](http://www.wikigarrigue.info/wiki13/wakka.php?wiki=OrgaCartoPartie) (par le collectif des garrigues)
 * [Organiser une cartopartie](http://www.manchenumerique.fr/content/download/14751/212549/file/Guide%20Mapping%20Party.pdf) (par Manche Numérique)
 * [Si on faisait une Cartopartie ?](http://www.dogether.fr/2015/12/30/si-on-faisait-une-cartopartie-openstreetmap/) (sur together)
+* [Organiser une cartopartie](http://tiriad.org/ressources/wakka.php?wiki=Organisationcartopartie) (par Tiriad)
 
 ### Notes de la réunion du 7 juin
 Définir une THÉMATIQUE -> reprendre les documents SmarTerre
