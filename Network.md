@@ -175,9 +175,9 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 ***
 
 ### Header
-`"name" : "BretagneTelecomIlletVilaine",` : Nom de la carte afficher dans la bannière du haut
-`"mode" : "server",` : ?
-`"logo" : "http://monsite.ext/mel.png",`  : Pour ajouter son logo
+* `"name" : "BretagneTelecomIlletVilaine",` : Nom de la carte afficher dans la bannière du haut
+* `"mode" : "server",` : ?
+* `"logo" : "http://monsite.ext/mel.png",`  : Pour ajouter son logo
 
 ### Paramètres pour afficher des fonctionnalités sur la carte. 
 ```json
