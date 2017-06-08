@@ -25,15 +25,13 @@ Voici la liste des données que nous souhaitons récolter et les questions que n
 * Peux-t-on **réserver** ?
 * Quels sont vos coordonnées (**téléphone**, **adresse**) ?
 
+### Prochaine cartopartie
+#### Déroulement
+Avant de partir il faudra tester l'ajout d'une organisation sur Communecter via une tablette et un téléphone.
+Vu la thématique (restaurateurs) nous avons choisit les horaires suivantes : 10h30 - 12h / Pause + Mini bilan / 13h30 - 14h30.
+Nous présenterons Communecter avec l'approche "annuaire collaboratif" : "on fait un annuaire collaboratif ça nous intéresse d'avoir quelques info sur votre restaurant".
+Nous remplirons la fiche organisation dans Communecter directement avec le commerçant grâce à une tablette et/ou un smartphone.
+Si des points nous semble améliorable nous proposerons de donner leur contact à des assos travaillant sur cette thématique (zéro waste, ekopratik, incroyable commestible, ...) : “on connaît des associations travaillant sur cette thématique souhaitez-vous qu'ils vous contact ?".
 
-
-Attribuer des étoiles (TROLOLOLO) 
-”on fait un annuaire collaboratif ça nous intéresse de savoir”
-“on connaît des associations permettant de …”
-10h30 12h - manger bilan - 13h30 14h30
- 
-Sur le terrain : 
-Référencement direct 
- 
-ATTENTION 
-TESTER AJOUT ORGANISATION 
+#### Traitement des données
+Grâce aux données récoltées nous pourrons attribuer une note (de 1 à 5) sur des thèmes précis (déchet, fournisseur, ...).
