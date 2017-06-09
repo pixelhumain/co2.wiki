@@ -2,7 +2,9 @@ Un network est une carte exploitant la base de donnée de Communecter. Il permet
 
 Voici quelques exemples de network : [Tiers-Lieux des Hauts de France](http://hauts.tiers-lieux.org/mel/), [Assemblée des Communs de Lille](http://lille.lescommuns.org/cartographier-les-communs/), [Restaurants vegan de la Réunion](https://restovegan.re/), [Zéro Déchet Île de France](paris.zerowastefrance.org/la-carte), [Bretagne Telecom](https://www.communecter.org/?network=BretagneTelecom).
 
-Voir la page [Utilisation-des-cartes](https://github.com/pixelhumain/communecter/wiki/Utilisation-des-cartes) pour des tutoriels utilisateurs.
+> Voir la page : [utilisation des cartes](https://github.com/pixelhumain/communecter/wiki/Utilisation-des-cartes) pour des tutoriels utilisateurs.
+
+> Voir le canal de discussion : [marque blanche](https://chat.lescommuns.org/channel/marqueblanche) si vous avez besoin d'un coup de main.
 
 ### Introduction
 > Ce tuto existe aussi en vidéo : https://youtu.be/OOnEnxjhr-I
@@ -11,7 +13,7 @@ L’adresse d’une carte commence par `https://www.communecter.org/communecter?
 
 Exemple de lien complet : `https://www.communecter.org/communecter?network=https://gist.githubusercontent.com/Simroubriff/3e14264620d9e59e874d44d306314679/raw/f8f013ded329d9e07e3e44666a548f974a7606c0/ZD-Paris`
 
-> Note : Le format JSON n’autorise pas l’ajout de commentaire dans le code.
+> Le format JSON n’autorise pas l’ajout de commentaire dans le code.
 
 Pour commencer, le plus simple est de copier une configuration existante puis de modifier les paramètres un à un pour éviter les erreurs.
 
@@ -202,11 +204,8 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 ### Filtrage dans la carte
 ```
 "filter" : {
-//Filtrer par type (organizations, events, )
-        "types" : false,
-//Filtrer par tag
-        "tags" : true,
-//Parametre de filtrage
+        "types" : false, <- Filtre par type. Valeurs possibles : false, organizations ou events.
+        "tags" : true, <- Filtre par tag.
 paramsFiltre : { conditionBlock : "and" | "or" , conditionTagsInBlock : "and" | "or" },
 //Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
 //- les tags dans un même block agissent comme des "OU"
