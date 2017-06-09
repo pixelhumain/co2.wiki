@@ -232,35 +232,45 @@ Description.
 `"gallery" : true`
 
 ### `"filter"`
-```
+Permet de créer des filtres. Exemple de filtre :
+```json
 "filter" : {
-        "types" : false, <- Filtre par type. Valeurs possibles : false, organizations ou events.
-        "tags" : true, <- Filtre par tag.
-paramsFiltre : { conditionBlock : "and" | "or" , conditionTagsInBlock : "and" | "or" },
-//Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
-//- les tags dans un même block agissent comme des "OU"
-//- entre les blocks comme des "ET"
-//l'option "conditionBlock" permet de définir comment agissent les tags entre les blocks
-//l'option "conditionTagsInBlock" permet de définir comment agissent les tags dans un block 
-
-
-//Liste des sections de filtre
-        "linksTag" : {
-//Nom de la section
-          "Se nourrir" : {
-                "tagParent" : "Alimentation",
-                "background-color" : "#f5f5f5",
-//Lien vers le logo de la section                
-"image" : "Alimentation.png",
-"tags" : {
-//Filtre checkbox nom_du_filtre_visible : nom_du_tag_dans_communecter
-                    "Amap" : "Amap",
-                    "magasin de producteurs" : "MagasinDeProducteurs",
-                    "Groupement d'achat" : "GroupementDAchat",
+    "types" : false,
+    "tags" : true, 
+    "paramsFiltre" : {
+        conditionBlock : "and" | "or",
+        conditionTagsInBlock : "and" | "or"
+    },
+    "linksTag" : {
+        "Se nourrir" : {
+            "tagParent" : "Alimentation",
+            "background-color" : "#f5f5f5",
+            "image" : "Alimentation.png",
+            "tags" : {
+                "Amap" : "Amap",
+                "magasin de producteurs" : "MagasinDeProducteurs",
+                "Groupement d'achat" : "GroupementDAchat",
+            }
+        }
+    }
+}
 ```
+
+#### `"paramsFiltre"`
+Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
+- les tags dans un même block agissent comme des "OU"
+- entre les blocks comme des "ET"
+- l'option "conditionBlock" permet de définir comment agissent les tags entre les blocks
+- l'option "conditionTagsInBlock" permet de définir comment agissent les tags dans un block
+
 #### `"types"`
+Filtre par type. Valeurs possibles : `false`, `organizations` ou `events`.
+
 #### `"linksTag"`
-Ici vous créer vos propres filtres.
+
+
+
+Exemple : 
 ```json
 "Type de tiers-lieu" : {
 	"tagParent" : "Type",
