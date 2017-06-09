@@ -256,6 +256,11 @@ Permet de créer des filtres. Exemple de filtre :
 }
 ```
 
+#### `"types"`
+Filtre par type. Valeurs possibles : `false`, `organizations` ou `events`.
+
+#### `"tag"`
+
 #### `"paramsFiltre"`
 Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
 - les tags dans un même block agissent comme des "OU"
@@ -263,32 +268,12 @@ Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
 - l'option "conditionBlock" permet de définir comment agissent les tags entre les blocks
 - l'option "conditionTagsInBlock" permet de définir comment agissent les tags dans un block
 
-#### `"types"`
-Filtre par type. Valeurs possibles : `false`, `organizations` ou `events`.
-
 #### `"linksTag"`
+`"tagParent"` : ...
+`"background-color"` : couleur de fond de ...
+`"image"` : logo du filtre
+`"tags"` : ...
 
-
-
-Exemple : 
-```json
-"Type de tiers-lieu" : {
-	"tagParent" : "Type",
-	"background-color" : "#f5f5f5",
-	"image" : "Travail.png",
-	"tags" : {
-		"Télétravail" : "Télétravail",
-		"Coworking" : "Coworking",
-		"Médiation Numérique" : "Médiation numérique",
-		"FabLab" : "Fablab",
-		"Accompagnement de projets" : "Accompagnement de projets",
-		"Atelier" : "Atelier",
-		"Salle de réunion" : "Salle de réunion",
-		"Communauté Catalyst" : "Catalyst",
-		"Espace à louer" : "Espace à louer"
-	}
-},
-```
 ### `"add"`
 #### `"organization"`
 #### `"person"`
