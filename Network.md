@@ -263,19 +263,16 @@ Filtre par type. Valeurs possibles : `false`, `organizations` ou `events`.
 
 #### `paramsFiltre`
 Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
-- les tags dans un même block agissent comme des "OU"
-- entre les blocks comme des "ET"
-- l'option `conditionBlock` permet de définir comment agissent les tags entre les blocks
-- l'option `conditionTagsInBlock` permet de définir comment agissent les tags dans un block
+* les tags dans un même block agissent comme des "OU"
+* entre les blocks comme des "ET"
+* l'option `conditionBlock` permet de définir comment agissent les tags entre les blocks
+* l'option `conditionTagsInBlock` permet de définir comment agissent les tags dans un block
 
 #### `linksTag`
-`"tagParent"` : ...
-
-`"background-color"` : couleur de fond de ...
-
-`"image"` : logo du filtre
-
-`"tags"` : ...
+* `tagParent` : ...
+* `background-color` : couleur de fond de ...
+* `image` : logo du filtre
+* `tags` : ...
 
 ### `add`
 #### `organization`
