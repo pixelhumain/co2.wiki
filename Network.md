@@ -181,37 +181,37 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 
     Vous cherchez une info sur un tag ? Utilisez le moteur de recherche de votre navigateur : Ctrl + F.
 
-### `"name"`
+### `name`
 Titre affiché dans la bannière du haut.
 
-### `"mode"`
+### `mode`
 ?
 
-### `"skin"`
+### `skin`
 Paramètres pour afficher des fonctionnalités sur la carte.
 
-#### `"logo"`
+#### `logo`
 Affiche un logo affiché dans la bannière. Valeurs possibles : `false` ou lien vers un fichier `jpeg` ou `png`.
 
-#### `"title"`
+#### `title`
 Titre affiché dans la bannière.
 
-#### `"shortDescription"`
+#### `shortDescription`
 Description.
 
-#### `"displayScope"`
-#### `"docs"`
-#### `"displayCommunexion"`
-#### `"displayNotifications"`
-#### `"profilBar"`
-#### `"breadcrum"`
-#### `"displayButtonGridList"`
-#### `"class"`
+#### `displayScope`
+#### `docs`
+#### `displayCommunexion`
+#### `displayNotifications`
+#### `profilBar`
+#### `breadcrum`
+#### `displayButtonGridList`
+#### `class`
 `"mainContainer"`
-#### `"iconeAdd"`
-#### `"iconeSearchPlus"`
-#### `"loginTitle"`
-#### `"front"`
+#### `iconeAdd`
+#### `iconeSearchPlus`
+#### `loginTitle`
+#### `front`
 `"organization"`
 `"project"`
 `"event"`
@@ -221,7 +221,7 @@ Description.
 `"search"`
 `"need"`
 `"poi"`
-#### `"menu"`
+#### `menu`
 `"aroundMe"`
 `"connectLink" : false,`
 `"add" : true,`
@@ -231,7 +231,7 @@ Description.
 `"directory" : true,`
 `"gallery" : true`
 
-### `"filter"`
+### `filter`
 Permet de créer des filtres. Exemple de filtre :
 ```json
 "filter" : {
@@ -256,19 +256,19 @@ Permet de créer des filtres. Exemple de filtre :
 }
 ```
 
-#### `"types"`
+#### `types`
 Filtre par type. Valeurs possibles : `false`, `organizations` ou `events`.
 
-#### `"tags"`
+#### `tags`
 
-#### `"paramsFiltre"`
+#### `paramsFiltre`
 Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
 - les tags dans un même block agissent comme des "OU"
 - entre les blocks comme des "ET"
 - l'option `conditionBlock` permet de définir comment agissent les tags entre les blocks
 - l'option `conditionTagsInBlock` permet de définir comment agissent les tags dans un block
 
-#### `"linksTag"`
+#### `linksTag`
 `"tagParent"` : ...
 
 `"background-color"` : couleur de fond de ...
@@ -277,41 +277,41 @@ Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
 
 `"tags"` : ...
 
-### `"add"`
-#### `"organization"`
-#### `"person"`
-### `"result"`
-#### `"displayImage"`
-#### `"displayType"`
-#### `"fullLocality"`
-#### `"datesEvent" `
-#### `"displayShortDescription"`
+### `add`
+#### `organization`
+#### `person`
+### `result`
+#### `displayImage`
+#### `displayType`
+#### `fullLocality`
+#### `datesEvent`
+#### `displayShortDescription`
 
-### `"request"`
-#### `"sourcekey"`
+### `request`
+#### `sourcekey`
 Clé fournit par Communecter pour accéder aux données (MANDATORY).
  Requête transmise à Communecter pour afficher des résultats lors de l'ouverture de la carte.
-#### `"pagination"`
+#### `pagination`
 Nombre de points remonté par requête.
 
-#### `"searchType"`
+#### `searchType`
 Type de recherche dans la base de donnée communecter (MANDATORY).
 Liste des valeurs possibles :
 ```json
 "searchType" : [ "organizations", "person", "poi", "projects", "events" ]
 ```
 
-#### `"searchTag"` 
+#### `searchTag` 
 Permet de filtrer la liste des points selon un ou plusieurs tags.
 Exemple de valeurs :
 ```json
 "searchTag" : [ "communs", "commun", "Commun", "Communs" ]
 ```
 
-#### `"mainTag"`
+#### `mainTag`
 Tag principal des points remontés ou créés via la carte auront le tag mentionné.
 
-#### `"searchLocalityREGION"`
+#### `searchLocalityREGION`
 Limite la liste des points remontés à une ou plusieurs régions :
 Liste des valeurs acceptées :
 ```
@@ -337,7 +337,7 @@ Liste des valeurs acceptées :
 "La Réunion"
 ```
 
-#### `"searchLocalityDEPARTEMENT"`
+#### `searchLocalityDEPARTEMENT`
 Limite la liste des points remontés à un ou plusieurs département :
 Liste des valeurs acceptées :
 ```
@@ -444,6 +444,6 @@ Liste des valeurs acceptées :
 "REUNION"
 ```
 
-#### `"searchLocalityNAME"`
+#### `searchLocalityNAME`
 Limite la liste des points remontés à une ou plusieurs ville.
 La liste des valeurs autorisée est disponible ici : [https://www.data.gouv.fr/fr/datasets/base-officielle-des-codes-postaux/](https://www.data.gouv.fr/fr/datasets/base-officielle-des-codes-postaux/)
