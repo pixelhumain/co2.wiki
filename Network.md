@@ -293,10 +293,7 @@ Nombre de points remonté par requête.
 
 #### `searchType`
 Type de recherche dans la base de donnée communecter (MANDATORY).
-Liste des valeurs possibles :
-```json
-"searchType" : [ "organizations", "person", "poi", "projects", "events" ]
-```
+Liste des valeurs possibles : 'organizations', 'person', 'poi', 'projects', 'events'.
 
 #### `searchTag` 
 Permet de filtrer la liste des points selon un ou plusieurs tags.
@@ -306,11 +303,10 @@ Exemple de valeurs :
 ```
 
 #### `mainTag`
-Tag principal des points remontés ou créés via la carte auront le tag mentionné.
+Tag principal des points remontés. Les points créés via la carte auront le tag mentionné.
 
 #### `searchLocalityREGION`
-Limite la liste des points remontés à une ou plusieurs régions :
-Liste des valeurs acceptées :
+Limite la liste des points remontés à une ou plusieurs régions. Liste des valeurs acceptées :
 ```
 "Île-de-France"
 "NOUVELLE-CALEDONIE"
@@ -335,8 +331,7 @@ Liste des valeurs acceptées :
 ```
 
 #### `searchLocalityDEPARTEMENT`
-Limite la liste des points remontés à un ou plusieurs département :
-Liste des valeurs acceptées :
+Limite la liste des points remontés à un ou plusieurs département. Liste des valeurs acceptées :
 ```
 "ESSONNE"
 "YONNE"
@@ -442,5 +437,5 @@ Liste des valeurs acceptées :
 ```
 
 #### `searchLocalityNAME`
-Limite la liste des points remontés à une ou plusieurs ville.
+Limite la liste des points remontés à une ou plusieurs villes.
 La liste des valeurs autorisée est disponible ici : [https://www.data.gouv.fr/fr/datasets/base-officielle-des-codes-postaux/](https://www.data.gouv.fr/fr/datasets/base-officielle-des-codes-postaux/)
