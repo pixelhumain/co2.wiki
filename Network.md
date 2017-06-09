@@ -419,6 +419,7 @@ Liste des valeurs acceptées :
 "GUYANE"
 "REUNION"
 ```
+
 #### `"searchLocalityNAME"`
 Limite la liste des points remontés à une ou plusieurs ville.
 Valeurs autorisées : ...
