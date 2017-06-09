@@ -232,6 +232,32 @@ Description.
 `"gallery" : true`
 
 ### `"filter"`
+```
+"filter" : {
+        "types" : false, <- Filtre par type. Valeurs possibles : false, organizations ou events.
+        "tags" : true, <- Filtre par tag.
+paramsFiltre : { conditionBlock : "and" | "or" , conditionTagsInBlock : "and" | "or" },
+//Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
+//- les tags dans un même block agissent comme des "OU"
+//- entre les blocks comme des "ET"
+//l'option "conditionBlock" permet de définir comment agissent les tags entre les blocks
+//l'option "conditionTagsInBlock" permet de définir comment agissent les tags dans un block 
+
+
+//Liste des sections de filtre
+        "linksTag" : {
+//Nom de la section
+          "Se nourrir" : {
+                "tagParent" : "Alimentation",
+                "background-color" : "#f5f5f5",
+//Lien vers le logo de la section                
+"image" : "Alimentation.png",
+"tags" : {
+//Filtre checkbox nom_du_filtre_visible : nom_du_tag_dans_communecter
+                    "Amap" : "Amap",
+                    "magasin de producteurs" : "MagasinDeProducteurs",
+                    "Groupement d'achat" : "GroupementDAchat",
+```
 #### `"types"`
 #### `"linksTag"`
 Ici vous créer vos propres filtres.
@@ -422,32 +448,4 @@ Liste des valeurs acceptées :
 
 #### `"searchLocalityNAME"`
 Limite la liste des points remontés à une ou plusieurs ville.
-Valeurs autorisées : ...
-
-### Filtrage dans la carte
-```
-"filter" : {
-        "types" : false, <- Filtre par type. Valeurs possibles : false, organizations ou events.
-        "tags" : true, <- Filtre par tag.
-paramsFiltre : { conditionBlock : "and" | "or" , conditionTagsInBlock : "and" | "or" },
-//Par défaut si on ne met pas de paramsFiltres , les filtres agiront ainsi :
-//- les tags dans un même block agissent comme des "OU"
-//- entre les blocks comme des "ET"
-//l'option "conditionBlock" permet de définir comment agissent les tags entre les blocks
-//l'option "conditionTagsInBlock" permet de définir comment agissent les tags dans un block 
-
-
-//Liste des sections de filtre
-        "linksTag" : {
-//Nom de la section
-          "Se nourrir" : {
-                "tagParent" : "Alimentation",
-                "background-color" : "#f5f5f5",
-//Lien vers le logo de la section                
-"image" : "Alimentation.png",
-"tags" : {
-//Filtre checkbox nom_du_filtre_visible : nom_du_tag_dans_communecter
-                    "Amap" : "Amap",
-                    "magasin de producteurs" : "MagasinDeProducteurs",
-                    "Groupement d'achat" : "GroupementDAchat",
-```
+La liste des valeurs autorisée est disponible ici : [https://www.data.gouv.fr/fr/datasets/base-officielle-des-codes-postaux/](https://www.data.gouv.fr/fr/datasets/base-officielle-des-codes-postaux/)
