@@ -1,4 +1,4 @@
-Pour la création de carte, [voir wiki Network](https://github.com/pixelhumain/communecter/wiki/Network)
+> Pour la création de carte, [voir la page Network](https://github.com/pixelhumain/communecter/wiki/Network)
 
 ### Découverte de l’interface de navigation
 *En vidéo : https://youtu.be/XcuYgWg5zj0*
