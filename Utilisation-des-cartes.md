@@ -8,6 +8,7 @@ Vous pouvez accéder à une carte Communecter via le site communecter.org, un si
 
 ### Créer un compte Communecter via le module network
 *En vidéo : https://youtu.be/hK5JaYYj0KA*
+![S'inscrire](http://animateurmultimedia.fr/partage/inscrirecarto.png)
 
 Comme pour wikipédia, un compte est indispensable pour modifier la fiche d’une organisation présente sur la carte. Nous pouvons s’inscrire sur Communecter en cliquant sur le bandeau en haut de la carte, puis “S’inscrire”. Entrer les informations puis cliquez sur je m’inscris.
 
