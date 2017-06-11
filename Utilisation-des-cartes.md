@@ -22,7 +22,7 @@ Si vous souhaitez compléter la fiche créée, il faudra passer par le site comm
 ### Modifier une fiche
 *En vidéo : https://youtu.be/fqt_fkV0Mfo*
 ![Accès fiche](http://animateurmultimedia.fr/partage/accesfiche.png)
-![Modifier fiche](http://animateurmultimedia.fr/partage/modifiche.png)
+![Modifier fiche](http://animateurmultimedia.fr/partage/modifierfiche.png)
 
 Connectez-vous avec votre compte communecter.org. Choisissez un point d'intérêt, puis cliquez sur "en savoir +".  Modifiez la fiche et n'oubliez pas de sauvegarder.
 L'onglet "historique" vous permet de connaître la date, l'auteur et la teneur exacte de chaque modification.
