@@ -14,6 +14,7 @@ Comme pour wikipédia, un compte est indispensable pour modifier la fiche d’un
 
 ### Ajouter une organisation
 *En vidéo : https://youtu.be/DTuzy7bWo-0*
+![Ajouter un lieu](http://animateurmultimedia.fr/partage/ajoutcarto.png)
 
 Une fois connecté vous trouverez en bas à gauche le bouton vous permettant d’ajouter un élément. Le type d’élément proposé (organisation, événement, … ) a été choisi par la personne ayant créer la carte.
 Si vous souhaitez compléter la fiche créée, il faudra passer par le site communecter.org.
