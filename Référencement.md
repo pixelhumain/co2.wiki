@@ -4,6 +4,7 @@ Le référencement consiste à ajouter de nouveaux éléments dans Communecter (
 # Récolter
 Il existe plusieurs manière de récolter des données. La première est d'aller à la pèche aux informations que l'on trouve un peu partout sur internet. Pour cela, utilisez votre moteur de recherche favoris et recherchez `liste des associations + le nom d'une ville ou d'un département`. Avec un peu de chance vous tomberez sur une page comme celle-ci : http://www.mairie-saintpaul.re/campaigns/listing-des-associations/.
 Vous pouvez également faire une demande auprès de votre mairie.
+La derniere technique est la cartopartie.
 
 # Inviter
 L’alternative à la récolte est de faire en sorte que les structures ou les organisateurs d'évènement créées eux-même leur élément.
