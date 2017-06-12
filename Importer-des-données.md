@@ -2,7 +2,7 @@
 Le module d'importation de données permet de créer des dizaines organisations de manière automatisée. C'est un outil efficace si vous avez, par exemple, un listing d'associations que vous souhaitez référencer dans Communecter.
 
 # Introduction
-La première étape est d'organiser les données en votre possession (par exemple le listing des association de votre commune) pour qu'elles soient interprétable par le module d'import.
+La première étape est d'organiser les données en votre possession (par exemple le listing des associations de votre commune) pour qu'elles soient interprétables par le module d'import.
 
 # Convertisseur de données
 
