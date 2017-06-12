@@ -9,7 +9,7 @@ La première étape est d'organiser les données en votre possession (par exempl
 Le modules d'import permet la conversion de données en ontologie PH décrit ci-dessous :
  
 ## Onthologie PH
-```json
+```
 {
     "\_id" : ObjectId("STRING"),
     "name" : "STRING",
