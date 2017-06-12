@@ -1,9 +1,15 @@
+# Présentation
+Le module d'importation de données permet de créer des dizaines organisations de manière automatisée. C'est un outil efficace si vous avez, par exemple, un listing d'associations que vous souhaitez référencer dans Communecter.
+
+# Introduction
+La première étape est d'organiser les données en votre possession (par exemple le listing des association de votre commune) pour qu'elles soient interprétable par le module d'import.
+
 # Convertisseur de données
 
-Le modules d'import permet la convertion de données en onthologie PH décrit ci-dessous :
+Le modules d'import permet la conversion de données en ontologie PH décrit ci-dessous :
  
 ## Onthologie PH
-```
+```json
 {
     "\_id" : ObjectId("STRING"),
     "name" : "STRING",
@@ -112,9 +118,9 @@ Le modules d'import permet la convertion de données en onthologie PH décrit ci
 
 ## Etape 1 : Choix des données à convertir 
 
-Selections obligatoires:
+Sélections obligatoires:
 
-Elements disponibles : 
+Éléments disponibles : 
 * Organisation
 * Citoyens
 * Evenement 
@@ -124,10 +130,10 @@ Types de source disponibles :
 * URL
 * FILE
 
-Selection optionnelle : 
-* Le lien ( le mapping )
+Sélection optionnelle : 
+* Le lien (le mapping)
 
-Type de fichier disponible pour une url 
+Type de fichier disponible pour une URL 
 * JSON
 
 Types de fichier disponibles pour un fichier
@@ -140,7 +146,7 @@ Exemple :
 
 Pour un fichier JSON suivant, la donnée pertinente se trouve dans le tableau "features" : 
 
-```
+```json
 {
 	"type": "FeatureCollection",
 	"features": [{
@@ -161,42 +167,42 @@ Dans ce cas de figure, il faut donc mettre "features" dans le champ "Path to Ele
 
 ## Etape 2 : Création du mapping
 
-Dans cette étape, on va réaliser ce qu'on apelle un mapping. C'est à dire renseigné à quel champ de l'onthologie PH correspond tel ou tel champ des données du fichier source.
+Dans cette étape, on va réaliser ce qu'on appelle un mapping. C'est à dire renseigné à quel champ de l'onthologie PH correspond tel ou tel champ des données du fichier source.
 
-Dans la colonne de gauche : "Source", on peut selectionner toutes les branches du fichier source.
-Dans la colonne de droite : "Communecter", on peut selectionner le champ de l'onthologie PH auquel on veut associer la branche du fichier source de la colonne de gauche.  
+Dans la colonne de gauche : "Source", on peut sélectionner toutes les branches du fichier source.
+Dans la colonne de droite : "Communecter", on peut sélectionner le champ de l'onthologie PH auquel on veut associer la branche du fichier source de la colonne de gauche.  
 
 On ajoute une ligne simplement en cliquant sur la bouton "Ajouter" dans la troisième colonne.
-On supprime une ligne en cliquant sur la croix rouge qui apparait dans la troisième colonne lors d'un ajout de ligne.
+On supprime une ligne en cliquant sur la croix rouge qui apparaît dans la troisième colonne lors d'un ajout de ligne.
 
-Lors d'un nouveau mapping, on peut à tout moment sauvegarder le mapping actuel en cliquant sur le bouton "Save Mapping". ( Si lors de l'étape 1, on avait selectionné un mapping enregistré, les bouttons "Update Mapping" et "Delete Mapping" appraissent. Boutton qui permettent respectivement de modifier ou de supprimer un mapping existant ).
+Lors d'un nouveau mapping, on peut à tout moment sauvegarder le mapping actuel en cliquant sur le bouton "Save Mapping". ( Si lors de l'étape 1, on avait sélectionné un mapping enregistré, les boutons "Update Mapping" et "Delete Mapping" apparaissent. Bouton qui permettent respectivement de modifier ou de supprimer un mapping existant ).
 
-Remarque : si on clique sur le boutton étape précédente, le mapping reste enregistré jusqu'au nouveau rafraîchissement de la page.
+Remarque : si on clique sur le bouton étape précédente, le mapping reste enregistré jusqu'au nouveau rafraîchissement de la page.
 
 Avant de pouvoir passer à l'étape suivante, il est impératif de : 
 * faire au moins une assignation dans le mapping 
 * avoir renseigné la "key" dans le champ adéquat
 
-Champ du mapping obligatoire pour la convertion d'organisations : 
+Champ du mapping obligatoire pour la conversion d'organisations : 
 * name
 * type
 
-Champ du mapping obligatoire pour la convertion de citoyens : 
+Champ du mapping obligatoire pour la convention de citoyens : 
 * name 
 * username 
 * birthdate
 
-Champ du mapping obligatoire pour la convertion d'évènements : 
+Champ du mapping obligatoire pour la conversion d'évènements : 
 * name
 
-Champ du mapping obligatoire pour la convertion de projets : 
+Champ du mapping obligatoire pour la conversion de projets : 
 * name 
 
-La checkbox "Test" permet de tester la convertion et donc de visualiter les données qui sont bien converties ainsi que les données qui sont rejetée avec le message d'erreur qui décrit le pourquoi du rejet.
+La checkbox "Test" permet de tester la conversion et donc de visualiser les données qui sont bien converties ainsi que les données qui sont rejetée avec le message d'erreur qui décrit le pourquoi du rejet.
 
 ### Etape 3 : Sauvegarder des données converties et/ou des données rejetées
 
-Lors de la troisième étape, on peut enregistré au format JSON, les données du fichier source qui ont été converties avec succées au format PH. 
+Lors de la troisième étape, on peut enregistré au format JSON, les données du fichier source qui ont été converties avec succès au format PH. 
 
 On peut également enregistré les données qui ont été rejetés au format JSON.
 
@@ -237,10 +243,4 @@ Informations optionnelles :
          * Nom et Prénom du contact
          * Rôle du contact au sein de l'organisme
          * Téléphone du contact ( Si plusieurs numéros, mettre un seul numéro par colonne)
-         * Email du contact
-
-
-
-
-
-
+         * Émail du contact
