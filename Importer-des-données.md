@@ -4,6 +4,10 @@ Le module d'importation de données permet de créer des dizaines organisations 
 # Introduction
 La première étape est d'organiser les données en votre possession (par exemple le listing des associations de votre commune) pour qu'elles soient interprétables par le module d'import.
 
+# Format des adresses
+Pour une adresse en France, Communecter va vérifier l'existance de l'adresse dans l'ordre suivant: (DataGouv)[https://adresse.data.gouv.fr/], (Nominatim)[https://nominatim.openstreetmap.org/], puis (Googlemaps)[https://maps.google.fr].
+Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat via les 3 géocodeur, on refait une recherche avec seulement CP+Ville+Pays, si toujours pas de résultat l'import remonte une erreur.
+
 # Convertisseur de données
 
 Le modules d'import permet la conversion de données en ontologie PH décrit ci-dessous :
