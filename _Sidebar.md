@@ -4,6 +4,10 @@
 * [Outils de communication](https://github.com/pixelhumain/communecter/wiki/Outils-de-communication)
 * [Specs](https://github.com/pixelhumain/communecter/wiki/specs)
 
+### [Comment on fonctionne ?](https://github.com/pixelhumain/communecter/wiki/Organisation-interne)
+* [[Méthode basée sur l'action]]
+* [[Prise de décision]]
+
 ### [Contribuer au projet](https://github.com/pixelhumain/communecter/wiki/Contribuer-au-projet)
 * [Participer aux discussions](https://github.com/pixelhumain/communecter/wiki/Discussion)
 * [Importer des données](https://github.com/pixelhumain/communecter/wiki/Importer-des-donn%C3%A9es)
