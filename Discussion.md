@@ -4,10 +4,9 @@ Il existe plusieurs manières de discuter, et pour rester efficace, il convient 
 
 # Discussion courte et spontanée sur une nouvelle activité
 
-Pour ce genre de discussion il est mieux d'utiliser le [chat](https://chat.lescommuns.org/channel/communecter_accueil). Voici la [[Liste de tous les channels]]
+Pour ce genre de discussion il est mieux d'utiliser le [chat](https://chat.lescommuns.org/channel/communecter_accueil). Vous pouvez rechercher les différents channels au sein de ce dernier (ce seront tous ceux commençant par "co_") ou regarder ici : [[Liste de tous les channels]]
 
-
-Vous pouvez si vous le souhaitez en créer de nouveaux, s'il y a un besoin. Typiquement on est sur une action = un canal.
+Vous pouvez si vous le souhaitez en créer de nouveaux, la syntaxe à suivre est : co_"nomdevotregroupe".
 
 # Discussion longue
 
