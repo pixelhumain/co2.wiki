@@ -14,7 +14,7 @@ Voici la liste des données que nous souhaitons récolter et les questions que n
 * Peux-t-on manger **sur place** et/ou est-ce **à emporter** ?
 * Est-ce que vous **triez vos déchets** ?
 * Acceptez-vous les **contenants réutilisables** ?
-* Avez-vous un **compost** ?
+* Si un **compost** était disponible à proximité de votre restaurant, l'utiliseriez-vous ?
 * Proposez vous des **doggy bag** ?
 * Utilisez-vous des **sacs plastiques** ?
 * Que faites-vous du **surplus alimentaire** ?
