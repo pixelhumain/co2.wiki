@@ -5,6 +5,7 @@ Voici les pages disponibles qui apporteront chacune un contenu bien spécifique 
 - [[Action]]
 - [[Charte]]
 - [[Contenu]]
+- [[Prise de décision]]
 - [[Développement logiciel]]
 - [[Discussion]]
 - [[Outils]]
