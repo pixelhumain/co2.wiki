@@ -32,7 +32,8 @@ Il faut se placer dans le dossier : /modules/citizenToolKit/controllers et crée
 Ce dossier contiendra l'ensemble de la logique métier dont aura besoin votre nouveau module.
 
 Par exemple, la classe de base est le fichier "IndexAction.php" et contient par exemple :
-`<?php
+```
+<?php
 class IndexAction extends CAction
 {
     public function run( $type=null, $id= null, $isAdmin=null )
@@ -48,7 +49,8 @@ class IndexAction extends CAction
     }
     
     
-}`
+}
+```
 
 ## Création du controller dans le module CO2 
 
