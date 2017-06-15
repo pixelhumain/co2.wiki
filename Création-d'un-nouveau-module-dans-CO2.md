@@ -29,7 +29,7 @@ Important : ne pas oublier de mettre un "hash" correct type "#app.votremodule", 
 
 Il faut se placer dans le dossier : /modules/citizenToolKit/controllers et créer un nouveau dossier (avec pour nom le nom de votre module de préférence).
 
-Ce dossier contiendra l'enssemble de la logique métier dont aura besoin votre nouveau module.
+Ce dossier contiendra l'ensemble de la logique métier dont aura besoin votre nouveau module.
 
 ## Création du controller dans le module CO2 
 
