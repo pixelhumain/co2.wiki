@@ -59,22 +59,6 @@ Important : Ne surtout pas oublier le "extends CommunecterController" dans la d�
 
 L'array retourné par la fonction fonction actions() contient l'essemble des pages qui se trouvent dans votre controller créer à l'étape précédente (rapel : controller se situant dans /modules/citizenToolKit/controllers)
 
-# Création du lien vers la page de votre module 
-
-## Dans CommunecterController.php 
-
-Comme vous l'avez vu, votre nouveau controller hérite de la classe CommunecterController, il convient d'ajouter votre lien dans ce fichier : /modules/co2/components/CommunecterController.php.
-
-Il faut ajouter un nouvel array dans le public array "$pages" comme dans l'exemple suivant : 
-
-```
-"interoperability" => array(
-      "index"              => array('href' => 'ph/communecter/interoperability/index',  "public" => true),
-),
-```
-
-Ici "href" correspond au lien qui permettra d'accéder a votre module
-
 # Création de la vue 
 
 Maintenant que votre controller est créer ainsi que votre lien, il reste à créer la vue qui affichera votre module.
