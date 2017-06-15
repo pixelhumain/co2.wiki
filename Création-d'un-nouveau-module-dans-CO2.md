@@ -5,6 +5,7 @@ Voici un petit tutoriel permettant de créer un nouveau module dans CO2.
 Dans le fichier /modules/co2/config/CO2/params.json, il faut ajouter votre application en suivant l'exemple suivant : 
 
 Il convient bien évidemment de remplacer "#interoperability" par le nom de votre module, les titres ect ...
+Pour l'icône, choisir un nom parmi cette liste : http://fontawesome.io/icons/
 
 Important : ne pas oublier de mettre un "hash" correct type "#app.votremodule", c'est celà qui va pointer votre module vers la bonne page.
 
