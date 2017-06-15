@@ -13,6 +13,7 @@
 * [Importer des données](https://github.com/pixelhumain/communecter/wiki/Importer-des-donn%C3%A9es)
 * [Doc de l'API](https://github.com/pixelhumain/communecter/wiki/Doc-de-l'API)
 * [Interopérabilité](https://github.com/pixelhumain/communecter/wiki/Interoperabilité)
+* [Création d'un nouveau module dans CO2]()
 
 ### [Rédaction collaborative d'articles](https://github.com/pixelhumain/communecter/wiki/Comment-participez-vous-au-renouveau-d%C3%A9mocratique-%3F)
 * [Lettre d'info n°1](https://github.com/pixelhumain/communecter/wiki/Lettre-d'info-Communecter-n%C2%B01)
