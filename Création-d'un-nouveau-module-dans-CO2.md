@@ -33,7 +33,7 @@ Ce dossier contiendra l'ensemble de la logique métier dont aura besoin votre no
 
 ## Création du controller dans le module CO2 
 
-Il faut se placer dans le dossier : /modules/co2/controllers et créer une nouvelle page PHP avec pour nom "votremoduleController" et le remplir comme dans l'exemple suivant (exemple pour InteroperabilityController.php) : 
+Il faut se placer dans le dossier : /modules/co2/controllers et créer une nouvelle page PHP avec pour nom "VotremoduleController" et le remplir comme dans l'exemple suivant (exemple pour InteroperabilityController.php) : 
 
 ``` 
 <?php
