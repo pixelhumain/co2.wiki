@@ -58,7 +58,7 @@ class InteroperabilityController extends CommunecterController {
 
 Important : Ne surtout pas oublier le "extends CommunecterController" dans la déclaration de la classe.
 
-L'array retourné par la fonction fonction actions() contient l'essemble des pages qui se trouvent dans votre controller créer à l'étape précédente (rapel : controller se situant dans /modules/citizenToolKit/controllers)
+L'array retourné par la fonction fonction actions() contient l'essemble des pages qui se trouvent dans votre controller crées à l'étape précédente (rappel : controller se situant dans /modules/citizenToolKit/controllers)
 
 
 # Création du lien vers la page 
