@@ -2,7 +2,7 @@
 
 Il existe 3 types de modules :
 - les modules principaux, qui sont un projet [listés sur Github](https://github.com/pixelhumain/)) : pas traités dans ce tuto
-- les applications, qui sont des pages principales à part entière dans CO2, c'est à dire en principe une page qui va apparaître dans le menu principal au côté de "recherche, annonce, agenda, live".
+- les applications, qui sont des pages principales à part entière dans CO2, c'est à dire en principe des sous pages qui vont apparaître dans le menu principal au côté de "recherche, annonce, agenda, live".
 - les sous modules de CO2 qui sont généralement des sous pages appelées en ajax et s'insérant dans une section de la page principale
 
 
