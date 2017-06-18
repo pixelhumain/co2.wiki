@@ -87,7 +87,7 @@ Bravo ! Maintenant vous n'avez plus qu'à accéder à votre application grâce �
 
 
 
-# Créer un élément dans CO2
+# Créer un nouvel élément dans CO2
 
 ## Créer un nouveau controller dans le module CitizenToolKit
 
@@ -116,6 +116,24 @@ class IndexAction extends CAction
 ```
 
 Créer les autres classes de la même manière : "/modules/citizenToolKit/controllers/nomdelelement/AutreAction.php"
+
+
+## Créer un nouveau modèle dans le module CitizenToolKit
+
+Créer le fichier /modules/citizenToolKit/models/nomdelelement.php
+
+<?php 
+class Nomdelelement {
+
+  const COLLECTION = "nomdelelement";
+  const CONTROLLER = "nomdelelement";
+  const ICON = "fa-rss";
+  const COLOR = "#F9B21A";
+
+  public static function nomdelafonction() {
+  }
+
+}
 
 
 
