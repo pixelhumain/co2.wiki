@@ -81,8 +81,7 @@ L'array retourné par la fonction fonction actions() contient l'essemble des pag
 
 # Création du lien vers la page 
 
-Dans /modules/co2/components/CommunecterController.php, il faut ajouter votre lien dans l'array "app" : 
-(l'array app se situe environ à la ligne 460 du fichier)
+Dans /modules/co2/components/CommunecterController.php, il faut ajouter votre lien dans l'array "app" (chercher ```app" => array(```) : 
 
 ```
 "app" => array(
