@@ -181,6 +181,7 @@ Créer les autres classes de la même manière : "/modules/citizenToolKit/contro
 
 Créer le fichier /modules/citizenToolKit/models/nomdelelement.php
 
+```
 <?php 
 class Nomdelelement {
 
@@ -193,7 +194,7 @@ class Nomdelelement {
   }
 
 }
-
+```
 
 
 ## Créer un nouveau controller dans le module CO2 
