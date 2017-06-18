@@ -91,7 +91,7 @@ Dans /modules/co2/components/CommunecterController.php, il faut créer les liens
 ```
 
 
-## Créer l'URL qui affichera l'application sous forme de page
+## Activer l'application en créant l'URL qui l'affichera sous forme de page
 
 Dans le fichier /modules/co2/config/CO2/params.json, il faut ajouter votre application en suivant l'exemple suivant : 
 
@@ -135,6 +135,8 @@ Le renderPartial va afficher la vue (nomdelapplication.php) que l'on va réalise
 Elle est appelée par le contrôleur pour gérer l'affichage (code HTML, CSS, JS).
 
 Créer le fichier /modules/co2/views/app/nomdelapplication.php
+
+On peut inclure le code d'une autre vue en utilisant $this->renderPartial
 
 
 
