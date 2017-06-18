@@ -38,6 +38,7 @@ class NomdelapplicationAction extends CAction
 
 Créer le fichier /modules/citizenToolKit/models/Nomdelapplication.php
 
+``` 
 <?php 
 class Nomdelapplication {
 
@@ -50,7 +51,7 @@ class Nomdelapplication {
   }
 
 }
-
+``` 
 
 
 ## Ajouter une nouvelle fonction dans le fichier AppController.php du module CO2 
