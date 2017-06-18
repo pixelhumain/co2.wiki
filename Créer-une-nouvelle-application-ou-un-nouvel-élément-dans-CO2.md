@@ -65,9 +65,6 @@ Ouvrir le fichier /modules/co2/controllers/AppController.php et rajouter par exe
   }
 ```
 
-L'array retourné par la fonction fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées dans le module CitizenToolKit.
-
-
 
 ## Créer les liens vers les actions
 
@@ -221,7 +218,7 @@ class NomdelelementController extends CommunecterController {
 ?>
 ```
 
-L'array retourné par la fonction fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées dans le module CitizenToolKit.
+L'array retourné par la fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées dans le module CitizenToolKit.
 
 
 
