@@ -25,7 +25,7 @@ Dans /modules/co2/components/CommunecterController.php, il faut ajouter votre li
 Dans /modules/co2/components/CommunecterController.php, il faut créer les liens vers les actions (qui afficheront les pages) dans l'array $pages[$app] (après ```app" => array(``` ) :
 
 ```
-"nomdumodule" => array(
+"nomdelapplication" => array(
   "index"   => array("href" => "/ph/communecter/app/nomdelapplication", "public" => true),
   "autre"   => array("href" => "/ph/communecter/app/nomdelapplication", "public" => true)
 ),
@@ -39,7 +39,7 @@ Dans le fichier /modules/co2/config/CO2/params.json, il faut ajouter votre appli
 Il convient bien évidemment de remplacer "#nomdelapplication" par le nom de votre application, les titres ect ...
 Pour l'icône, choisir un nom parmi cette liste : http://fontawesome.io/icons/
 
-Important : ne pas oublier de mettre un "hash" correct type "#app.nomdelapplication", c'est celà qui va pointer votre module vers la bonne page.
+Important : ne pas oublier de mettre un "hash" correct type "#app.nomdelapplication", c'est celà que va pointer votre application vers la bonne page.
 
 ```
 "#nomdelapplication": {
@@ -50,7 +50,7 @@ Important : ne pas oublier de mettre un "hash" correct type "#app.nomdelapplicat
             "subdomainName" : "Nomdelapplication",
             "hash" : "#app.nomdelapplication",
             "icon" : "nomDeLIconeFontawesome", 
-            "mainTitle" : "Nom du module",
+            "mainTitle" : "Nom de l'application",
             "placeholderMainSearch" : "Rechercher dans ..."
         }, 
 ```
@@ -87,15 +87,15 @@ Bravo ! Maintenant vous n'avez plus qu'à accéder à votre application grâce �
 
 
 
-# Créer un sous module dans CO2 (qu'on appellera module pour simplifier)
+# Créer un élément dans CO2
 
-## Créer un nouveau controller dans le CitizenToolKit
+## Créer un nouveau controller dans le module CitizenToolKit
 
-Créer le dossier /modules/citizenToolKit/controllers/nomDuModule
+Créer le dossier /modules/citizenToolKit/controllers/nomdelelement
 Ce dossier contiendra l'ensemble de la logique métier.
 
 Créer les classes dont vous avez besoin.
-Par exemple, la classe de base est le fichier "/modules/citizenToolKit/controllers/nomDuModule/IndexAction.php" et contient par exemple :
+Par exemple, la classe de base est le fichier "/modules/citizenToolKit/controllers/nomdelelement/IndexAction.php" et contient par exemple :
 
 ```
 <?php
@@ -115,17 +115,17 @@ class IndexAction extends CAction
 }
 ```
 
-Créer les autres classes de la même manière : "/modules/citizenToolKit/controllers/nomDuModule/AutreAction.php"
+Créer les autres classes de la même manière : "/modules/citizenToolKit/controllers/nomdelelement/AutreAction.php"
 
 
 
 ## Créer un nouveau controller dans le module CO2 
 
-Créer le fichier /modules/co2/controllers/nomDuModule.php et le remplir comme dans l'exemple suivant (remplacer nomDuModule) : 
+Créer le fichier /modules/co2/controllers/nomdelelement.php et le remplir comme dans l'exemple suivant : 
 
 ``` 
 <?php
-class NomDuModuleController extends CommunecterController {
+class NomdelelementController extends CommunecterController {
   protected function beforeAction($action) {
       return parent::beforeAction($action);
   }
@@ -133,15 +133,15 @@ class NomDuModuleController extends CommunecterController {
   public function actions()
   {
     return array(
-      'index'           => 'citizenToolKit.controllers.nomDuModule.IndexAction',
-      'autre'       => 'citizenToolKit.controllers.nomDuModule.AutreAction'
+      'index'           => 'citizenToolKit.controllers.nomdelelement.IndexAction',
+      'autre'       => 'citizenToolKit.controllers.nomdelelement.AutreAction'
     );
   }
 }
 ?>
 ```
 
-L'array retourné par la fonction fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées du module CitizenToolKit.
+L'array retourné par la fonction fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées dans le module CitizenToolKit.
 
 
 
@@ -150,9 +150,9 @@ L'array retourné par la fonction fonction actions() contient l'essemble des pag
 Dans /modules/co2/components/CommunecterController.php, il faut créer les liens vers les actions (qui afficheront les sous pages) dans l'array $pages :
 
 ```
-"nomdumodule" => array(
-  "index"   => array("href" => "/ph/communecter/nomdumodule/index", "public" => true),
-  "autre"   => array("href" => "/ph/communecter/nomdumodule/autre", "public" => true)
+"nomdelelement" => array(
+  "index"   => array("href" => "/ph/communecter/nomdelelement/index", "public" => true),
+  "autre"   => array("href" => "/ph/communecter/nomdelelement/autre", "public" => true)
 ),
 ```
 
@@ -162,6 +162,6 @@ Dans /modules/co2/components/CommunecterController.php, il faut créer les liens
 
 Elle est appelée par le contrôleur pour gérer l'affichage (code HTML, CSS, JS).
 
-Créer le dossier /modules/co2/views/nomdumodule puis fichiers nommés en fonction du nom des actions :
-- /modules/co2/views/nomdumodule/index.php
-- /modules/co2/views/nomdumodule/autre.php
+Créer le dossier /modules/co2/views/nomdelelement puis fichiers nommés en fonction du nom des actions :
+- /modules/co2/views/nomdelelement/index.php
+- /modules/co2/views/nomdelelement/autre.php
