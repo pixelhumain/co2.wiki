@@ -1,9 +1,9 @@
 # Définition
 
 Il existe 3 types de "modules" dans le projet PixelHumain :
-- les modules principaux, qui sont des sous projets [listés sur Github](https://github.com/pixelhumain/)) : pas traités dans ce tuto
-- les applications, qui sont des pages principales à part entière dans CO2, c'est à dire en principe des sous pages qui vont apparaître dans le menu principal au côté de "recherche, annonce, agenda, live".
-- les éléments qui sont généralement des sous pages appelées en ajax et s'insérant dans une section de la page principale
+- les **modules** principaux, qui sont des sous projets [listés sur Github](https://github.com/pixelhumain/)) : pas traités dans ce tuto
+- les **applications**, qui sont des pages principales à part entière dans CO2, c'est à dire en principe des sous pages qui vont apparaître dans le menu principal au côté de "recherche, annonce, agenda, live".
+- les **éléments** qui sont généralement des sous pages appelées en ajax et s'insérant dans une section de la page principale
 
 
 # Créer une nouvelle application dans CO2
