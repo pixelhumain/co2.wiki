@@ -1,96 +1,9 @@
 # Définition
 
-Il existe 2 types de modules :
-- les modules indépendants, qui sont un projet à part entière ([listés sur Github](https://github.com/pixelhumain/))
-- les modules faisant partie de CO2 (en quelque sorte un sous module de CO2) qui sont généralement des sous pages de communecter appelées en ajax et s'insérant dans une section de la page principale
-
-CO2 permet aussi de créer une application, qui est une page principale à part entière, c'est à dire en principe une page qui va apparaître dans le menu principal au côté de "recherche, annonce, agenda, live".
-
-
-
-
-# Créer un module dans CO2
-
-
-
-## Créer un nouveau controller dans le CitizenToolKit
-
-Créer le dossier /modules/citizenToolKit/controllers/nomDuModule
-Ce dossier contiendra l'ensemble de la logique métier.
-
-Créer les classes dont vous avez besoin.
-Par exemple, la classe de base est le fichier "/modules/citizenToolKit/controllers/nomDuModule/IndexAction.php" et contient par exemple :
-
-```
-<?php
-class IndexAction extends CAction
-{
-    public function run( $type=null, $id= null, $isAdmin=null )
-    {
-      $paramOne = "test1";
-      $paramTwo = "test2";
-  $params = array("paramOne" => $paramOne,  
-      "paramTwo" => $paramTwo);
-  if(Yii::app()->request->isAjaxRequest)
-    echo $controller->renderPartial("index", $params,true);
-  else
-      $controller->render( "index" , $params );
-    }
-}
-```
-
-Créer les autres classes de la même manière : "/modules/citizenToolKit/controllers/nomDuModule/AutreAction.php"
-
-
-
-## Créer un nouveau controller dans le module CO2 
-
-Créer le fichier /modules/co2/controllers/nomDuModule.php et le remplir comme dans l'exemple suivant (remplacer nomDuModule) : 
-
-``` 
-<?php
-class NomDuModuleController extends CommunecterController {
-  protected function beforeAction($action) {
-      return parent::beforeAction($action);
-  }
-
-  public function actions()
-  {
-    return array(
-      'index'           => 'citizenToolKit.controllers.nomDuModule.IndexAction',
-      'autre'       => 'citizenToolKit.controllers.nomDuModule.AutreAction'
-    );
-  }
-}
-?>
-```
-
-L'array retourné par la fonction fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées du module CitizenToolKit.
-
-
-
-## Créer les liens vers les actions
-
-Dans /modules/co2/components/CommunecterController.php, il faut créer les liens vers les actions (qui afficheront les sous pages) dans l'array $pages :
-
-```
-"nomdumodule" => array(
-  "index"   => array("href" => "/ph/communecter/nomdumodule/index", "public" => true),
-  "autre"   => array("href" => "/ph/communecter/nomdumodule/autre", "public" => true)
-),
-```
-
-
-
-## Créer la vue 
-
-Elle est appelée par le contrôleur pour gérer l'affichage (code HTML, CSS, JS).
-
-Créer le dossier /modules/co2/views/nomdumodule puis fichiers nommés en fonction du nom des actions :
-- /modules/co2/views/nomdumodule/index.php
-- /modules/co2/views/nomdumodule/autre.php
-
-
+Il existe 3 types de modules :
+- les modules principaux, qui sont un projet [listés sur Github](https://github.com/pixelhumain/)) : pas traités dans ce tuto
+- les applications, qui sont des pages principales à part entière dans CO2, c'est à dire en principe une page qui va apparaître dans le menu principal au côté de "recherche, annonce, agenda, live".
+- les sous modules de CO2 qui sont généralement des sous pages appelées en ajax et s'insérant dans une section de la page principale
 
 
 # Créer une nouvelle application dans CO2
@@ -171,3 +84,84 @@ Créer le fichier /modules/co2/views/app/nomdelapplication.php
 Bravo ! Maintenant vous n'avez plus qu'à accéder à votre application grâce à l'url suivante : 
 
 ` http://127.0.0.1/ph/co2#nomdelapplication `
+
+
+
+# Créer un sous module dans CO2 (qu'on appellera module pour simplifier)
+
+## Créer un nouveau controller dans le CitizenToolKit
+
+Créer le dossier /modules/citizenToolKit/controllers/nomDuModule
+Ce dossier contiendra l'ensemble de la logique métier.
+
+Créer les classes dont vous avez besoin.
+Par exemple, la classe de base est le fichier "/modules/citizenToolKit/controllers/nomDuModule/IndexAction.php" et contient par exemple :
+
+```
+<?php
+class IndexAction extends CAction
+{
+    public function run( $type=null, $id= null, $isAdmin=null )
+    {
+      $paramOne = "test1";
+      $paramTwo = "test2";
+  $params = array("paramOne" => $paramOne,  
+      "paramTwo" => $paramTwo);
+  if(Yii::app()->request->isAjaxRequest)
+    echo $controller->renderPartial("index", $params,true);
+  else
+      $controller->render( "index" , $params );
+    }
+}
+```
+
+Créer les autres classes de la même manière : "/modules/citizenToolKit/controllers/nomDuModule/AutreAction.php"
+
+
+
+## Créer un nouveau controller dans le module CO2 
+
+Créer le fichier /modules/co2/controllers/nomDuModule.php et le remplir comme dans l'exemple suivant (remplacer nomDuModule) : 
+
+``` 
+<?php
+class NomDuModuleController extends CommunecterController {
+  protected function beforeAction($action) {
+      return parent::beforeAction($action);
+  }
+
+  public function actions()
+  {
+    return array(
+      'index'           => 'citizenToolKit.controllers.nomDuModule.IndexAction',
+      'autre'       => 'citizenToolKit.controllers.nomDuModule.AutreAction'
+    );
+  }
+}
+?>
+```
+
+L'array retourné par la fonction fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées du module CitizenToolKit.
+
+
+
+## Créer les liens vers les actions
+
+Dans /modules/co2/components/CommunecterController.php, il faut créer les liens vers les actions (qui afficheront les sous pages) dans l'array $pages :
+
+```
+"nomdumodule" => array(
+  "index"   => array("href" => "/ph/communecter/nomdumodule/index", "public" => true),
+  "autre"   => array("href" => "/ph/communecter/nomdumodule/autre", "public" => true)
+),
+```
+
+
+
+## Créer la vue 
+
+Elle est appelée par le contrôleur pour gérer l'affichage (code HTML, CSS, JS).
+
+Créer le dossier /modules/co2/views/nomdumodule puis fichiers nommés en fonction du nom des actions :
+- /modules/co2/views/nomdumodule/index.php
+- /modules/co2/views/nomdumodule/autre.php
