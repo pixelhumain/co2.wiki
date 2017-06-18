@@ -13,11 +13,11 @@ Il existe 3 types de "modules" dans le projet PixelHumain :
 
 ## Créer un nouveau controller dans le module CitizenToolKit
 
-Créer le dossier /modules/citizenToolKit/controllers/app/nomdelapplicationAction.php" et contient par exemple :
+Créer le fichier /modules/citizenToolKit/controllers/app/NomdelapplicationAction.php" qui contient par exemple :
 
 ```
 <?php
-class nomdelapplicationAction extends CAction
+class NomdelapplicationAction extends CAction
 {
     public function run( $type=null, $id= null, $isAdmin=null )
     {
@@ -36,10 +36,10 @@ class nomdelapplicationAction extends CAction
 
 ## Créer un nouveau modèle dans le module CitizenToolKit (si besoin)
 
-Créer le fichier /modules/citizenToolKit/models/nomdelapplication.php
+Créer le fichier /modules/citizenToolKit/models/Nomdelapplication.php
 
 <?php 
-class nomdelapplication {
+class Nomdelapplication {
 
   const COLLECTION = "nomdelelement";
   const CONTROLLER = "nomdelelement";
@@ -53,7 +53,7 @@ class nomdelapplication {
 
 
 
-## Créer un nouveau controller dans le module CO2 
+## Ajouter une nouvelle fonction dans le fichier AppController.php du module CO2 
 
 Ouvrir le fichier /modules/co2/controllers/AppController.php et rajouter par exemple : 
 
