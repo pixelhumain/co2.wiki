@@ -6,7 +6,66 @@ Il existe 3 types de "modules" dans le projet PixelHumain :
 - les **éléments** qui sont généralement des sous pages appelées en ajax et s'insérant dans une section de la page principale
 
 
+
+
 # Créer une nouvelle application dans CO2
+
+
+## Créer un nouveau controller dans le module CitizenToolKit
+
+Créer le dossier /modules/citizenToolKit/controllers/app/nomdelapplicationAction.php" et contient par exemple :
+
+```
+<?php
+class nomdelapplicationAction extends CAction
+{
+    public function run( $type=null, $id= null, $isAdmin=null )
+    {
+      $paramOne = "test1";
+      $paramTwo = "test2";
+  $params = array("paramOne" => $paramOne,  
+      "paramTwo" => $paramTwo);
+  if(Yii::app()->request->isAjaxRequest)
+    echo $controller->renderPartial("index", $params,true);
+  else
+      $controller->render( "index" , $params );
+    }
+}
+```
+
+
+## Créer un nouveau modèle dans le module CitizenToolKit (si besoin)
+
+Créer le fichier /modules/citizenToolKit/models/nomdelapplication.php
+
+<?php 
+class nomdelapplication {
+
+  const COLLECTION = "nomdelelement";
+  const CONTROLLER = "nomdelelement";
+  const ICON = "fa-rss";
+  const COLOR = "#F9B21A";
+
+  public static function nomdelafonction() {
+  }
+
+}
+
+
+
+## Créer un nouveau controller dans le module CO2 
+
+Ouvrir le fichier /modules/co2/controllers/AppController.php et rajouter par exemple : 
+
+``` 
+  public function actionNomdelapplication(){
+    CO2Stat::incNbLoad("co2-nomdelapplication");
+    echo $this->renderPartial("nomdelapplication", array(), true);
+  }
+```
+
+L'array retourné par la fonction fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées dans le module CitizenToolKit.
+
 
 
 ## Créer les liens vers les actions
@@ -139,7 +198,7 @@ class Nomdelelement {
 
 ## Créer un nouveau controller dans le module CO2 
 
-Créer le fichier /modules/co2/controllers/nomdelelement.php et le remplir comme dans l'exemple suivant : 
+Créer le fichier /modules/co2/controllers/NomdelelementController.php et le remplir comme dans l'exemple suivant : 
 
 ``` 
 <?php
