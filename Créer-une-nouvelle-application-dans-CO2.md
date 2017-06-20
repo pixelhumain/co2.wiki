@@ -83,7 +83,8 @@ Voici la marche à suivre pour ajouter et gérer un nouvel élément :
 
 ## 1- Créer un nouveau controller dans le module CitizenToolKit
 
-Créer le dossier /modules/citizenToolKit/controllers/nomdelelement
+Créer le dossier /modules/citizenToolKit/controllers/nomdelelement 
+
 Ce dossier contiendra l'ensemble de la logique métier.
 
 A l'intérieur de ce dossier, créer les actions dont vous avez besoin.
