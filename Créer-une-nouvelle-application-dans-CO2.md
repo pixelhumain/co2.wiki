@@ -107,7 +107,7 @@ class IndexAction extends CAction
 }
 ```
 
-Créer les autres classes de la même manière : 
+Créer les autres actions de la même manière : 
 "/modules/citizenToolKit/controllers/nomdelelement/searchAction.php"
 "/modules/citizenToolKit/controllers/nomdelelement/saveAction.php"
 etc
