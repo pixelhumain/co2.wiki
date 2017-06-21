@@ -1,3 +1,5 @@
+Voici le lien du google doc pour pouvoir contribuer plus facilement à ce document : https://docs.google.com/document/d/1OtnSuMg4xxzadAW_gJ162ahB5UpBfSWAumksUrwjzlg/edit?usp=sharing
+
 *Le but principal de ce document est d'avoir une réflexion collective sur cette nouvelle fonctionnalité*
 
 # Intro
