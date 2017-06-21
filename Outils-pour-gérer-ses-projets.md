@@ -4,7 +4,7 @@
 
 ## But du document
 
-Je voulais mettre par écrit ma vision d'une telle fonctionnalité au sein de communecter. Je vais essayer d'être le plus précis possible. Je vais décrire ici ce qui pour moi serait **le top du top** pour engager une discussion avec vous et partir ensuite sur des bases solides pour l'implémentation de cette fonctionnalité.
+Je voulais mettre par écrit ma vision d'une telle fonctionnalité au sein de communecter. Je pense que ma vision n'est pas la même que la votre, mais je vais tout de même l'exposer ici. Je vais essayer d'être le plus précis possible. Je vais décrire ici ce qui pour moi serait **le top du top** pour engager une discussion avec vous et partir ensuite sur des bases solides pour l'implémentation de cette fonctionnalité.
 
 Ce document sert avant tout à lister ce qu'on aimerait dans le meilleur des cas. Ce n'est pas le document pour dire **comment** on va le faire, mais **qu'est-ce** qu'on veut.
 
