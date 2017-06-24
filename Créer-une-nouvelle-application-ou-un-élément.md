@@ -87,7 +87,7 @@ Créer le dossier /modules/citizenToolKit/controllers/nomdelelement
 
 Ce dossier contiendra l'ensemble de la logique métier.
 
-A l'intérieur de ce dossier, créer les actions dont vous avez besoin.
+A l'intérieur de ce dossier, créer les actions dont vous avez besoin. IndexAction est l'action par défaut.
 Pour créer une action, créer un fichier comme "/modules/citizenToolKit/controllers/nomdelelement/IndexAction.php" qui contiendra par exemple :
 
 ```
@@ -140,6 +140,7 @@ class Nomdelelement {
 
 ## 3- Créer un nouveau controller dans le module CO2 
 
+C'est lui qui sera appelé en premier et qui redigirera vers le controller du module CitizenToolKit.
 Créer le fichier /modules/co2/controllers/NomdelelementController.php et le remplir comme dans l'exemple suivant : 
 
 ``` 
@@ -167,23 +168,6 @@ class NomdelelementController extends CommunecterController {
     );
   }
 }
-
-
-<?php
-class NomdelelementController extends CommunecterController {
-  protected function beforeAction($action) {
-      return parent::beforeAction($action);
-  }
-
-  public function actions()
-  {
-    return array(
-      'index'       => 'citizenToolKit.controllers.nomdelelement.IndexAction',
-      'autre'       => 'citizenToolKit.controllers.nomdelelement.AutreAction'
-    );
-  }
-}
-?>
 ```
 
 L'array retourné par la fonction actions() contient l'essemble des pages qui seront traitées par les classes précédemment créées dans le module CitizenToolKit.
