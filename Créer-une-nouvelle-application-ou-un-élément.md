@@ -105,6 +105,12 @@ class IndexAction extends CAction
         $controller->render( "index" , $params );
     }
 }
+class AutreAction extends CAction
+{
+    public function run()
+    {
+    }
+}
 ```
 
 Créer les autres actions de la même manière : 
@@ -146,7 +152,7 @@ class NomdelelementController extends CommunecterController {
   public function actions()
   {
     return array(
-      'index'           => 'citizenToolKit.controllers.nomdelelement.IndexAction',
+      'index'       => 'citizenToolKit.controllers.nomdelelement.IndexAction',
       'autre'       => 'citizenToolKit.controllers.nomdelelement.AutreAction'
     );
   }
