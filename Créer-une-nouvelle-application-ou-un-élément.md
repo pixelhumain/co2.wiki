@@ -79,7 +79,7 @@ Bravo ! Maintenant vous n'avez plus qu'à accéder à votre application grâce �
 Communecter permet déjà de gérer plusieurs éléments : citoyens, organisations, projets, événement, news, point d'intérets, annonces, etc...)
 
 Voici la marche à suivre pour ajouter et gérer un nouvel élément : 
-(si vous créez une nouvelle applications, vous aurez probablement besoin de gérer un (ou plusieurs) nouveau(x) type(s) d'élément(s))
+(si vous créez une nouvelle application, vous aurez probablement besoin de gérer un (ou plusieurs) nouveau(x) type(s) d'élément(s))
 
 ## 1- Créer un nouveau controller dans le module CitizenToolKit
 
