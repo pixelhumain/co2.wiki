@@ -118,7 +118,7 @@ Créer les autres actions de la même manière :
 "/modules/citizenToolKit/controllers/nomdelelement/saveAction.php"
 etc
 
-## 2- Créer un nouveau modèle dans le module CitizenToolKit
+## 2- Créer un nouveau modèle dans le module CitizenToolKit (si besoin)
 
 Créer le fichier /modules/citizenToolKit/models/nomdelelement.php
 
