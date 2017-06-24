@@ -144,6 +144,32 @@ Créer le fichier /modules/co2/controllers/NomdelelementController.php et le rem
 
 ``` 
 <?php
+/**
+ * NomdelelementController.php
+ * 
+ * description
+ *
+ * @author: Prénom Nom <email@email.ext>
+ * Date: dd/mm/yyyy
+ */
+
+class NomdelelementController extends CommunecterController {
+  protected function beforeAction($action) {
+      parent::initPage();
+      return parent::beforeAction($action);
+  }
+
+  public function actions()
+  {
+    return array(
+      'index'       => 'citizenToolKit.controllers.nomdelelement.IndexAction',
+      'autre'       => 'citizenToolKit.controllers.nomdelelement.AutreAction'
+    );
+  }
+}
+
+
+<?php
 class NomdelelementController extends CommunecterController {
   protected function beforeAction($action) {
       return parent::beforeAction($action);
