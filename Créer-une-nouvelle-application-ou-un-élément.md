@@ -96,9 +96,11 @@ class IndexAction extends CAction
 {
     public function run( $type=null, $id= null )
     {
-      $paramOne = "test1";
-      $paramTwo = "test2";
-      $params = array("paramOne" => $paramOne, "paramTwo" => $paramTwo);
+      $controller=$this->getController();
+      $params = array();
+      $params["itemId"] = $id;
+      $params['itemType'] = $type;
+
       if(Yii::app()->request->isAjaxRequest)
         echo $controller->renderPartial("index", $params,true);
       else
@@ -112,6 +114,7 @@ class AutreAction extends CAction
 {
     public function run()
     {
+      ...
     }
 }
 ```
