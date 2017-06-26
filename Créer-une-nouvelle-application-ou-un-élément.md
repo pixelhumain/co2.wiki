@@ -200,4 +200,4 @@ Créer le dossier /modules/co2/views/nomdelelement puis fichiers nommés en fonc
 
 ## 6- Accéder à l'élément
 
-` http://127.0.0.1/ph/co2/nomdelelement/index ` ou ` http://127.0.0.1/ph/co2/nomdelelement/autre `
+` http://127.0.0.1/co2/nomdelelement/index ` ou ` http://127.0.0.1/co2/nomdelelement/autre `
