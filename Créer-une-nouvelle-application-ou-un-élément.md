@@ -105,6 +105,9 @@ class IndexAction extends CAction
         $controller->render( "index" , $params );
     }
 }
+```
+Et le fichier "/modules/citizenToolKit/controllers/nomdelelement/AutreAction.php"
+```
 class AutreAction extends CAction
 {
     public function run()
@@ -194,3 +197,7 @@ Elle est appelée par le contrôleur pour gérer l'affichage (code HTML, CSS, JS
 Créer le dossier /modules/co2/views/nomdelelement puis fichiers nommés en fonction du nom des actions :
 - /modules/co2/views/nomdelelement/index.php
 - /modules/co2/views/nomdelelement/autre.php
+
+## 6- Accéder à l'élément
+
+` http://127.0.0.1/ph/co2/nomdelelement/index ` ou ` http://127.0.0.1/ph/co2/nomdelelement/autre `
