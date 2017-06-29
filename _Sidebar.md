@@ -1,8 +1,8 @@
-### [Accueil](https://github.com/pixelhumain/communecter/wiki)
-* [Présentation simplifiée](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e)
-* [Documentation utilisateur](https://github.com/pixelhumain/communecter/wiki/Documentation-Utilisateur)
-* [Outils de communication](https://github.com/pixelhumain/communecter/wiki/Outils-de-communication)
-* [Specs](https://github.com/pixelhumain/communecter/wiki/specs)
+### [Accueil](https://github.com/pixelhumain/co2/wiki)
+* [[Présentation simplifiée]]
+* [[Documentation utilisateur]]
+* [[Outils de communication]]
+* [[Specs]]
 
 ### [Comment on fonctionne ?](https://github.com/pixelhumain/communecter/wiki/Organisation-interne)
 * [[Méthode basée sur l'action]]
