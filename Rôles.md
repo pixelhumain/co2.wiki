@@ -13,43 +13,8 @@ Dans communecter on fonctionne par rôle, chaque action que l'on va effectuer co
 * [[Messager]] : Leur but est de faire de la communication autour de communecter sur les réseaux sociaux.
 * [[Scribouilleur]] : Leur but est de référencer les organisations, projets et événements sur leur territoire.
 
-Voici le nom des 
+# Créer un rôle
 
-# Développeurs
-* Tibor (La Réunion)
-* Tango (Nouvelle Calédonie)
-* Raphael (La Réunion)
-* Clément (USA)
+## Modèle pour une page wiki
 
-# Documentation
-* Tom (La Réunion)
-* Julien (Lille)
-
-# Représentation
-* Julien (Lille)
-
-# Marque Blanche
-
-Adaptation de Communecter pour un usage spécifique 
-
-https://chat.lescommuns.org/channel/marqueblanche
-
-* Simon (Lille)
-* Christian (Lille)
-* Virgile (Paris)
-
-# Ambassadeurs
-
-Animation de communautés sur le territoire
-
-https://chat.lescommuns.org/channel/co_ambassadeurs
-
-* Rémi (Lille)
-* Florent (Lille)
-
-# Halo
-
-Contributions ponctuelles de tous types
-https://chat.lescommuns.org/channel/communecter_accueil
-
-* Amaury Van Espen (Lille)
+[[Modèle:rôle]]
