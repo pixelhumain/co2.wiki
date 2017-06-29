@@ -1,6 +1,19 @@
-Tentative de description des rôles effectivement tenus dans le projet
+# Pourquoi utiliser des rôles ?
 
-Le principe est d'identifier des rôles correspondant à des actions réelles plus qu'à des intentions. Les personnes qui n'ont plus la disponibilité pour faire ce type d'action n'ont pas vocation à rester
+Dans communecter on fonctionne par rôle, chaque action que l'on va effectuer correspond à un rôle bien précis. Le but est de catégoriser les actions pour savoir dans quel espace du wiki vous pouvez [documenter votre action](https://github.com/pixelhumain/co2/wiki/Documenter-son-action et ainsi améliorer l'expérience de toutes les personnes ayant le même rôle que vous.
+
+# Liste des rôles
+
+* [[Ambassadeur]]
+* [[Architecte]]
+* [[Créateur de liens]]
+* [[Développeur]]
+* [[Glaneur]]
+* [[Inventeur]]
+* [[Messager]]
+* [[Scribouilleur]]
+
+Voici le nom des 
 
 # Développeurs
 * Tibor (La Réunion)
