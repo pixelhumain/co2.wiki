@@ -4,12 +4,12 @@
 * [[Outils de communication]]
 * [[Specs]]
 
-### [Comment on fonctionne ?](https://github.com/pixelhumain/co2/wiki/Organisation-interne)
+### [[Comment on fonctionne ?]]
 * [[Méthode basée sur l'action]]
 * [[Prise de décision]]
 
 ### [[Contribuer au projet]]
-* [[Participer aux discussions]]
+* [[Discussions]]
 * [[Importer des données]]
 * [[Doc de l'API]]
 * [[Interopérabilité]]
