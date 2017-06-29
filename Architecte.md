@@ -1,3 +1,5 @@
+*Page parente : [[Rôles]]*
+
 Leur but est de faire en sorte que la structure du commun répond à son objectif. En clair, c'est eux qui gère toute la organisation interne du commun et font en sorte que tout se passe bien. Si un problème surgit au niveau de l'organisation général, c'est eux qui gèrent le problème.
 
 # Liste des architectes
