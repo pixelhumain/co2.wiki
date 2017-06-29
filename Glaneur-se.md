@@ -1,4 +1,4 @@
-Page parente : [[Rôles]]
+*Page parente : [[Rôles]]*
 
 Leur but est de trouver de l'argent pour pouvoir payer les communecteur/ices. En clair, ils font un travail de prospection auprès des entités possédant de l'argent pour soutenir la plateforme dans son évolution. Cela peut être des particuliers, des collectivités locales, des services publiques, des fondations, des associations, des entreprises, ... La [[Rétribution du glaneur]] se fait en fonction de sa contribution, basé sur un pourcentage.
 
