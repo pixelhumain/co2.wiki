@@ -9,7 +9,7 @@
 * [[Prise de décision]]
 
 ### [[Contribuer au projet]]
-* [[Discussions]]
+* [[Discussion]]
 * [[Importer des données]]
 * [[Doc de l'API]]
 * [[Interopérabilité]]
