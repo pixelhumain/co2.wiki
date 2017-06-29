@@ -25,6 +25,7 @@ Quand on fait ça, ça veut dire qu'on est un architecte :
 
 # Liste des channels en rapport au rôle
 
-* [#co_contribution](https://chat.lescommuns.org/channel/co_contribution) : Channel des contributeur/ices à Communecter (Communecteurices).
-* [#co_gouvernance](https://chat.lescommuns.org/channel/co_gouvernance) : Channel où l'on discute de la gouvernance au sein du commun.
-* [#co_holoptisme](https://chat.lescommuns.org/channel/co_holoptisme) : Channel où l'on discute de comment améliorer le fait de savoir tout ce qui se passe dans le commun.
+[#co_contribution](https://chat.lescommuns.org/channel/co_contribution) : Channel des contributeur/ices à Communecter (Communecteurices).
+[#co_doc_wiki](https://chat.lescommuns.org/channel/co_doc_wiki) : Channel en rapport avec la documentation du wiki
+[#co_gouvernance](https://chat.lescommuns.org/channel/co_gouvernance) : Channel où l'on discute de la gouvernance au sein du commun.
+[#co_holoptisme](https://chat.lescommuns.org/channel/co_holoptisme) : Channel où l'on discute de comment améliorer le fait de savoir tout ce qui se passe dans le commun.
