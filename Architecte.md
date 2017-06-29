@@ -2,7 +2,7 @@ Leur but est de faire en sorte que la structure du commun répond à son objecti
 
 # Liste des architectes
 
-* Hésitez pas à vous ajouter*
+*Hésitez pas à vous ajouter*
 
 * Draft (World)
 
