@@ -1,6 +1,6 @@
 # Pourquoi utiliser des rôles ?
 
-Dans communecter on fonctionne par rôle, chaque action que l'on va effectuer correspond à un rôle bien précis. Le but est de catégoriser les actions pour savoir dans quel espace du wiki vous pouvez [documenter votre action](https://github.com/pixelhumain/co2/wiki/Documenter-son-action et ainsi améliorer l'expérience de toutes les personnes ayant le même rôle que vous.
+Dans communecter on fonctionne par rôle, chaque action que l'on va effectuer correspond à un rôle bien précis. Le but est de catégoriser les actions pour savoir dans quel espace du wiki vous pouvez [documenter votre action](https://github.com/pixelhumain/co2/wiki/Documenter-son-action) et ainsi améliorer l'expérience de toutes les personnes ayant le même rôle que vous.
 
 # Liste des rôles
 
