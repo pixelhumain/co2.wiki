@@ -1,4 +1,4 @@
-"WHY et WHAT du rôle"
+"WHY et WHAT du rôle : expliquer le plus brièvement possible pourquoi ce rôle est important et qu'elle est son objectif principal"
 
 # Liste des "rôles"
 
