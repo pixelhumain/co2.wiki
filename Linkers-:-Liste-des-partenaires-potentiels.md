@@ -14,6 +14,9 @@ Communecter veut ajouter une nouvelle fonctionnalité : pouvoir gérer son proje
 
 * [Taiga](https://taiga.io/) : Project management platform. Très bon site, on comprend tout de suite à quoi on a à faire.
 * [MyCollab](https://community.mycollab.com/) : Outil de relation entre clients et gestionnaires de projets.
+* OwnCloud
+* ExoPlatform
+* Only Office
 
 ## Liste des applis retenues
 
