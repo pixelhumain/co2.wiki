@@ -26,7 +26,7 @@ Si vous faites ce genre de choses, c'est que vous êtes un-e NomRôle :
 
 ### HOW
 
-### Ressources utilisés
+### Ressources utilisées
 
 ### Ressources créées ou à créer
 
