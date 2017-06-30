@@ -2,11 +2,11 @@
 
 Le but des créateurs de liens et de trouver de nouveaux pixels humain désireux de s'investir dans cette grande aventure avec nous !
 
-* [Liste des Créateurs de lien](https://github.com/pixelhumain/co2/wiki/créateur de lien#liste-des-créateurs de lien)
-* [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/créateur de lien#missions-spécifiques)
+* [Liste des Créateurs de lien](https://github.com/pixelhumain/co2/wiki/créateur-de-lien#liste-des-créateur-de-lien)
+* [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/créateur-de-lien#missions-spécifiques)
 * * [NomMission](https://github.com/pixelhumain/co2/wiki/NomRôle#NomMission)
 * * [NomMission](https://github.com/pixelhumain/co2/wiki/NomRôle#NomMission)
-* [Liste des channels](https://github.com/pixelhumain/co2/wiki/créateur de lien#liste-des-channels-utiles)
+* [Liste des channels](https://github.com/pixelhumain/co2/wiki/créateur-de-lien#liste-des-channels-utiles)
 
 # Liste des NomRôles
 *N'hésitez pas à vous ajouter*
