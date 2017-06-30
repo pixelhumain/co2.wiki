@@ -6,12 +6,12 @@ Communecter veut ajouter une nouvelle fonctionnalité : pouvoir gérer son proje
 
 ## Ressources utilisées
 
-* [Site web qui liste 10 applis open source intéressantes pour gérer un projet](https://opensource.com/business/14/12/top-10-open-source-projects-2014)
+* [Top 10 applis open source de 2014](https://opensource.com/business/14/12/top-10-open-source-projects-2014)
+* [Top 10 applis open source de 2016](https://opensource.com/article/16/12/yearbook-top-10-open-source-projects)
 * [Tableur google qui recense toutes les plateformes de gestions de projet](https://docs.google.com/spreadsheets/d/1776kzMsW6Yk1BTo8O7WG8jlaqnaGu0R3P4Z7fP4u0qY/edit?usp=sharing)
 
 ## Liste des plateformes
 
-* [Docker](https://www.docker.com/) : Application container platform. Le site est pas terrible, mais [l'article wikipédia](https://fr.wikipedia.org/wiki/Docker_(logiciel)) est un peu mieux
 * [Taiga](https://taiga.io/) : Project management platform. Très bon site, on comprend tout de suite à quoi on a à faire.
 * [MyCollab](https://community.mycollab.com/) : Outil de relation entre clients et gestionnaires de projets.
 
