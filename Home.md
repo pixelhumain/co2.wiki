@@ -11,7 +11,7 @@ Nos valeurs sont : le **partage**, l'**équité**, la **tolérance** et la **bie
 * [[Comment contribuer ?]]
 * [[Comment on fonctionne ?]]
 
-**[Suivez le guide !]**(https://github.com/pixelhumain/co2/wiki/Accueil)
+**[Suivez le guide !](https://github.com/pixelhumain/co2/wiki/Accueil)**
 
 # Welcome !
 
