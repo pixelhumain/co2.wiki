@@ -2,14 +2,36 @@
 
 Bien le bonjour à vous visiteur,
 
-Vous êtes sur le wiki de communecter. Communecter est une plateforme web qui permet de **construire tou-te-s ensemble le futur de nos territoires**. Vous pouvez voir **[une vidéo l'introduisant](https://vimeo.com/133636468)**. La plateforme se considère comme un **[commun](https://fr.wikipedia.org/wiki/Communs)** et est géré comme tel ce qui permet à n'importe qui de pouvoir **contribuer** très facilement. De plus la plateforme est aussi considérée comme un bien commun, ce qui veut dire qu'elle **appartient à tou-te-s**.
+Vous êtes sur le wiki de communecter. Communecter est une plateforme interactive qui a pour objectif la consolidation de nos forces communes, afin que l'on s'inspire, que l'on s'encourage, que l'on agisse ensemble pour le bien-être de notre cité. Vous pouvez voir **[une vidéo l'introduisant](https://vimeo.com/133636468)**.
 
-Nos valeurs sont : le **partage**, l'**équité**, la **tolérance** et la **bienveillance**. Nous apprenons par l'**erreur** et l'**expérimentation**. Aussi, nous essayons au maximum de **désamorcer** les relations basées sur une ou plusieurs **dominations**. C'est pourquoi nous avons basé notre façon de travailler en groupe sur la méthode SKA. Venez découvrir cette [[Méthode basée sur l'action]] . Vous pourrez aussi découvrir : 
+La plateforme se considère comme un **[commun](https://fr.wikipedia.org/wiki/Communs)** et est géré comme tel ce qui permet à n'importe qui de pouvoir **contribuer** très facilement. De plus la plateforme est aussi considérée comme un bien commun, ce qui veut dire qu'elle **appartient à tou-te-s**.
 
-* [[Qui y a-t-il de spécial à propos de Communecter ?]]
-* [[Comment utiliser Communecter ?]]
-* [[Comment contribuer ?]]
-* [[Comment on fonctionne ?]]
+[[Nos valeurs]] sont : le **partage**, l'**équité**, la **tolérance** et la **bienveillance**. Nous apprenons par l'**erreur** et l'**expérimentation**. Aussi, nous essayons au maximum de **désamorcer** les relations basées sur une ou plusieurs **dominations**. C'est pourquoi nous avons basé notre façon de travailler en groupe sur la méthode SKA. Venez découvrir cette [[Méthode basée sur l'action]] .
+
+# Plan du wiki
+
+## [[A propos du commun]]
+
+* [[Qui y a-t-il de spécial à propos de Communecter ?]] : Tout ce qu'il faut savoir sur pourquoi utiliser/contribuer à la plateforme communecter plutôt que d'autre avec des objectifs similaires.
+* [[Nos Valeurs]] : Droit à l'erreur, partage, équité, tolérance, bienveillance, sans rapport de domination, d'accord. Mais pourquoi ?
+* [[Structure général du commun]] : Une vue d'ensemble de l'écosystème de communecter et de ses pixels actifs ça vous tente ?
+
+## [[Comment utiliser Communecter ?]]
+
+* [[Tutos écrits]]
+* [[Tutos vidéo]]
+
+## [[Comment contribuer ?]]
+
+* [[Guide pour pixel actif débutant]] : Guide capable de vous expliquer où et comment vous pouvez contribuer en moins de 15 min. A lire si vous venez d'arriver par chez nous.
+* [[Comment contribuer ?]] : Page agrégeant toutes les infos sur "comment contribuer au sein du commun".
+* [[Rôles]] : Liste des rôles des pixels actifs.
+
+## [[Comment on fonctionne ?]]
+
+* [[Méthode basée sur l'action]]
+* [[Comment prendre des décisions]]
+
 
 # Welcome !
 
