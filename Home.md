@@ -12,39 +12,22 @@ La plateforme se considère comme un **[commun](https://fr.wikipedia.org/wiki/Co
 
 ## [[A propos du commun]]
 
-* [[Qui y a-t-il de spécial à propos de Communecter ?]] : Tout ce qu'il faut savoir sur pourquoi utiliser/contribuer à la plateforme communecter plutôt que d'autre avec des objectifs similaires.
+* [[Qu'y a-t-il de spécial à propos de Communecter ?]] : Communecter a ce "je ne sais quoi", unique en son genre elle se veut être une plateforme éthique et performante à la fois !
 * [[Nos Valeurs]] : Droit à l'erreur, partage, équité, tolérance, bienveillance, sans rapport de domination, d'accord. Mais pourquoi ?
-* [[Structure général du commun]] : Une vue d'ensemble de l'écosystème de communecter et de ses pixels actifs ça vous tente ?
+* [[Communecter : un commun ?]] : Qu'est ce qu'un commun ? Pourquoi est-ce une manière innovante de gérer une plateforme interactive ? 
 
 ## [[Comment utiliser Communecter ?]]
 
-* [[Tutos écrits]]
-* [[Tutos vidéo]]
+* [[Guide de l'utilisateur débutant]] : Entrez dans un monde de communexion avec les pixels de votre cité... Prenez 20 minutes de votre temps pour comprendre cette nouvelle plateforme qui fait de votre quartier votre sens de gravité !
+* [[FAQ]] : Foire Aux Questions
 
 ## [[Comment contribuer ?]]
 
 * [[Guide pour pixel actif débutant]] : Guide capable de vous expliquer où et comment vous pouvez contribuer en moins de 15 min. A lire si vous venez d'arriver par chez nous.
-* [[Comment contribuer ?]] : Page agrégeant toutes les infos sur "comment contribuer au sein du commun".
+* [[Comment contribuer ?]] : Page agrégeant toutes les infos sur "comment contribuer au sein de ce commun".
 * [[Rôles]] : Liste des rôles des pixels actifs.
 
 ## [[Comment on fonctionne ?]]
 
 * [[Méthode basée sur l'action]]
 * [[Comment prendre des décisions]]
-
-
-# Welcome !
-
-Greeting visitor,
-
-You are on the communecter wiki. Communecter is a web platform that enables people to construct together the futur of their city. You can see a [video about it](https://vimeo.com/133636468) (english subtitles available). The platform considers itself as a [common](https://en.wikipedia.org/wiki/Commons) and is managed like it which enables anyone to contribute very easily. Moreover the platflorm is considered as a common good too, which means it belongs to everyone.
-
-Our values are : sharing, fairness, tolerance and benevolence.
-
-The wiki will provide you all the information you need to understand : 
-* what's special about this platform.
-* how to use the platform.
-* how to contribute to the common.
-* what are the rules of the common.
-
-If you want to continue on the english wiki : **[[Welcome]]** !
