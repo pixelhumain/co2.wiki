@@ -1,7 +1,17 @@
+Chez les créateurs de lien de communecter, on aimerait bien créer du lien avec les projets similaires à communecter, pour voir s'il est possible de mutualiser les énergies et de travailler tou-te-s ensemble.
+
 # Pour la mission sur les outils de projets
 
-Communecter veut ajouter une nouvelle fonctionnalité : pouvoir gérer son projet au sein de la plateforme. Voici une liste de projets similaires et open source avec lesquels on pourrait co-construire ensemble: 
-* 
+Communecter veut ajouter une nouvelle fonctionnalité : pouvoir gérer son projet au sein de la plateforme. Voici une liste de projets similaires et open source avec lesquels on pourrait co-construire.
+
+## Ressources utilisées
+
+[Site web qui liste 10 applis open source intéressantes pour gérer un projet](https://opensource.com/business/14/12/top-10-open-source-projects-2014)
+
+## Liste des plateformes
+
+* [Docker](https://www.docker.com/) : Application container platform. Le site est pas terrible, mais [l'article wikipédia](https://fr.wikipedia.org/wiki/Docker_(logiciel)) est un peu mieux
+* [Taiga](https://taiga.io/) : Project management platform. Très bon site, on comprend tout de suite à quoi on a à faire.
 
 ## Liste des applis retenues
 
