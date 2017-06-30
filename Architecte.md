@@ -35,8 +35,8 @@ Améliorer le système derrière le commun.
 
 ### Ressources créées ou à créer
 
-* [[Comment est ce qu'on fonctionne]]
-* [[Comment prendre des décisions]]
+* [[Comment est ce qu'on fonctionne ?]]
+* [[Comment prendre des décisions ?]]
 * [[Remettre en question les règles]]
 * [[Écrire de nouvelles règles]]
 
