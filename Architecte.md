@@ -40,33 +40,6 @@ Améliorer le système derrière le commun.
 * [[Remettre en question les règles]]
 * [[Écrire de nouvelles règles]]
 
-## Améliorer l'expérience contributeur
-
-### WHY
-
-Augmenter le nombre de contributions envers Communecter
-
-### WHAT
-
-Facilitée la contribution des pixel humain (aussi bien les actifs que les inactifs)
-
-### HOW
-
-* Créer les règles sur le couple contribution/rétribution.
-* Créer/Mettre à jour la documentation dans le wiki en rapport à la contribution.
-
-### Ressources utilisées
-
-* Le channel [#co_contribution](https://chat.lescommuns.org/channel/co_contribution)) : endroit où l'on discute/réfléchit/pose des questions à propos de la contribution envers le commun "COmmunecter"
-* Un hébergeur de vidéo : En choisir un : Exemple : Youtube / Vimeo
-
-Ressources à créer : 
-
-* [[Comment contribuer ?]]
-* [[Contribution/Rétribution]]
-* [[Guide de la contribution]] : Page user friendly qui explique comment contribuer. Elle agrège toutes les connaissances en rapport à la contribution de ce wiki. Plus tard, on pourra présenter cela sous forme de livre interactif.
-* Vidéo s'inspirant du [[Guide de la contribution]]
-
 ## Créer du lien entre tous les Pixels Actifs
 
 ### WHY
