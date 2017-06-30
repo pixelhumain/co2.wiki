@@ -2,21 +2,22 @@
 
 "WHY et WHAT du rôle : expliquer le plus brièvement possible pourquoi ce rôle est important et quel est son objectif principal"
 
-* [Liste des NomRôle](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-nomdur%C3%B4le)
-* [Actions spécifiques](https://github.com/pixelhumain/co2/wiki/NomRôle#actions-spécifiques)
-* [Liste des channels](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-channels-en-rapport-avec-les-nomdur%C3%B4le)
+* [Liste des NomRôle](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-NomRôles)
+* [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/NomRôle#missions-spécifiques)
+* * [NomMission](https://github.com/pixelhumain/co2/wiki/NomRôle#NomMission)
+* [Liste des channels](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-channels-utiles)
 
-# Liste des NomRôle
+# Liste des NomRôles
 *N'hésitez pas à vous ajouter*
 
 * 
 * 
 
-# Actions spécifiques
+# Missions spécifiques
 
-Si vous faites ce genre d'action, c'est que vous êtes un NomRôle : 
+Si vous faites ce genre de choses, c'est que vous êtes un-e NomRôle :
 
-## NomAction
+## NomMission
 
 ### WHY
 
@@ -26,9 +27,10 @@ Si vous faites ce genre d'action, c'est que vous êtes un NomRôle :
 
 ### Ressources utilisés
 
-### Ressources créées
+### Ressources créées ou à créer
 
 
-# Liste des channels en rapport avec les NomRôle
+# Liste des channels utiles
+
 [#co_](https://chat.lescommuns.org/channel/co_)
 
