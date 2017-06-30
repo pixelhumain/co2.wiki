@@ -30,4 +30,4 @@ La plateforme se considère comme un **[commun](https://fr.wikipedia.org/wiki/Co
 ## [[Comment on fonctionne ?]]
 
 * [[Méthode basée sur l'action]]
-* [[Comment prendre des décisions]]
+* [[Comment prendre des décisions ?]]
