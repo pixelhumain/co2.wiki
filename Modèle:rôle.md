@@ -35,3 +35,6 @@ Si vous faites ce genre de choses, c'est que vous êtes un-e NomRôle :
 
 [#co_](https://chat.lescommuns.org/channel/co_)
 
+# Pages reliées
+
+* [[NomPage]]
