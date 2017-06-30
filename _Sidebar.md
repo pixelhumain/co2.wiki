@@ -6,7 +6,7 @@
 
 ### [[Comment on fonctionne ?]]
 * [[Méthode basée sur l'action]]
-* [[Prise de décision]]
+* [[Comment prendre des décisions ?]]
 
 ### [[Contribuer au projet]]
 * [[Discussion]]
