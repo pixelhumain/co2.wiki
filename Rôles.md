@@ -15,6 +15,8 @@ Dans communecter on fonctionne par rôle, chaque action que l'on va effectuer co
 
 # Créer un rôle
 
+Pour créer un nouveau rôle dans ce wiki, soyez sûr qu'il ne soit pas redondant avec les rôles déjà exsitant. Utilisez le modèle juste en dessous pour créer votre page. Merci ! :D 
+
 ## Modèle pour une page wiki
 
 [[Modèle:rôle]]
