@@ -8,10 +8,10 @@
 
 # WHY
 
-L'objectif des créateurices de liens va bien au delà de la plateforme communecter, yels sont celleux. Leur but est de créer un écosystème résilient des projets ouverts, connectés et décentralisés du monde, pour 3 choses : 
-* Offrir la meilleure expérience aux utilisateurs des applications.
-* Avoir une solution accessible à tou-te-s qui soit éthique (en accord avec [[Nos valeurs]])
-* Offrir des outils numériques qui permettent un réel changement de paradigme mondial
+L'objectif des créateurices de liens va bien au delà de la plateforme communecter. Leur but est de créer un écosystème résilient des projets ouverts, connectés et décentralisés du monde. Ceci pour 3 objectifs : 
+* Offrir la meilleure expérience utilisateur aux personnes qui utilisent ces applications.
+* Avoir une solution accessible et éthique (en accord avec [[Nos valeurs]]).
+* Offrir des outils numériques pour penser le monde de demain.
 
 # Liste des créateurices de liens
 *N'hésitez pas à vous ajouter*
@@ -27,7 +27,7 @@ L'objectif des créateurices de liens va bien au delà de la plateforme communec
 
 ## Wiki
 
-* [[Les créateurices de liens : Liste des partenaires potentiels]]
+* [[Les créateurices de liens : Liste des organisations à contacter]]
 
 # Missions spécifiques
 
