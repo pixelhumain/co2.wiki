@@ -1,4 +1,4 @@
-# Bienvenu-e !
+# Présentation rapide
 
 Bien le bonjour à vous visiteur,
 
@@ -10,24 +10,24 @@ La plateforme se considère comme un **[commun](https://fr.wikipedia.org/wiki/Co
 
 # Plan du wiki
 
-## [[A propos du commun]]
+## A propos du commun
 
 * [[Qu'y a-t-il de spécial à propos de Communecter ?]] : Communecter a ce "je ne sais quoi", unique en son genre elle se veut être une plateforme éthique et performante à la fois !
 * [[Nos Valeurs]] : Droit à l'erreur, partage, équité, tolérance, bienveillance, sans rapport de domination, d'accord. Mais pourquoi ?
 * [[Communecter : un commun ?]] : Qu'est ce qu'un commun ? Pourquoi est-ce une manière innovante de gérer une plateforme interactive ? 
 
-## [[Comment utiliser Communecter ?]]
+## Comment utiliser Communecter ?
 
 * [[Guide de l'utilisateur débutant]] : Entrez dans un monde de communexion avec les pixels de votre cité... Prenez 20 minutes de votre temps pour comprendre cette nouvelle plateforme qui fait de votre quartier votre sens de gravité !
 * [[FAQ]] : Foire Aux Questions
 
-## [[Comment contribuer ?]]
+## Comment contribuer ?
 
 * [[Guide pour pixel actif débutant]] : Guide capable de vous expliquer où et comment vous pouvez contribuer en moins de 15 min. A lire si vous venez d'arriver par chez nous.
 * [[Comment contribuer ?]] : Page agrégeant toutes les infos sur "comment contribuer au sein de ce commun".
 * [[Rôles]] : Liste des rôles des pixels actifs.
 
-## [[Comment on fonctionne ?]]
+## Comment on fonctionne ?
 
 * [[Méthode basée sur l'action]]
 * [[Comment prendre des décisions ?]]
