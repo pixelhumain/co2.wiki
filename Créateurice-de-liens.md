@@ -8,10 +8,27 @@
 
 # WHY
 
-L'objectif des créateurices de liens va bien au delà de la plateforme communecter. Leur but est de créer un écosystème résilient des projets ouverts, connectés et décentralisés du monde. Ceci pour 3 objectifs : 
-* Offrir la meilleure expérience utilisateur aux personnes qui utilisent ces applications.
-* Avoir une solution accessible et éthique (en accord avec [[Nos valeurs]]).
-* Offrir des outils numériques pour penser le monde de demain.
+L'objectif des créateurices de liens va bien au delà de la plateforme communecter. Leur but est de créer un écosystème résilient des projets libres, ouverts, connectés et décentralisés qui ont pour but d'améliorer notre démocratie et notre rapport à l'autre. Ceci pour 2 objectifs : 
+* Offrir la meilleure expérience utilisateur aux personnes qui vont utiliser ces applications.
+* Rendre accessible les solutions éthiques (en accord avec [[Nos valeurs]]) au plus grand nombre.
+
+*Je n'ai pas mis de nom sur cet écosystème (qui pourrait être les pixels actifs), pour être plus inclusif envers les personnes des autres projets.*
+
+WHAT
+
+Créer des outils numériques pour penser la transition vers une société : 
+* respectant son environnement : planète, végétaux, animaux (les humains faisant partie des animaux)
+* portée sur le locale : relocalisons notre pouvoir d'agir !
+* sans rapport de domination : un pouvoir distribué à tou-te-s, respect de la différence de l'autre : "ce qui est différent me rend intelligent."
+* d'acteurices : Plus de personnes qui agissent et moins de personnes qui demandent.
+
+HOW
+
+* Définir une méthode de travail à tout le réseau pour pouvoir travailler tou-te-s ensemble de manière décentralisée.
+
+Leur but est de rentrer en contact les communautés existantes pour deux choses
+* Leur présenter la plateforme communecter et les projets et rapport
+* Essayer de se répartir les tâches
 
 # Liste des créateurices de liens
 *N'hésitez pas à vous ajouter*
