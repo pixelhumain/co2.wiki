@@ -13,7 +13,7 @@ Dans communecter on fonctionne par rôle, chaque action que l'on va effectuer co
 * [[Messager]] : Leur but est de faire de la communication autour de communecter sur les réseaux sociaux.
 * [[Scribouilleur]] : Leur but est de référencer les organisations, projets et événements sur leur territoire.
 
-# Créer un rôle 🗞 
+# Créer un rôle 🖌 
 
 Pour créer un nouveau rôle dans ce wiki, soyez sûr qu'il ne soit pas redondant avec les rôles déjà exsitant. Utilisez le modèle juste en dessous pour créer votre page. Merci !
 
