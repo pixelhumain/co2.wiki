@@ -1,14 +1,19 @@
 *Page parente : [[Rôles]]*
 
-Le but des créateurices de liens et de trouver de nouveaux pixels humain désireux de s'investir dans cette grande aventure avec nous !
+* [Liste des créateurices de lien](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#liste-des-créateurice-de-liens)
+* [Liste des channels](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#liste-des-channels-utiles)
+* [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#missions-spécifiques)
+* * [NomMission](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#NomMission)
+* * [NomMission](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#NomMission)
 
-* [Liste des créateurices de lien](https://github.com/pixelhumain/co2/wiki/créateurice-de-lien#liste-des-créateurice-de-lien)
-* [Liste des channels](https://github.com/pixelhumain/co2/wiki/créateurice-de-lien#liste-des-channels-utiles)
-* [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/créateurice-de-lien#missions-spécifiques)
-* * [NomMission](https://github.com/pixelhumain/co2/wiki/créateurice-de-lien#NomMission)
-* * [NomMission](https://github.com/pixelhumain/co2/wiki/créateurice-de-lien#NomMission)
+# WHY
 
-# Liste des créateurices de lien
+L'objectif des créateurices de liens va bien au delà de la plateforme communecter, yels sont celleux. Leur but est de créer un écosystème résilient des projets ouverts, connectés et décentralisés du monde, pour 3 choses : 
+* Offrir la meilleure expérience aux utilisateurs des applications.
+* Avoir une solution accessible à tou-te-s qui soit éthique (en accord avec [[Nos valeurs]])
+* Offrir des outils numériques qui permettent un réel changement de paradigme mondial
+
+# Liste des créateurices de liens
 *N'hésitez pas à vous ajouter*
 
 * Draft
@@ -22,7 +27,7 @@ Le but des créateurices de liens et de trouver de nouveaux pixels humain désir
 
 ## Wiki
 
-* [[Créateurice de lien : Liste des partenaires potentiels]]
+* [[Les créateurices de liens : Liste des partenaires potentiels]]
 
 # Missions spécifiques
 
@@ -32,14 +37,11 @@ Si vous faites ce genre de choses, c'est que vous êtes un-e créateurice de lie
 
 ### WHY
 
-Créer un écosystème résilient (potentiellement le réseau des pixels actifs) des projets ouverts et connectés du monde, pour 3 choses : 
-* Offrir la meilleure expérience aux utilisateurs des applications.
-* Avoir une solution accessible à tou-te-s qui soit éthique (en accord avec [[Nos valeurs]])
-* Offrir des outils numérique qui permettent un réel changement de paradigme mondial
+Permettre de nouveaux horizons avec de nouvelles personnes au sein de la communauté
 
 ### WHAT
 
-Partir à la pêche aux projets open source avec qui on pourrait travailler (et potentiellement pixeliser).
+Partir à la pêche aux projets open source avec qui on pourrait travailler.
 
 ### HOW
 
