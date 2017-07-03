@@ -1,3 +1,5 @@
+![Logo de Communecter](http://animateurmultimedia.fr/jirafeau/f.php?h=1NjFpAhT&p=1)
+
 ### [Accueil](https://github.com/pixelhumain/co2/wiki)
 * [[Présentation simplifiée]]
 * [[Documentation utilisateur]]
