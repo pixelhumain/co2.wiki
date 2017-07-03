@@ -33,7 +33,7 @@ En ajoutant le code suivant dans une page de vos pages, vos utilisateurs pourron
 ***
 
 
-### Exemple de configuration
+## Exemple de configuration
 
 ```json
 {
