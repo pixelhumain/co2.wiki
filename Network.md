@@ -14,8 +14,7 @@ L’adresse d’une carte commence par `https://www.communecter.org/communecter?
 
 Exemple de lien complet : `https://www.communecter.org/communecter?network=https://gist.githubusercontent.com/Simroubriff/3e14264620d9e59e874d44d306314679/raw/f8f013ded329d9e07e3e44666a548f974a7606c0/ZD-Paris`
 
-> Le format JSON n’autorise pas l’ajout de commentaire dans le code.
-> ⚠️ Le nom de votre fichier ne doit pas contenir d'espaces.
+> ⚠️ Le format JSON n’autorise pas l’ajout de commentaire dans le code. Le nom de votre fichier ne doit pas contenir d'espaces.
 
 Pour commencer, le plus simple est de copier une configuration existante puis de modifier les paramètres un à un pour éviter les erreurs.
 
