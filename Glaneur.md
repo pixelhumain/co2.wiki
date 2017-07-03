@@ -12,6 +12,7 @@ Quand on fait ça, c'est qu'on est un-e glaneur-se :
 
 * Aller demander des sous sous à une entité
 * Créer une campagne pour récolter des fonds en alliance avec les messagers
+* Consulter régulièrement les appels à projets ([Réunion](https://papaly.com/categories/share?id=48ac40175de3407f9d1d6adcc34074ca))
 
 # Liste des channels
 
