@@ -19,7 +19,7 @@ Exemple de lien complet : `https://www.communecter.org/communecter?network=https
 Pour commencer, le plus simple est de copier une configuration existante puis de modifier les paramètres un à un pour éviter les erreurs.
 
 ## Créer une carte personnalisée
-1. Copiez le code ci-dessous dans un nouveau Gist : http://gist.github.com/
+1. Copiez l'exemple de configuration ci-dessous dans un nouveau Gist : http://gist.github.com/
 1. Cliquez sur Raw (en haut à droite de votre code)
 1. Ouvrez un nouvel onglet pour ouvrir l'URL suivante : `https://www.communecter.org/communecter?network=LienDuRAW`
 
