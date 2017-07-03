@@ -23,6 +23,12 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 1. Cliquez sur Raw (en haut à droite de votre code)
 1. Ouvrez un nouvel onglet pour ouvrir l'URL suivante : `https://www.communecter.org/communecter?network=LienDuRAW`
 
+## Intégrer la carte
+En ajoutant le code suivant dans une page de vos pages, vos utilisateurs pourront utiliser la carte sans quitter votre site.
+```HTML
+<iframe src="https://www.communecter.org/communecter?network=LienDuRAW" width="100%" height="700px" frameborder="0"></iframe>
+```
+
 
 ***
 
