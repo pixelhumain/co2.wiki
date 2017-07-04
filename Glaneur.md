@@ -14,6 +14,7 @@ Quand on fait ça, c'est qu'on est un-e glaneur-se :
 * Créer une campagne pour récolter des fonds en alliance avec les messagers
 * Consulter régulièrement les appels à projets ([Réunion](https://papaly.com/categories/share?id=48ac40175de3407f9d1d6adcc34074ca))
 
-# Liste des channels
+# Liens
 
-[#co_subventions](https://chat.lescommuns.org/channel/co_subventions)
+[Channel #co_subventions](https://chat.lescommuns.org/channel/co_subventions)
+[Modèle économique de Communecter](https://docs.google.com/document/d/1k1XmVgh4e5vKQozFxxEzYBL_0uWISbJCX9m0cZUhvp4/edit#heading=h.3qra5tfu8dzp)
