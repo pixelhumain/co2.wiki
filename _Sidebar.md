@@ -7,14 +7,11 @@
 * [[Outils de communication]]
 * [[Specs]]
 * [[Méthode basée sur l'action]]
-* [[Comment prendre des décisions ?]]
 * [[Liste de tous les channels]] du chat
 
 #### 🙋 [[Contribuer au projet]] 🙋
 * [[Discussion]]
-* [[Importer des données]]
-* [[Doc de l'API]]
-* [[Interopérabilité]]
+* [[Comment prendre des décisions ?]]
 * [[Créer une nouvelle application ou un élément]]
 
 #### 🔧 Documentation technique 🔧 
