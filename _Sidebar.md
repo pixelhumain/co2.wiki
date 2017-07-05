@@ -12,7 +12,6 @@
 #### 🙋 [[Contribuer au projet]] 🙋
 * [[Discussion]]
 * [[Comment prendre des décisions ?]]
-* [[Créer une nouvelle application ou un élément]]
 
 #### 🔧 Documentation technique 🔧 
 * [Raspberry Pi](https://github.com/pixelhumain/co2/wiki/CoPi)
