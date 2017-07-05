@@ -44,7 +44,7 @@ Leur but est de rentrer en contact les communautés existantes pour deux choses
 
 ## Wiki
 
-* [[Les créateurices de liens : Liste des organisations à contacter]]
+* [[Créateurices de liens : Lien avec les autres organisations]]
 
 # Missions spécifiques
 
