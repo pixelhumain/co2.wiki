@@ -40,6 +40,7 @@ Créer des outils numériques pour penser la transition vers une société :
 
 [#co_linkers](https://chat.lescommuns.org/channel/co_linkers)
 [#co_contribution](https://chat.lescommuns.org/channel/co_contribution))
+[#synergie-numerique](https://chat.lescommuns.org/channel/synergie-numerique))
 
 ## Wiki
 
