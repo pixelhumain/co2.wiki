@@ -28,10 +28,6 @@ Créer des outils numériques pour penser la transition vers une société :
 
 * Définir une méthode de travail à tout le réseau pour pouvoir travailler tou-te-s ensemble de manière décentralisée.
 
-Leur but est de rentrer en contact les communautés existantes pour deux choses
-* Leur présenter la plateforme communecter et les projets et rapport
-* Essayer de se répartir les tâches
-
 # Liste des créateurices de liens
 *N'hésitez pas à vous ajouter*
 
@@ -43,9 +39,11 @@ Leur but est de rentrer en contact les communautés existantes pour deux choses
 ## Chat
 
 [#co_linkers](https://chat.lescommuns.org/channel/co_linkers)
+[#co_contribution](https://chat.lescommuns.org/channel/co_contribution))
 
 ## Wiki
 
+* [[Créateurices de liens : Organisations à contacter]]
 * [[Créateurices de liens : Lien avec les autres organisations]]
 
 # Missions spécifiques
@@ -69,11 +67,11 @@ Partir à la pêche aux projets open source avec qui on pourrait travailler.
 
 ### Ressources utilisées
 
-* Channel [#co_linkers](https://chat.lescommuns.org/channel/co_linkers) : Channel des pixels actifs
+* Channel [#co_linkers](https://chat.lescommuns.org/channel/co_linkers) : Channel des pixels actifs qui créent du lien
 
 ### Ressources créées ou à créer
 
-* [[Créateurices de lien : Liste des partenaires potentiels]]
+* [[Créateurices de liens : Lien avec les autres organisations]]
 
 ## Améliorer l'expérience contributeur
 
