@@ -1,4 +1,4 @@
-![Logo de Communecter](http://animateurmultimedia.fr/jirafeau/f.php?h=1NjFpAhT&p=1)
+![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
 ### [Accueil](https://github.com/pixelhumain/co2/wiki)
 * [[Présentation simplifiée]]
