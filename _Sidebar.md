@@ -1,26 +1,28 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
-### [Accueil](https://github.com/pixelhumain/co2/wiki)
+#### ▶️ [Introduction](https://github.com/pixelhumain/co2/wiki) ◀️ 
+* [ ℹ️ Accueil ℹ️ ](Home)
 * [[Présentation simplifiée]]
 * [[Documentation utilisateur]]
 * [[Outils de communication]]
 * [[Specs]]
-
-### [[Comment on fonctionne ?]]
 * [[Méthode basée sur l'action]]
 * [[Comment prendre des décisions ?]]
+* [[Liste de tous les channels]] du chat
 
-### [[Contribuer au projet]]
+#### 🙋 [[Contribuer au projet]] 🙋
 * [[Discussion]]
 * [[Importer des données]]
 * [[Doc de l'API]]
 * [[Interopérabilité]]
 * [[Créer une nouvelle application ou un élément]]
 
-### [[Outils numériques]]
-* [[Liste de tous les channels]] du chat
-
-### [Rédaction collaborative d'articles](https://github.com/pixelhumain/co2/wiki/Comment-participez-vous-au-renouveau-d%C3%A9mocratique-%3F)
-* [Lettre d'info n°1](https://github.com/pixelhumain/co2/wiki/Lettre-d'info-Communecter-n%C2%B01)
+#### 🔧 Documentation technique 🔧 
+* [Raspberry Pi](https://github.com/pixelhumain/co2/wiki/CoPi)
+* [Importer des données](https://github.com/pixelhumain/co2/wiki/Importer-des-donn%C3%A9es)
+* [Créer une carte](https://github.com/pixelhumain/co2/wiki/Network)
+* [Applications et éléments](https://github.com/pixelhumain/co2/wiki/Cr%C3%A9er-une-nouvelle-application-ou-un-%C3%A9l%C3%A9ment)
+* [API](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API)
+* [Interopérabilité](https://github.com/pixelhumain/co2/wiki/Interoperabilit%C3%A9)
 
 [[Archives]]
