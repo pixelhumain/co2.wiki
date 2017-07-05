@@ -7,7 +7,7 @@
 * [[Outils de communication]]
 * [[Specs]]
 * [[Méthode basée sur l'action]]
-* [[Liste de tous les channels]] du chat
+* [[Liste des channels du chat]]
 
 #### 🙋 [[Contribuer au projet]] 🙋
 * [[Discussion]]
