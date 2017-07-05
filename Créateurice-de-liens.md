@@ -3,7 +3,7 @@
 * [Liste des créateurices de lien](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#liste-des-créateurice-de-liens)
 * [Liste des channels](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#liste-des-channels-utiles)
 * [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#missions-spécifiques)
-* * [NomMission](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#NomMission)
+* * [Recherche de nouveaux partenaires](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#Recherche-de-nouveaux-partenaires)
 * * [NomMission](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#NomMission)
 
 # Description du rôle
@@ -38,11 +38,9 @@ Créer des outils numériques pour penser la transition vers une société :
 
 ## Chat
 
-[#co_linkers](https://chat.lescommuns.org/channel/co_linkers)
-
-[#co_contribution](https://chat.lescommuns.org/channel/co_contribution)
-
-[#synergie-numerique](https://chat.lescommuns.org/channel/synergie-numerique)
+* [#co_linkers](https://chat.lescommuns.org/channel/co_linkers)
+* [#co_contribution](https://chat.lescommuns.org/channel/co_contribution)
+* [#synergie-numerique](https://chat.lescommuns.org/channel/synergie-numerique)
 
 ## Wiki
 
