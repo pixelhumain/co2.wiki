@@ -1,6 +1,10 @@
 *Page parente : [[Rôles]]*
 
-"WHY et WHAT du rôle : expliquer le plus brièvement possible pourquoi ce rôle est important et quel est son objectif principal"
+# WHY
+
+# WHAT
+
+# HOW
 
 * [Liste des NomRôle](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-NomRôles)
 * [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/NomRôle#missions-spécifiques)
