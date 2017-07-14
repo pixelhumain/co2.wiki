@@ -18,7 +18,7 @@ Faire en sorte que l'information circule bien entre les différents groupes de r
 
 * [#co_holoptisme](https://chat.lescommuns.org/channel/co_holoptisme)
 
-# Ressources créées ou à créer
+# Ressources à créer/mettre à jour
 
 * [[Outils numériques]]
 * [[Gérer les conflits]]
