@@ -12,33 +12,8 @@ Leur but est de faire en sorte que la structure du commun répond à son objecti
 
 Si vous faites ce genre de choses, c'est que vous êtes un-e architecte : 
 
-## Créer/Mettre à jour les règles du commun
+* [[Mission architectes : Créer/Mettre à jour les règles du commun]]
 
-### WHY ?
-
-Faire en sorte que la communauté atteigne plus facilement l'objectif du commun
-
-### WHAT ?
-
-Améliorer le système derrière le commun.
-
-### HOW ?
-
-* Créer/Mettre à jour les règles sur le fonctionnement du commun (gouvernance, remettre en question les règles, en créer de nouvelles, etc...).
-* S'informer sur les dernières pratiques en terme d'organisation horizontale et de méthodes basées sur l'action.
-
-### Ressources utilisées
-
-* [Méthode SKA](https://github.com/b3j0f/ska/wiki) : Une méthode basée sur l'action
-* [Reinventing organization : Vidéo en français](https://www.youtube.com/watch?v=NZKqPoQiaDE)
-* Le channel [#co_architect](https://chat.lescommuns.org/channel/co_architects) : Channel des pixels actifs architectes.
-
-### Ressources créées ou à créer
-
-* [[Comment on fonctionne ?]]
-* [[Comment prendre des décisions ?]]
-* [[Remettre en question les règles]]
-* [[Écrire de nouvelles règles]]
 
 ## Créer du lien entre tous les Pixels Actifs
 
