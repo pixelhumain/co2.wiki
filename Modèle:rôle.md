@@ -9,10 +9,8 @@
 ## HOW
 
 * [Liste des NomRôle](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-NomRôles)
-* [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/NomRôle#missions-spécifiques)
-* * [NomMission](https://github.com/pixelhumain/co2/wiki/NomRôle#NomMission)
-* * [NomMission](https://github.com/pixelhumain/co2/wiki/NomRôle#NomMission)
 * [Liste des channels](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-channels-utiles)
+* [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/NomRôle#missions-spécifiques)
 
 # Liste des NomRôles
 *N'hésitez pas à vous ajouter*
@@ -24,18 +22,7 @@
 
 Si vous faites ce genre de choses, c'est que vous êtes un-e NomRôle :
 
-## NomMission
-
-### WHY
-
-### WHAT
-
-### HOW
-
-### Ressources utilisées
-
-### Ressources créées ou à créer
-
+* [[Mission NomRôles : ]]
 
 # Liste des channels utiles
 
