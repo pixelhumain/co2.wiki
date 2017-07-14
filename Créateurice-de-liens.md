@@ -49,11 +49,8 @@ Créer des outils numériques pour penser la transition vers une société :
 
 Si vous faites ce genre de choses, c'est que vous êtes un-e créateurice de lien :
 
-* Recherche de nouveaux partenaires
-
-
-
-## Améliorer l'expérience contributeur
+* [[Mission créateurices de liens : Recherche de nouveaux partenaires]]
+* [[Mission créateurices de liens : Améliorer l'expérience contributeur]]
 
 ### WHY
 
