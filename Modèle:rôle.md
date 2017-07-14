@@ -1,10 +1,12 @@
 *Page parente : [[Rôles]]*
 
-# WHY
+# Description du rôle
 
-# WHAT
+## WHY
 
-# HOW
+## WHAT
+
+## HOW
 
 * [Liste des NomRôle](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-NomRôles)
 * [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/NomRôle#missions-spécifiques)
