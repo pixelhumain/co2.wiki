@@ -20,3 +20,4 @@ Pour créer un nouveau rôle dans ce wiki, soyez sûr qu'il ne soit pas redondan
 ## Modèle pour une page wiki 🎨 
 
 [[Modèle:rôle]]
+[[Modèle:mission]]
