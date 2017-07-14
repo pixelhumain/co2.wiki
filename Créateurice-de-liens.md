@@ -94,7 +94,7 @@ Facilitée la contribution des pixels humains (aussi bien les actifs que les ina
 * Le channel [#co_contribution](https://chat.lescommuns.org/channel/co_contribution)) : endroit où l'on discute/réfléchit/pose des questions à propos de la contribution envers le commun "COmmunecter"
 * Un hébergeur de vidéo : En choisir un : Exemple : Youtube / Vimeo
 
-Ressources à créer : 
+### Ressources créées ou à créer : 
 
 * [[Comment contribuer ?]]
 * [[Contribution/Rétribution]]
