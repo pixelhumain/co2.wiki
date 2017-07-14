@@ -3,8 +3,6 @@
 * [Liste des créateurices de lien](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#liste-des-créateurice-de-liens)
 * [Liste des channels](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#liste-des-channels-utiles)
 * [Missions spécifiques](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#missions-spécifiques)
-* * [Recherche de nouveaux partenaires](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#Recherche-de-nouveaux-partenaires)
-* * [NomMission](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#NomMission)
 
 # Description du rôle
 
@@ -51,28 +49,9 @@ Créer des outils numériques pour penser la transition vers une société :
 
 Si vous faites ce genre de choses, c'est que vous êtes un-e créateurice de lien :
 
-## Recherche de nouveaux partenaires
+* Recherche de nouveaux partenaires
 
-### WHY
 
-Permettre de nouveaux horizons avec de nouvelles personnes au sein de la communauté
-
-### WHAT
-
-Partir à la pêche aux projets open source avec qui on pourrait travailler.
-
-### HOW
-
-* Faire une liste des organisations à contacter puis les contacter.
-* Faire un message type pour contacter les organisations.
-
-### Ressources utilisées
-
-* Channel [#co_linkers](https://chat.lescommuns.org/channel/co_linkers) : Channel des pixels actifs qui créent du lien
-
-### Ressources créées ou à créer
-
-* [[Créateurices de liens : Lien avec les autres organisations]]
 
 ## Améliorer l'expérience contributeur
 
