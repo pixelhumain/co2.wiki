@@ -185,7 +185,7 @@ En ajoutant le code suivant dans une page de vos pages, vos utilisateurs pourron
 
 ## Paramétrage
 
-    Vous cherchez une info sur un tag ? Utilisez le moteur de recherche de votre navigateur : Ctrl + F.
+    Ctrl + F pour utilisez le moteur de recherche de votre navigateur.
 
 ### `name`
 Titre affiché dans la bannière du haut.
