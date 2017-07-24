@@ -8,12 +8,12 @@ Leur but est de faire en sorte que la structure du commun répond à son objecti
 
 * Draft (World)
 
-# Missions spécifiques des architectes
+# Actions spécifiques des architectes
 
 Si vous faites ce genre de choses, c'est que vous êtes un-e architecte : 
 
 * [[Mission architectes : Créer/Mettre à jour les règles du commun]]
-* [[Mission architectes : Créer du lien entre tous les Pixels Actifs]]
+* [[Mission architectes : Créer du lien entre tou-te-s les Pixels Actifs]]
 
 # Liste des channels utiles
 
