@@ -1,9 +1,9 @@
 *Page parente : [[Rôles]]*
 
-* [Liste des NomRôle](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-NomRôles)
-* [Liste des channels](https://github.com/pixelhumain/co2/wiki/NomRôle#liste-des-channels-utiles)
-* [Pages wiki liées](https://github.com/pixelhumain/co2/wiki/NomRôle#pages-wiki-liées)
-* [Actions spécifiques](https://github.com/pixelhumain/co2/wiki/NomRôle#actions-spécifiques)
+* [Liste des Glâneurices](https://github.com/pixelhumain/co2/wiki/glâneurice#liste-des-glâneurices)
+* [Liste des channels](https://github.com/pixelhumain/co2/wiki/glâneurice#liste-des-channels-utiles)
+* [Pages wiki liées](https://github.com/pixelhumain/co2/wiki/glâneurice#pages-wiki-liées)
+* [Actions spécifiques](https://github.com/pixelhumain/co2/wiki/glâneurice#actions-spécifiques)
 
 # Description du rôle
 
@@ -13,7 +13,7 @@
 
 ## HOW
 
-# Liste des NomRôles
+# Liste des glâneurices
 *N'hésitez pas à vous ajouter*
 
 * 
@@ -29,6 +29,8 @@
 
 # Missions spécifiques
 
-Si vous faites ce genre de choses, c'est que vous êtes un-e NomRôle :
+Si vous faites ce genre de choses, c'est que vous êtes un-e glâneurice:
 
-* [[Mission NomRôles : ]]
+* [[Action NomRôles : ]]
+
+(Modèle pour les actions : https://github.com/pixelhumain/co2/wiki/Mod%C3%A8le%3Aaction)
