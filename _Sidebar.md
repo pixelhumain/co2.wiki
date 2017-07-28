@@ -11,6 +11,7 @@
 #### 🙋 [[Contribuer au projet]] 🙋
 * [[Discussion]]
 * [[Comment prendre des décisions ?]]
+* [Rapporter un bug](https://github.com/pixelhumain/co2/wiki/Rapporter-un-bug)
 
 #### 🔧 Documentation technique 🔧 
 * [Raspberry Pi](https://github.com/pixelhumain/co2/wiki/CoPi)
