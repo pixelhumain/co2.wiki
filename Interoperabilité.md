@@ -27,14 +27,14 @@ Le schéma suivant décrit en détail la convertion des données sémantiques.
 
 ### Wikidata 
 * For any city, We retreive main information available on Wikidata
-* We'll want to contributing back any extra data we can offer with **[COpédia]()** (coming soon) 
+* We'll want to contributing back any extra data we can offer with **[COpédia](https://github.com/pixelhumain/co2/wiki/Cop%C3%A9dia)** (coming soon) 
 
 ### DBpedia
 * For any city, We retreive main information available on Wikipedia 
 
 ### OpenStreetMap
 * For any city, we retreive main information avaible on OSM
-* Wee'll want to contributin back any extra data we can offer with **[COSM]()** (coming soon)
+* Wee'll want to contributin back any extra data we can offer with **[COSM](https://github.com/pixelhumain/co2/wiki/COSM)** (coming soon)
 
 ### Data.gouv
 * For any city, we retreive main information of the organizations placed in this city
