@@ -39,10 +39,17 @@ Le schéma suivant décrit en détail la convertion des données sémantiques.
 ### Data.gouv
 * For any city, we retreive main information of the organizations placed in this city
 
+### Pôle emploi 
+* For any city, we retreive all the job offer. (no exact localisation of the job place)
+
+### OpenDataSoft (SIREN database)
+* For any city, we retreive all the organizations and the association of the SIREN's database.
+
 ### ScanR ( National Education ) 
 * For any city, we retreive main information from the national education of France
-** Public or private research and development structures
-** Member of the university institute of France
+Datasets used : 
+* Public or private research and development structures
+* Member of the university institute of France
 
 ### Datanova ( La Poste ) 
 * For any city, we retreive the location of all buildings of La Poste
