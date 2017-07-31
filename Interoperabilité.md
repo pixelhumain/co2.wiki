@@ -32,6 +32,21 @@ Le schéma suivant décrit en détail la convertion des données sémantiques.
 ### DBpedia
 * For any city, We retreive main information available on Wikipedia 
 
+### OpenStreetMap
+* For any city, we retreive main information avaible on OSM
+* Wee'll want to contributin back any extra data we can offer (coming soon)
+
+### Data.gouv
+* For any city, we retreive main information of the organizations placed in this city
+
+### ScanR ( National Education ) 
+* For any city, we retreive main information from the national education of France
+** Public or private research and development structures
+** Member of the university institute of France
+
+### Datanova ( La Poste ) 
+* For any city, we retreive the location of all buildings of La Poste
+
 ## Smart Citizen (coming soon)
 * onclick : we'll show all SCK kits for a given city
 
