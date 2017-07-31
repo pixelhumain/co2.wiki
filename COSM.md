@@ -1,0 +1,1 @@
+# Cette page décrit le fonctionnement de COSM (module d'interopérabilité)
