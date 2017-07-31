@@ -47,9 +47,10 @@ Le schéma suivant décrit en détail la convertion des données sémantiques.
 
 ### ScanR ( National Education ) 
 * For any city, we retreive main information from the national education of France
-Datasets used : 
-* Public or private research and development structures
-* Member of the university institute of France
+
+* Datasets used : 
+    * Public or private research and development structures
+    * Member of the university institute of France
 
 ### Datanova ( La Poste ) 
 * For any city, we retreive the location of all buildings of La Poste
@@ -61,7 +62,7 @@ Datasets used :
 * POI's of type geoJson, on click we show the content on our map  
 
 ## WordPress RSS (coming soon)
-*any WP blog's RSS can be pluggued to an elements wall 
+* any WP blog's RSS can be pluggued to an elements wall 
 
 ## using an iframe
 
