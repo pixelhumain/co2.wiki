@@ -34,15 +34,13 @@ The process is the following :
    * We choose a geographic scope (a country) to filter
    * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
-The convert system will interrogate the Wikidata API to get data in JSON : 
+The convert system will interrogate the Wikidata API to get data in JSON (the next exemple is for the city of Saint-Denis capital city of Réunion island : 
 
-`URL WIKIDATA SPARQL`
+`https://query.wikidata.org/sparql?format=json&query=SELECT%20DISTINCT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%20%3Fcoor%20%3Frange%20WHERE%20{%0A%20%3Fitem%20wdt%3AP131%20wd%3AQ47045.%0A%20%3Fitem%20%3Frange%20wd%3AQ47045.%0A%20%3Fitem%20wdt%3AP625%20%3Fcoor.%0A%20SERVICE%20wikibase%3Alabel%20{%20bd%3AserviceParam%20wikibase%3Alanguage%20%22fr%22.%20}%0A}`
 
 And convert this data in the pivot language named "PH onthology" 
 
 `/ph/api/convert/wikipedia?url=https://www.wikidata.org/wiki/Special:EntityData/Q47045.json`
-
-Here Q47045 is the WikidataID of Saint-Denis, the capital city of Reunion island.
 
 **[Exemple Wikidata here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#exemple-wikidata-)**
 
