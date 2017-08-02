@@ -26,12 +26,13 @@ Le schéma suivant décrit en détail la convertion des données sémantiques.
 ## using their API 
 
 ### Wikidata 
-* For any city, We retreive main information available on Wikidata
+
+For any city, We retreive main information available on Wikidata
 
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)** with this kind of url. : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) with this kind of url. : 
 
 `/ph/api/convert/wikipedia?url=https://www.wikidata.org/wiki/Special:EntityData/Q47045.json`
 
