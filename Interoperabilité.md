@@ -32,9 +32,17 @@ For any city, We retreive main information available on Wikidata
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) with this kind of url. : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
+
+The convert system will interrogate the Wikidata API to get data in JSON : 
+
+`URL WIKIDATA SPARQL`
+
+And convert this data in the pivot language named "PH onthology" 
 
 `/ph/api/convert/wikipedia?url=https://www.wikidata.org/wiki/Special:EntityData/Q47045.json`
+
+Here Q47045 is the WikidataID of Saint-Denis, the capital city of Reunion island.
 
 **[Exemple Wikidata here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#exemple-wikidata-)**
 
