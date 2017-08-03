@@ -126,24 +126,26 @@ Le modules d'import permet la conversion de données en ontologie PH décrit ci-
 Sélections obligatoires:
 
 Éléments disponibles : 
-* Organisation
-* Citoyens
-* Evenement 
-* Projet
+* Organisation *
+* Citoyens *
+* Evenement *
+* Projet *
 
 Types de source disponibles : 
-* URL
-* FILE
+* URL *
+* FILE *
 
 Sélection optionnelle : 
-* Le lien (le mapping)
+* Le lien (le mapping) *
 
 Type de fichier disponible pour une URL 
-* JSON
+* JSON *
 
 Types de fichier disponibles pour un fichier
-* JSON
-* CSV
+* JSON *
+* CSV *
+
+Attention pour les fichiers CSV vérifier bien que vous n'avez pas mis de saut à la ligne dans les cellules. 
 
 Remplir le champ "Path to Elements" qui indique où se trouve la données pertinentes 
 
@@ -189,19 +191,32 @@ Avant de pouvoir passer à l'étape suivante, il est impératif de :
 * avoir renseigné la "key" dans le champ adéquat
 
 Champ du mapping obligatoire pour la conversion d'organisations : 
-* name
-* type
+* name *
+* type *
+    - NGO = Association
+    - Group = Groupe informel
+    - LocalBusiness = Entreprise
+    - GovernmentOrganization = Service public
+* Code Postal *
+* Ville *
+* Code Pays *
 
 Champ du mapping obligatoire pour la convention de citoyens : 
-* name 
-* username 
-* birthdate
+* name *
+* username *
+* birthdate *
 
 Champ du mapping obligatoire pour la conversion d'évènements : 
-* name
+* name *
+* Code Postal *
+* Ville *
+* Code Pays *
 
 Champ du mapping obligatoire pour la conversion de projets : 
-* name 
+* name *
+* Code Postal *
+* Ville *
+* Code Pays *
 
 La checkbox "Test" permet de tester la conversion et donc de visualiser les données qui sont bien converties ainsi que les données qui sont rejetée avec le message d'erreur qui décrit le pourquoi du rejet.
 
@@ -216,8 +231,7 @@ On peut également enregistré les données qui ont été rejetés au format JSO
 Le module d'import permet d'injecter par la suite ses données (préalablement convertie au format PH grâce aux convertisseur de données du module d'import) dans communecter.
 
 Type de fichiers autorisés : 
-* CSV 
-* JSON
+* JSON *
 
 Règles : 
 * Les doublons sont INTERDIT : Une organisation ne doit apparaître qu'une seule fois dans le fichier
