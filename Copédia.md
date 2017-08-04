@@ -1,1 +1,0 @@
-# Cette page décrit le fonctionnement de Copédia (module d'interopérabilité)

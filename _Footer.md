@@ -1,1 +1,0 @@
-_**Nous sommes disponible à tout moment sur [le chat](https://chat.lescommuns.org/channel/communecter_accueil).**_
