@@ -17,7 +17,7 @@
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
 * [[Importer des données]]
-* [[Network * Créer une carte]]
+* [[Network - Créer une carte]]
 * [[Créer une application ou un élément]]
 * [[Documentation de l'API]]
 * [[Interopérabilité]]
