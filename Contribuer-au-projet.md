@@ -15,13 +15,10 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 # Contribuer à l'amélioration de la plateforme
 Nous essayons d'améliorer l'holoptisme du commun (le fait d'avoir accès à tout ce qu'il se passe en rapport à la création de communecter) dans le but de permettre à tout le monde de s'impliquer dans ce dernier et d'en faire réellement sa plateforme.
 Voici quelques liens qui vous permettront de nous aider sur ce sujet : 
-* [La page wiki sur l'organisation interne du commun](https://github.com/pixelhumain/communecter/wiki/Organisation-interne)
-* [La page wiki des idées](https://github.com/pixelhumain/communecter/wiki/Id%C3%A9es)
+* [La page wiki sur l'[[Organisation interne]] du commun
+* [La page wiki des [[idées]]
 
-# Contribuer au wiki
-Il manque une page sur ce wiki : créez-en une. 
-Vous avez identifié une faute de français : modifiez la page :).
-...
+# [[Contribuer à ce Wiki]]
 
 ### Astuces
 * Si vous créez une page n'oubliez pas de l'intégrer au menu du wiki.
