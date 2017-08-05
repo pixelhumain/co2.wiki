@@ -110,7 +110,7 @@ Votre action doit respecter les valeurs de l'open source, c'est à dire qu'elle 
 
 ### Facile à copier
 
-Pour faciliter sa réutilisation par des tiers personnes, il faut documenter tout ce que l'on fait : voir [[Comment documenter une action]] : 
+Pour faciliter sa réutilisation par des tiers personnes, il faut documenter tout ce que l'on fait : 
 * Comment faites vous l'action ?
 * Quels outils utilisez vous ?
 * Combien de temps cela vous prend-il ?
