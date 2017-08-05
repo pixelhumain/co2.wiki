@@ -20,6 +20,6 @@
 * [Applications et éléments](https://github.com/pixelhumain/co2/wiki/Cr%C3%A9er-une-nouvelle-application-ou-un-%C3%A9l%C3%A9ment)
 * [API](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API)
 * [Interopérabilité](https://github.com/pixelhumain/co2/wiki/Interoperabilit%C3%A9)
-* [[Specs]]
+* [[specs]]
 
 [[Archives]]
