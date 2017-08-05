@@ -32,6 +32,7 @@
 * [[Sauvegardes du serveur Ubuntu]]
 
 ### Autres
+* [[Présentation simplifiée]]
 * [[Discussion]]
 * [[Liste de tous les channels]]
 * [[Outils de communication]]
