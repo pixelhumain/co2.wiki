@@ -1,4 +1,4 @@
-> serveur IDP pour le SSO
+> serveur IDP (fournisseur d'identité) pour le SSO (single sign on)
 
 [site internet officiel](http://www.keycloak.org)
 
