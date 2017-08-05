@@ -31,4 +31,13 @@
 * [[Keycloak (serveur IDP pour le SSO)]]
 * [[Sauvegardes du serveur Ubuntu]]
 
-[[Archives]]
+### Autres
+* [[Discussion]]
+* [[Liste de tous les channels]]
+* [[Outils de communication]]
+* [[Comment prendre des décisions]]
+* [[Méthode basée sur l'action]]
+* [[Le type LIEU]]
+* [[Archives]]
+* [[Organisation interne]]
+* [[idées]]
