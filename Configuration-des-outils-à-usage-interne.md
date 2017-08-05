@@ -1,5 +1,4 @@
-<!-- TITLE: Configuration des outils à usage internes -->
-<!-- SUBTITLE: Comment réinstaller et reconfigurer les applications sur le serveur -->
+> Comment réinstaller et reconfigurer les applications sur le serveur
 
 * [Config du serveur Ubuntu](https://github.com/pixelhumain/co2/wiki/config-ubuntu-server)
 * [NexCloud et Collabora office](https://github.com/pixelhumain/co2/wiki/config-nextcloud)
