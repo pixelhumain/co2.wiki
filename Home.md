@@ -34,5 +34,5 @@
 - [[Wiki.js]]
 - [[Gitbook à partir de GitHub Wiki]]
 - [[HackMd]]
-- [[Keycloak (serveur IDP pour le SSO)]]
+- [[Keycloak]]
 - [[Sauvegardes du serveur Ubuntu]]
