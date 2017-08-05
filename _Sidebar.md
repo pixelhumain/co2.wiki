@@ -1,6 +1,6 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
-# ▶️ [Introduction](https://github.com/pixelhumain/co2/wiki) ◀️ 
+#### ▶️ [Introduction](https://github.com/pixelhumain/co2/wiki) ◀️ 
 * [ ℹ️ Accueil ℹ️ ](Home)
 * [[Présentation simplifiée]]
 * [[Documentation utilisateur]]
