@@ -25,3 +25,12 @@
 - [[Documentation de l'API]]
 - [[Interopérabilité]]
 - [[Installation et configuration des outils internes]]
+
+## Configuration des outils à usage interne
+- [[Config du serveur Ubuntu]]
+- [[NexCloud et Collabora office]]
+- [[Wiki.js]]
+- [[Gitbook à partir de GitHub Wiki]]
+- [[HackMd]]
+- [[Keycloak (serveur IDP pour le SSO)]]
+- [[Sauvegardes du serveur Ubuntu]]
