@@ -39,4 +39,4 @@
 * [[Méthode basée sur l'action]]
 * [[Le type LIEU]]
 * [[Archives]]
-* [[idées]]
+* [[Idées]]
