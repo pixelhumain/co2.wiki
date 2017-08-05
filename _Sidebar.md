@@ -12,7 +12,8 @@
 * [[Créer une application ou un élément]]
 * [[Documentation de l'API]]
 * [[Interopérabilité]]
-
+### Traduire
+* [[common]]
 ### Configuration des outils à usage interne
 * [[Config du serveur Ubuntu]]
 * [[NexCloud et Collabora office]]
