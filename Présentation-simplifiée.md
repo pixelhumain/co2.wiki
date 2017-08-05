@@ -1,19 +1,9 @@
+> Présentation simplifiée de Communecter et Pixel Humain
+
 [![Se communecter, 
 c’est se connecter à sa commune 
 Un e-mail,  un code postal et c’est parti…
 ](https://framapic.org/iUtBZoyM8HMe/mrffwNL9t4OH.png)](https://vimeo.com/161594058)
-
-
-# Sommaire
-
-* [I. Le projet “Communecter” : c’est quoi ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#i-le-projet-communecter---cest-quoi-)
-* [II. L’outil “Communecter” : description](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#ii-loutil-communecter---description)
-* [III. Pourquoi souhaitons-nous réaliser “Communecter” ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#iii-pourquoi-souhaitons-nous-r%C3%A9aliser-communecter-)
-* [IV. “Communecter” est un projet pour qui ?](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#iv-communecter-est-un-projet-pour-qui-)
-* [V. Moyens mis en œuvre et engagements](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#v-moyens-mis-en-%C5%93uvre-et-engagements)
-* [VI. Partenaires](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#vi-partenaires)
-* [VII. Résultats](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#vii-r%C3%A9sultats---voir-doc-evaluation-et-indicateurs-pixel-humainpdf)
-* [VIII. Viabilité du projet](https://github.com/pixelhumain/communecter/wiki/Pr%C3%A9sentation-simplifi%C3%A9e#viii-viabilit%C3%A9-du-projet)
 
 # I. Le projet “Communecter” - c’est quoi ?
 “Communecter” est un outil innovant et open source de développement de territoire avec une approche locale (quartier, commune, département, région...) disponible sur des applications mobiles et internet. 
@@ -165,9 +155,3 @@ Crowdfunding
 Le projet prévoit une montée en charge progressive des territoires communectés et du dimensionnement de son équipe. L’évolution du projet est assurée par une mutualisation des coûts partagée par les différentes parties prenantes du projet. 
 
 Au delà de la viabilité du projet et de sa structure porteuse, le projet en lui-même démontre une valeur d’usage mais possède également une valeur indirecte (sensibilisation, cohésion sociale, civisme, interactivité communautaire, meilleure prise en compte des besoins, etc.). Tous ces atouts viennent en supplément de l’analyse financière du projet et démontrent le caractère souhaitable du projet d’un point de vue économique.
- 
-
-
-
-
-
