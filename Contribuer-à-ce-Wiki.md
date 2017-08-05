@@ -1,6 +1,6 @@
 Ce wiki est sur [le repository Github de CO2](https://github.com/pixelhumain/co2/wiki) et il est cloné quotidiennement sur [wiki.communecter.org](https://wiki.communecter.org/).
 
-Un script automatique ([[Gitbook à partir de GitHub Wiki]]) converti le Wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook).
+Un script automatique converti le Wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook).
 
 # Consignes importantes
 
