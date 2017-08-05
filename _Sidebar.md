@@ -1,7 +1,7 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
 ### 🙋 [[Contribuer au projet]]
-* [[rôles]]
+* [[Rôles]]
 * [[Rapporter un bug]]
 * [[Contribuer à ce Wiki]]
 
