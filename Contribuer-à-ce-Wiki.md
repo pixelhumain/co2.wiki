@@ -6,7 +6,7 @@ Un script automatique ([[Gitbook à partir de GitHub Wiki]]) converti le Wiki de
 
 L'édition de ce wiki se fait sur [Github](https://github.com/pixelhumain/co2/wiki).
 
-**Le sommaire dans la barre latérale de droite doit contenir L'ENSEMBLE des pages du wiki sous forme de \[\[liens internes\]\] sans modification de majuscules ou minuscules par rapport au nom du fichier**. Au pire, mettre les liens à la fin du sommaire dans "Autres" sinon la page ne sera pas clonée.
+**Le sommaire dans la barre latérale de droite doit contenir L'ENSEMBLE des pages du wiki sous forme de \[\[liens internes\]\] sans modification de majuscules ou minuscules par rapport au nom du fichier**. Au pire, mettre les liens à la fin du sommaire dans "Autres" sinon la page ne sera pas clonée. [Il ne doit pas contenir de liens externes](https://github.com/GitbookIO/gitbook/issues/300).
 
 Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?" par exemple.
 
