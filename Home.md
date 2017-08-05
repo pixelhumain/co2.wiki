@@ -1,5 +1,7 @@
 **Bienvenue sur le wiki de [Communecter](https://www.communecter.org/).**
 
+[Télécharger en PDF ce wiki sous forme de livre](https://wiki.communecter.org/communecter-manual.pdf)
+
 # Introduction
 - [Présentation vidéo](https://vimeo.com/133636468)
 > En cours de rédaction :
