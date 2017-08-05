@@ -1,10 +1,12 @@
+> Discuter avec les autres membres de Communecter
+
 La discussion est essentielle au sein du projet, et elle doit être un maximum public et historisée !
 
 Il existe plusieurs manières de discuter, et pour rester efficace, il convient de savoir à quel outil correspond tel niveau de discussion
 
 # Discussion courte et spontanée sur une nouvelle activité
 
-Pour ce genre de discussion il est mieux d'utiliser le [chat](https://chat.lescommuns.org/channel/communecter_accueil). Vous pouvez rechercher les différents channels au sein de ce dernier (ce seront tous ceux commençant par "co_") ou regarder ici : [[Liste de tous les channels]]
+Pour ce genre de discussion il est mieux d'utiliser le [chat](https://chat.lescommuns.org/channel/communecter_accueil). Vous pouvez rechercher les différents channels au sein de ce dernier (ce seront tous ceux commençant par "co_") ou regarder ici : [Liste des cannaux](/contribuer/cannaux-chat)
 
 Vous pouvez si vous le souhaitez en créer de nouveaux, la syntaxe à suivre est : co_"nomdevotregroupe".
 
