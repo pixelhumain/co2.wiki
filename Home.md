@@ -10,7 +10,7 @@
 # Contribuer
 - [[Rôles]]
 - [[Rapporter un bug]]
-* [[Contribuer à ce Wiki]]
+- [[Contribuer à ce Wiki]]
 
 ## Liens très utiles
 - [Chat de discussion](https://chat.lescommuns.org/)
