@@ -1,18 +1,9 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
-### ▶️ Introduction
-* [Présentation vidéo](https://vimeo.com/133636468)
-
 ### 🙋 [[Contribuer au projet]]
 * [[Rôles]]
 * [[Rapporter un bug]]
 * [[Contribuer à ce Wiki]]
-
-#### Liens très utiles
-* [Chat de discussion](https://chat.lescommuns.org/)
-* [Github](https://github.com/pixelhumain/co2)
-* [Partage de fichiers](https://chat.lescommuns.org/)
-* [Suivi des projets](https://wekan.indie.host/b/CBcoopTTHYETvRX5E/communecter)
 
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
@@ -22,7 +13,7 @@
 * [[Documentation de l'API]]
 * [[Interopérabilité]]
 
-#### Configuration des outils à usage interne
+### Configuration des outils à usage interne
 * [[Config du serveur Ubuntu]]
 * [[NexCloud et Collabora office]]
 * [[Wiki.js]]
