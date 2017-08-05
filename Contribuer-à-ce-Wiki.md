@@ -10,4 +10,4 @@ L'édition de ce wiki se fait sur [Github](https://github.com/pixelhumain/co2/wi
 
 Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?" par exemple.
 
-En cas de modification de pages ou de liens internes, mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) en lançant le script sur [cette page](https://wiki.communecter.org/generate-gitbook-from-github.php).
+En cas de modification de pages ou de liens internes, mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) en lançant le script sur [cette page](https://wiki.communecter.org/generate-gitbook-from-github.php) (le chargement prendra plusieurs dizaines de secondes, patience !).
