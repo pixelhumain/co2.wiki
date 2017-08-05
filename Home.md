@@ -1,33 +1,29 @@
-# Présentation rapide
+![Wiki.js](https://camo.githubusercontent.com/ba3fb7ce8f1d2431bf24d8cdb4dcee0ad8789b0e/68747470733a2f2f6672616d617069632e6f72672f75534943777255616255316f2f34673370594c7a4f4a354a552e706e67 "Logo"){.pagelogo}
 
-Bien le bonjour à vous visiteur,
+**Bienvenue sur le wiki de [Communecter](https://www.communecter.org/).**
 
-Vous êtes sur le wiki de communecter. Communecter est une plateforme interactive qui a pour objectif la consolidation de nos forces communes, afin que l'on s'inspire, que l'on s'encourage, que l'on agisse ensemble pour le bien-être de notre cité. Vous pouvez voir **[une vidéo l'introduisant](https://vimeo.com/133636468)**.
+# Introduction
+- [Présentation vidéo](https://vimeo.com/133636468)
+> En cours de rédaction :
+> * Qui sommes-nous ?
+> * Guide utilisateur
+> * Foire Aux Questions
 
-La plateforme est aussi considérée comme un **[bien commun](https://fr.wikipedia.org/wiki/Communs)**, ce qui veut dire qu'elle **appartient à tou·te·s**, et que n'importe qui peut y **contribuer** très facilement.
+# Contribuer
+- [[Rôles]]
+- [[Rapporter un bug]]
 
-[[Nos valeurs]] sont : le **partage**, l'**équité**, la **tolérance** et la **bienveillance**. Nous apprenons par l'**erreur** et l'**expérimentation**. Aussi, nous essayons au maximum de **désamorcer** les relations si une ou plusieurs dominations émergent. Nous avons basé notre façon de travailler en groupe sur la [[méthode SKA]].
+## Liens très utiles
+- [Chat de discussion](https://chat.lescommuns.org/)
+- [Github](https://github.com/pixelhumain/co2)
+- [Partage de fichiers](https://chat.lescommuns.org/)
+- [Suivi des projets](https://wekan.indie.host/b/CBcoopTTHYETvRX5E/communecter)
 
-# Plan du wiki
-
-## A propos du commun
-
-* [[Qu'y a-t-il de spécial à propos de Communecter ?]] : unique en son genre Communecter se veut être une plateforme à la fois éthique et performante.
-* [[Nos valeurs]] : droit à l'erreur, partage, équité, tolérance, bienveillance, sans rapport de domination, d'accord. Mais pourquoi ?
-* [[Communecter : un commun ?]] : qu'est ce qu'un commun ? Pourquoi est-ce une manière innovante de gérer une plateforme interactive ?
-
-## Comment utiliser Communecter ?
-
-* [[Guide de l'utilisateur débutant]] : Entrez dans un monde de communexion avec les pixels de votre cité... Prenez 20 minutes de votre temps pour comprendre cette nouvelle plateforme qui fait de votre quartier votre sens de gravité !
-* [[FAQ]] : Foire Aux Questions
-
-## Comment contribuer ?
-
-* [[Guide pour pixel actif débutant]] : on vous explique où et comment contribuer en moins de 15min. À lire si vous venez d'arriver par chez nous.
-* [[Qu'y a-t-il à faire ?]] : les chantiers ne manquent pas 😄 .
-* [[Rôles]] : les rôles sont utiles si vous avez des compétences particulières ou si vous souhaitez contribuer sur des tâches spécifiques.
-
-## Comment on fonctionne ?
-
-* [[Méthode basée sur l'action]]
-* [[Comment prendre des décisions ?]]
+# Documentation technique
+- [[Installer Communecter sur un Raspberry Pi]]
+- [[Importer des données]]
+- [[Network - Créer une carte]]
+- [[Créer une application ou un élément]]
+- [[Documentation de l'API]]
+- [[Interopérabilité]]
+- [[Installation et configuration des outils internes]]
