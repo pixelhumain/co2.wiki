@@ -1,5 +1,7 @@
 > Installation et configuration du serveur Ubuntu 16.04
 
+[Retourner à la liste des configurations des outils](https://github.com/pixelhumain/co2/wiki/Configuration-des-outils-%C3%A0-usage-interne)
+
 # Monter le 2ème disque dur dans /var/www
 sudo nano /etc/fstab
 ```
