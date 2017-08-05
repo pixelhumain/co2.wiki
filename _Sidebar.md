@@ -10,6 +10,7 @@ En cours de rédaction :
 ### 🙋 [[Contribuer au projet]]
 * [[Rôles]]
 * [[Rapporter un bug]]
+* [[Contribuer à ce Wiki]]
 
 #### Liens très utiles
 * [Chat de discussion](https://chat.lescommuns.org/)
