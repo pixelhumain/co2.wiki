@@ -39,5 +39,4 @@
 * [[Méthode basée sur l'action]]
 * [[Le type LIEU]]
 * [[Archives]]
-* [[Organisation interne]]
 * [[idées]]
