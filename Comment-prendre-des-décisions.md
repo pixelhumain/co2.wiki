@@ -1,8 +1,10 @@
+> Comment prendre des décisions ?
+
 [EN COURS D'ECRITURE]
 
 Les règles du commun "Communecter" en terme de gouvernance sont faites pour faciliter la prise d'initiative personnel, si vous pensez que ces règles ne sont pas adaptées à cet objectif, vous pouvez les remettre en question en commençant par en parler sur le chat dans le canal [#co_gouvernance](https://chat.lescommuns.org/channel/co_gouvernance).
 
-Si vous ne savez pas ce qu'est une action au sein de Communecter, veuillez lire cette page avant : [[Méthode basée sur l'action]]
+Si vous ne savez pas ce qu'est une action au sein de Communecter, veuillez lire cette page avant : [Méthode basée sur l'action](/contribuer/methode)
 
 # Quand doit-on prendre une décision ?
 
@@ -16,7 +18,7 @@ Néanmoins, il existe quelques règles qui permettent de transformer l'initiativ
 
 ## Documentation
 
-Quand vous avez une idée d'une action, il est bon de la documenter. Cela permet de mettre des mots sur une idée, ce qui permet d'y voir plus clair et de savoir comment on va la mettre en place, mais aussi et surtout de la partager avec le reste du commun, voire dans un second temps de la propager à travers le monde. Voici comment [[Documenter une action]]
+Quand vous avez une idée d'une action, il est bon de la documenter. Cela permet de mettre des mots sur une idée, ce qui permet d'y voir plus clair et de savoir comment on va la mettre en place, mais aussi et surtout de la partager avec le reste du commun, voire dans un second temps de la propager à travers le monde.
 
 ## Communiquer sur votre idée
 
@@ -33,7 +35,7 @@ Un petit message sur le chat dans le ou les channel(s) qui sont en rapport avec 
 
 ## Si peu de monde est concerné par cette action
 
-Si l'action que l'on veut faire impact une ou plusieurs personnes dans le projet, il faut les consulter avant de faire cette action. Pour ce faire, vous pouvez leur demander leur avis sur le [chat](https://chat.lescommuns.org/channel/communecter_accueil). Le mieux étant de les mettre au courant via l'un des channels spécialisés : [[Liste de tous les channels]]. 
+Si l'action que l'on veut faire impact une ou plusieurs personnes dans le projet, il faut les consulter avant de faire cette action. Pour ce faire, vous pouvez leur demander leur avis sur le [chat](https://chat.lescommuns.org/channel/communecter_accueil). Le mieux étant de les mettre au courant via l'un des channels spécialisés : [Liste des cannaux du chat](/contribuer/cannaux-chat). 
 
 ## Si beaucoup de monde est concerné par cette action
 
