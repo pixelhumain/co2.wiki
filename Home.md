@@ -1,5 +1,3 @@
-![Wiki.js](https://camo.githubusercontent.com/ba3fb7ce8f1d2431bf24d8cdb4dcee0ad8789b0e/68747470733a2f2f6672616d617069632e6f72672f75534943777255616255316f2f34673370594c7a4f4a354a552e706e67 "Logo"){.pagelogo}
-
 **Bienvenue sur le wiki de [Communecter](https://www.communecter.org/).**
 
 # Introduction
