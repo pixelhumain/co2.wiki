@@ -2,10 +2,6 @@
 
 ### ▶️ Introduction
 * [Présentation vidéo](https://vimeo.com/133636468)
-En cours de rédaction :
-* Qui sommes-nous ?
-* Guide utilisateur
-* Foire Aux Questions
 
 ### 🙋 [[Contribuer au projet]]
 * [[Rôles]]
