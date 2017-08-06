@@ -26,7 +26,7 @@
 * [[Keycloak]]
 * [[Sauvegardes du serveur Ubuntu]]
 
-### Autres
+### En cours de rédaction
 * [[Présentation simplifiée]]
 * [[Discussion]]
 * [[Liste de tous les channels]]
@@ -34,5 +34,4 @@
 * [[Comment prendre des décisions]]
 * [[Méthode basée sur l'action]]
 * [[Le type LIEU]]
-* [[Archives]]
 * [[Idées]]
