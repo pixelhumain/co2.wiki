@@ -1,4 +1,3 @@
-```
 <?php
 	return array(
 		//Filliaire
@@ -167,4 +166,3 @@
         "the government organization" => "l'organisation gouvernementale",
 	);
 ?>
-```
