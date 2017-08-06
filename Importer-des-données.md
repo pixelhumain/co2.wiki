@@ -201,7 +201,7 @@ Champ du mapping obligatoire pour la conversion d'organisations :
 * Ville *
 * Code Pays *
 
-Champ du mapping obligatoire pour la convention de citoyens : 
+Champ du mapping obligatoire pour la conversion de citoyens : 
 * name *
 * username *
 * birthdate *
