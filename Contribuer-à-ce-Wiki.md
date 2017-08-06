@@ -12,4 +12,4 @@ Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?"
 
 Dans l'ensemble du wiki, les liens internes doivent toujours être notés \[\[Nom de la page\]\] et jamais \[Nom de la page\](https://github.com/pixelhumain/co2/wiki/Nom-de-la-page) !
 
-En cas de modification de pages ou de liens internes, vous pouvez mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) en lançant le script sur [cette page](https://wiki.communecter.org/Github-Wiki-to-Gitbook/generate-gitbook-from-github.php) (le chargement prendra une dizaine de secondes, patience !).
+En cas de modification de pages ou de liens internes, vous pouvez mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) en lançant le script sur [cette page](https://wiki.communecter.org/Github-Wiki-to-Gitbook/generate-gitbook-from-github.php) (le chargement prendra une dizaine de secondes et le manuel en PDF ne sera mis à jour que lors de la mise à jour automatique qui se fait chaque nuit).
