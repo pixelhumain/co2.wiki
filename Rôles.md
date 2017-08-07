@@ -21,7 +21,11 @@ Le but n'est pas de s'enfermer dans un rôle, mais de mieux travailler ensemble 
 
 # Créer un rôle 🖌 
 Pour créer un nouveau rôle dans ce wiki, soyez sûr qu'il ne soit pas redondant avec les rôles déjà existant. Utilisez le modèle juste en dessous pour créer votre page. Merci !
-
-## Modèle pour une page wiki 🎨 
 * Modèle:rôle
 * Modèle:action
+
+# Statut
+Il en existe 3 sur la plateforme
+* Utilisateur
+* Admin Public (accès au module d'importation de données et aux statistiques d'utilisation)
+* Super Admin (réservé aux développeurs)
