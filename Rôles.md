@@ -25,7 +25,7 @@ Pour créer un nouveau rôle dans ce wiki, soyez sûr qu'il ne soit pas redondan
 * Modèle:action
 
 # Statut
-Il en existe 3 sur la plateforme
+Il existe trois statuts sur la plateforme :
 * Utilisateur
 * Admin Public (accès au module d'importation de données et aux statistiques d'utilisation)
 * Super Admin (réservé aux développeurs)
